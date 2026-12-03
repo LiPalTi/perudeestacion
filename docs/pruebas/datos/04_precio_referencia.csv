@@ -21,3 +21,718 @@ id,alimento,departamento,precio_kg,fecha,fuente,alimento_id,departamento_id
 20,Palta,LIM,1.94,2026-05-13,"MIDAGRI, palta criolla, Mercado de Frutas N.o 2 (Andina)",13,15
 21,Mandarina,LIM,1.98,2026-05-25,"MIDAGRI, mandarina satsuma, Mercado de Frutas N.o 2 (Andina)",14,15
 22,Mandarina,LIM,1.65,2026-05-13,"MIDAGRI, mandarina satsuma, Mercado de Frutas N.o 2 (Andina)",14,15
+23,Aji escabeche,LIM,4.80,2026-06-30,GMML: Ají Escabeche,19,15
+24,Ajo,LIM,4.50,2026-06-30,GMML: Ajo Criollo,21,15
+25,Camote,LIM,1.50,2026-06-30,GMML: Camote Morado,9,15
+26,Cebolla roja,LIM,1.50,2026-06-30,GMML: Cebolla Roja,6,15
+27,Kion,LIM,2.20,2026-06-30,GMML: Kión,48,15
+28,Yuca,LIM,2.20,2026-06-30,GMML: Yuca Amarilla,10,15
+29,Zapallo,LIM,4.00,2026-06-30,GMML: Zapallo Loche,76,15
+30,Papa amarilla,LIM,1.60,2026-06-30,GMML: Papa Amarilla,8,15
+31,Papa,LIM,1.40,2026-06-30,GMML: Papa Única,62,15
+32,Pina,LIM,2.39,2026-06-30,GMML: Piña Golden,68,15
+33,Maracuya,LIM,1.70,2026-06-30,GMML: Maracuyá,55,15
+34,Naranja,LIM,1.05,2026-06-30,GMML: Naranja Valencia,59,15
+35,Manzana,LIM,7.50,2026-06-30,GMML: Manzana Royal,53,15
+36,Rocoto,LIM,4.72,2026-07-02,GMML: Ají Rocoto,71,15
+37,Ajo,LIM,5.00,2026-07-02,GMML: Ajo Criollo,21,15
+38,Camote,LIM,1.40,2026-07-02,GMML: Camote Morado,9,15
+39,Cebolla roja,LIM,1.50,2026-07-02,GMML: Cebolla Roja,6,15
+40,Espinaca,LIM,3.00,2026-07-02,GMML: Espinaca,42,15
+41,Kion,LIM,2.20,2026-07-02,GMML: Kión,48,15
+42,Calabaza,LIM,1.25,2026-07-02,GMML: Calabaza,29,15
+43,Papa,LIM,1.30,2026-07-02,GMML: Papa Única,62,15
+44,Papa,LIM,0.80,2026-07-02,GMML: Papa Canchán,62,15
+45,Limon,LIM,2.68,2026-07-02,GMML: Limón,2,15
+46,Maracuya,LIM,1.70,2026-07-02,GMML: Maracuyá,55,15
+47,Platano,LIM,2.00,2026-07-02,GMML: Plátano Isla,3,15
+48,Palta,LIM,5.00,2026-07-02,GMML: Palta Fuerte,13,15
+49,Aji escabeche,LIM,7.50,2026-07-16,GMML: Ají Escabeche,19,15
+50,Ajo,LIM,5.00,2026-07-16,GMML: Ajo Criollo,21,15
+51,Betarraga,LIM,2.67,2026-07-16,GMML: Betarraga,26,15
+52,Cebolla roja,LIM,1.60,2026-07-16,GMML: Cebolla Roja,6,15
+53,Caigua,LIM,2.92,2026-07-16,GMML: Caigua,28,15
+54,Camote,LIM,1.50,2026-07-16,GMML: Camote Morado,9,15
+55,Kion,LIM,2.20,2026-07-16,GMML: Kión,48,15
+56,Papa,LIM,0.85,2026-07-16,GMML: Papa Yungay,62,15
+57,Papa,LIM,0.85,2026-07-16,GMML: Papa Canchán,62,15
+58,Limon,LIM,2.20,2026-07-16,GMML: Limón,2,15
+59,Naranja,LIM,1.05,2026-07-16,GMML: Naranja Valencia,59,15
+60,Durazno,LIM,8.00,2026-07-16,GMML: Durazno,41,15
+61,Mandarina,LIM,3.50,2026-07-16,GMML: Mandarina,14,15
+62,Rocoto,LIM,3.33,2026-07-17,GMML: Ají Rocoto,71,15
+63,Ajo,LIM,5.00,2026-07-17,GMML: Ajo Napuri,21,15
+64,Olluco,LIM,2.50,2026-07-17,GMML: Olluco,60,15
+65,Cebolla roja,LIM,1.60,2026-07-17,GMML: Cebolla Roja,6,15
+66,Zapallo,LIM,1.50,2026-07-17,GMML: Zapallo Macre,76,15
+67,Maiz morado,LIM,2.30,2026-07-17,GMML: Maíz Morado,52,15
+68,Yuca,LIM,2.00,2026-07-17,GMML: Yuca Amarilla,10,15
+69,Papa,LIM,1.30,2026-07-17,GMML: Papa Única,62,15
+70,Papa,LIM,1.20,2026-07-17,GMML: Papa Peruanita,62,15
+71,Limon,LIM,2.20,2026-07-17,GMML: Limón,2,15
+72,Manzana,LIM,6.50,2026-07-17,GMML: Manzana Israel,53,15
+73,Maracuya,LIM,2.00,2026-07-17,GMML: Maracuyá,55,15
+74,Pina,LIM,2.22,2026-07-17,GMML: Piña Golden,68,15
+75,Aji escabeche,LIM,8.50,2026-07-24,GMML: Ají Escabeche,19,15
+76,Ajo,LIM,5.00,2026-07-24,GMML: Ajo Napuri,21,15
+77,Zapallo,LIM,1.60,2026-07-24,GMML: Zapallo Macre,76,15
+78,Cebolla roja,LIM,1.50,2026-07-24,GMML: Cebolla Roja,6,15
+79,Kion,LIM,2.50,2026-07-24,GMML: Kión,48,15
+80,Tomate,LIM,3.00,2026-07-24,GMML: Tomate Katia,5,15
+81,Papa,LIM,0.95,2026-07-24,GMML: Papa Yungay,62,15
+82,Papa,LIM,1.20,2026-07-24,GMML: Papa Única,62,15
+83,Papa,LIM,1.00,2026-07-24,GMML: Papa Canchán,62,15
+84,Limon,LIM,2.62,2026-07-24,GMML: Limón,2,15
+85,Carambola,LIM,2.80,2026-07-24,GMML: Carambola,30,15
+86,Maracuya,LIM,2.50,2026-07-24,GMML: Maracuyá,55,15
+87,Naranja,LIM,0.95,2026-07-24,GMML: Naranja Valencia,59,15
+88,Rocoto,LIM,5.56,2026-07-31,GMML: Ají Rocoto,71,15
+89,Ajo,LIM,5.00,2026-07-31,GMML: Ajo Napuri,21,15
+90,Brocoli,LIM,2.80,2026-07-31,GMML: Brócoli,27,15
+91,Cebolla roja,LIM,1.50,2026-07-31,GMML: Cebolla Roja,6,15
+92,Maiz morado,LIM,2.30,2026-07-31,GMML: Maíz Morado,52,15
+93,Pimiento morron,LIM,2.22,2026-07-31,GMML: Pimiento Morrón,67,15
+94,Zapallo,LIM,1.80,2026-07-31,GMML: Zapallo Macre,76,15
+95,Papa,LIM,0.90,2026-07-31,GMML: Papa Yungay,62,15
+96,Papa,LIM,1.20,2026-07-31,GMML: Papa Peruanita,62,15
+97,Limon,LIM,2.86,2026-07-31,GMML: Limón,2,15
+98,Maracuya,LIM,2.50,2026-07-31,GMML: Maracuyá,55,15
+99,Platano,LIM,2.04,2026-07-31,GMML: Plátano Seda,3,15
+100,Sandia,LIM,1.60,2026-07-31,GMML: Sandía,72,15
+101,Aji escabeche,LIM,6.50,2026-08-12,GMML: Ají Escabeche,19,15
+102,Ajo,LIM,4.50,2026-08-12,GMML: Ajo Napuri,21,15
+103,Camote,LIM,1.60,2026-08-12,GMML: Camote Amarillo,9,15
+104,Brocoli,LIM,2.50,2026-08-12,GMML: Brócoli,27,15
+105,Cebolla roja,LIM,1.50,2026-08-12,GMML: Cebolla Roja,6,15
+106,Zapallo,LIM,3.33,2026-08-12,GMML: Zapallo Loche,76,15
+107,Papa amarilla,LIM,2.20,2026-08-12,GMML: Papa Amarilla,8,15
+108,Papa,LIM,0.95,2026-08-12,GMML: Papa Yungay,62,15
+109,Pimiento morron,LIM,2.22,2026-08-12,GMML: Pimiento Morrón,67,15
+110,Limon,LIM,2.80,2026-08-12,GMML: Limón,2,15
+111,Maracuya,LIM,3.50,2026-08-12,GMML: Maracuyá,55,15
+112,Mandarina,LIM,2.50,2026-08-12,GMML: Mandarina,14,15
+113,Papaya,LIM,3.20,2026-08-12,GMML: Papaya,63,15
+114,Aji escabeche,LIM,6.00,2026-08-27,GMML: Ají Escabeche,19,15
+115,Ajo,LIM,7.50,2026-08-27,GMML: Ajo Morado,21,15
+116,Betarraga,LIM,2.40,2026-08-27,GMML: Betarraga,26,15
+117,Cebolla roja,LIM,1.60,2026-08-27,GMML: Cebolla Roja,6,15
+118,Kion,LIM,3.00,2026-08-27,GMML: Kión,48,15
+119,Champinones,LIM,5.00,2026-08-27,GMML: Champiñones,33,15
+120,Zapallo,LIM,4.33,2026-08-27,GMML: Zapallo Loche,76,15
+121,Papa,LIM,0.90,2026-08-27,GMML: Papa Yungay,62,15
+122,Papa,LIM,1.40,2026-08-27,GMML: Papa Única,62,15
+123,Limon,LIM,2.14,2026-08-27,GMML: Limón,2,15
+124,Platano,LIM,2.30,2026-08-27,GMML: Plátano Bellaco,3,15
+125,Mango,LIM,5.00,2026-08-27,GMML: Mango Edward,1,15
+126,Naranja,LIM,1.05,2026-08-27,GMML: Naranja Valencia,59,15
+127,Rocoto,LIM,4.17,2026-09-02,GMML: Ají Rocoto,71,15
+128,Aji escabeche,LIM,5.00,2026-09-02,GMML: Ají Escabeche,19,15
+129,Ajo,LIM,7.00,2026-09-02,GMML: Ajo Morado,21,15
+130,Cebolla roja,LIM,1.80,2026-09-02,GMML: Cebolla Roja,6,15
+131,Caigua,LIM,3.58,2026-09-02,GMML: Caigua,28,15
+132,Camote,LIM,1.50,2026-09-02,GMML: Camote Amarillo,9,15
+133,Brocoli,LIM,2.00,2026-09-02,GMML: Brócoli,27,15
+134,Papa amarilla,LIM,2.90,2026-09-02,GMML: Papa Amarilla,8,15
+135,Papa,LIM,1.60,2026-09-02,GMML: Papa Peruanita,62,15
+136,Limon,LIM,2.14,2026-09-02,GMML: Limón,2,15
+137,Platano,LIM,2.80,2026-09-02,GMML: Plátano Bellaco,3,15
+138,Mango,LIM,5.00,2026-09-02,GMML: Mango Edward,1,15
+139,Palta,LIM,5.50,2026-09-02,GMML: Palta Fuerte,13,15
+140,Aji montana,LIM,6.50,2026-09-01,GMML: Ají Montaña,20,15
+141,Aji escabeche,LIM,5.50,2026-09-01,GMML: Ají Escabeche,19,15
+142,Ajo,LIM,5.00,2026-09-01,GMML: Ajo Napuri,21,15
+143,Cebolla roja,LIM,1.50,2026-09-01,GMML: Cebolla Roja,6,15
+144,Kion,LIM,3.00,2026-09-01,GMML: Kión,48,15
+145,Rabanito,LIM,4.00,2026-09-01,GMML: Rabanito,70,15
+146,Zapallo,LIM,2.00,2026-09-01,GMML: Zapallo Macre,76,15
+147,Papa,LIM,1.60,2026-09-01,GMML: Papa Yungay,62,15
+148,Papa,LIM,0.80,2026-09-01,GMML: Papa Peruanita,62,15
+149,Limon,LIM,2.14,2026-09-01,GMML: Limón,2,15
+150,Arandano,LIM,14.00,2026-09-01,GMML: Arándanos,15,15
+151,Papaya,LIM,3.50,2026-09-01,GMML: Papaya,63,15
+152,Pina,LIM,2.22,2026-09-01,GMML: Piña Golden,68,15
+153,Arveja verde,LIM,3.70,2026-09-15,GMML: Arveja Verde,25,15
+154,Aji escabeche,LIM,3.80,2026-09-15,GMML: Ají Escabeche,19,15
+155,Ajo,LIM,4.50,2026-09-15,GMML: Ajo Napuri,21,15
+156,Cebolla roja,LIM,1.60,2026-09-15,GMML: Cebolla Roja,6,15
+157,Camote,LIM,1.60,2026-09-15,GMML: Camote Amarillo,9,15
+158,Haba verde,LIM,1.00,2026-09-15,GMML: Haba Verde Serrana,45,15
+159,Zanahoria,LIM,1.78,2026-09-15,GMML: Zanahoria,7,15
+160,Zapallo,LIM,4.33,2026-09-15,GMML: Zapallo Loche,76,15
+161,Papa,LIM,0.90,2026-09-15,GMML: Papa Yungay,62,15
+162,Papa amarilla,LIM,3.20,2026-09-15,GMML: Papa Amarilla,8,15
+163,Palta,LIM,6.00,2026-09-15,GMML: Palta Fuerte,13,15
+164,Chirimoya,LIM,5.00,2026-09-15,GMML: Chirimoya,34,15
+165,Carambola,LIM,2.50,2026-09-15,GMML: Carambola,30,15
+166,Betarraga,LIM,2.00,2026-09-17,GMML: Betarraga,26,15
+167,Aji escabeche,LIM,3.50,2026-09-17,GMML: Ají Escabeche,19,15
+168,Ajo,LIM,5.00,2026-09-17,GMML: Ajo Criollo,21,15
+169,Cebolla roja,LIM,1.60,2026-09-17,GMML: Cebolla Roja,6,15
+170,Camote,LIM,1.60,2026-09-17,GMML: Camote Amarillo,9,15
+171,Kion,LIM,2.50,2026-09-17,GMML: Kión,48,15
+172,Caigua,LIM,4.58,2026-09-17,GMML: Caigua,28,15
+173,Zapallo,LIM,4.33,2026-09-17,GMML: Zapallo Loche,76,15
+174,Papa,LIM,2.00,2026-09-17,GMML: Papa Canchán,62,15
+175,Papa,LIM,2.00,2026-09-17,GMML: Papa Única,62,15
+176,Cocona,LIM,2.50,2026-09-17,GMML: Cocona,37,15
+177,Naranja,LIM,1.09,2026-09-17,GMML: Naranja Valencia,59,15
+178,Pina,LIM,2.22,2026-09-17,GMML: Piña Golden,68,15
+179,Rocoto,LIM,4.44,2026-09-18,GMML: Ají Rocoto,71,15
+180,Aji escabeche,LIM,3.50,2026-09-18,GMML: Ají Escabeche,19,15
+181,Ajo,LIM,5.50,2026-09-18,GMML: Ajo Morado,21,15
+182,Cebolla roja,LIM,1.70,2026-09-18,GMML: Cebolla Roja,6,15
+183,Camote,LIM,1.60,2026-09-18,GMML: Camote Morado,9,15
+184,Brocoli,LIM,3.30,2026-09-18,GMML: Brócoli,27,15
+185,Limon,LIM,2.14,2026-09-18,GMML: Limón,2,15
+186,Zapallo,LIM,1.60,2026-09-18,GMML: Zapallo Macre,76,15
+187,Papa,LIM,0.90,2026-09-18,GMML: Papa Yungay,62,15
+188,Pepino dulce,LIM,4.00,2026-09-18,GMML: Pepino Rayado,65,15
+189,Mango,LIM,5.00,2026-09-18,GMML: Mango Kent,1,15
+190,Palta,LIM,3.50,2026-09-18,GMML: Palta Hall,13,15
+191,Chirimoya,LIM,5.00,2026-09-18,GMML: Chirimoya,34,15
+192,Ajo,LIM,3.00,2026-09-30,GMML: Ajo Chino,21,15
+193,Aji montana,LIM,7.00,2026-09-30,GMML: Ají Montaña,20,15
+194,Cebolla roja,LIM,1.80,2026-09-30,GMML: Cebolla Roja,6,15
+195,Brocoli,LIM,3.60,2026-09-30,GMML: Brócoli,27,15
+196,Limon,LIM,2.20,2026-09-30,GMML: Limón,2,15
+197,Olluco,LIM,4.00,2026-09-30,GMML: Olluco,60,15
+198,Papa,LIM,0.95,2026-09-30,GMML: Papa Yungay,62,15
+199,Col,LIM,0.86,2026-09-30,GMML: Col Corazón,38,15
+200,Zanahoria,LIM,1.67,2026-09-30,GMML: Zanahoria,7,15
+201,Maracuya,LIM,4.00,2026-09-30,GMML: Maracuyá,55,15
+202,Cocona,LIM,2.50,2026-09-30,GMML: Cocona,37,15
+203,Naranja,LIM,1.05,2026-09-30,GMML: Naranja Valencia,59,15
+204,Lima dulce,LIM,3.50,2026-09-30,GMML: Lima Dulce,50,15
+205,Ajo,LIM,3.00,2026-10-01,GMML: Ajo Napuri,21,15
+206,Rocoto,LIM,4.72,2026-10-01,GMML: Ají Rocoto,71,15
+207,Cebolla roja,LIM,1.80,2026-10-01,GMML: Cebolla Roja,6,15
+208,Arveja verde,LIM,5.50,2026-10-01,GMML: Arveja Verde,25,15
+209,Limon,LIM,2.20,2026-10-01,GMML: Limón,2,15
+210,Olluco,LIM,4.00,2026-10-01,GMML: Olluco,60,15
+211,Papa,LIM,2.00,2026-10-01,GMML: Papa Única,62,15
+212,Yuca,LIM,1.80,2026-10-01,GMML: Yuca Amarilla,10,15
+213,Vainita,LIM,2.10,2026-10-01,GMML: Vainita,74,15
+214,Mango,LIM,4.50,2026-10-01,GMML: Mango Edward,1,15
+215,Carambola,LIM,2.30,2026-10-01,GMML: Carambola,30,15
+216,Maracuya,LIM,3.00,2026-10-01,GMML: Maracuyá,55,15
+217,Mandarina,LIM,2.30,2026-10-01,GMML: Mandarina,14,15
+218,Ajo,LIM,5.00,2026-10-06,GMML: Ajo Pelado,21,15
+219,Aji escabeche,LIM,4.50,2026-10-06,GMML: Ají Escabeche,19,15
+220,Betarraga,LIM,2.13,2026-10-06,GMML: Betarraga,26,15
+221,Camote,LIM,1.40,2026-10-06,GMML: Camote Amarillo,9,15
+222,Espinaca,LIM,1.50,2026-10-06,GMML: Espinaca,42,15
+223,Culantro,LIM,2.67,2026-10-06,GMML: Culantro,40,15
+224,Limon,LIM,1.95,2026-10-06,GMML: Limón,2,15
+225,Maiz morado,LIM,3.20,2026-10-06,GMML: Maíz Morado,52,15
+226,Papa,LIM,1.05,2026-10-06,GMML: Papa Yungay,62,15
+227,Papa,LIM,2.20,2026-10-06,GMML: Papa Peruanita,62,15
+228,Lucuma,LIM,8.00,2026-10-06,GMML: Lúcuma,51,15
+229,Platano,LIM,2.70,2026-10-06,GMML: Plátano Bizcochito,3,15
+230,Membrillo,LIM,6.00,2026-10-06,GMML: Membrillo,57,15
+231,Ajo,LIM,3.00,2026-10-06,GMML: Ajo Criollo,21,15
+232,Papa,LIM,1.10,2026-10-06,GMML: Papa Blanca,62,15
+233,Zapallo,LIM,1.33,2026-10-06,GMML: Zapallo Italiano,76,15
+234,Aguaymanto,LIM,4.50,2026-10-06,GMML: Aguaymanto,18,15
+235,Carambola,LIM,2.30,2026-10-06,GMML: Carambola,30,15
+236,Naranja,LIM,1.09,2026-10-06,GMML: Naranja Valencia,59,15
+237,Lima dulce,LIM,3.50,2026-10-06,GMML: Lima Dulce,50,15
+238,Coco,LIM,2.00,2026-10-06,GMML: Coco,36,15
+239,Mandarina,LIM,2.50,2026-10-06,GMML: Mandarina,14,15
+240,Melon,LIM,4.00,2026-10-06,GMML: Melón,56,15
+241,Papaya,LIM,3.50,2026-10-06,GMML: Papaya Selva,63,15
+242,Zanahoria,LIM,1.56,2026-10-09,GMML: Zanahoria,7,15
+243,Cebolla china,LIM,3.30,2026-10-09,GMML: Cebolla China,32,15
+244,Aji escabeche,LIM,5.50,2026-10-09,GMML: Ají Escabeche,19,15
+245,Tomate,LIM,3.50,2026-10-09,GMML: Tomate Katia,5,15
+246,Haba verde,LIM,1.20,2026-10-09,GMML: Haba Verde,45,15
+247,Papa,LIM,1.50,2026-10-09,GMML: Papa Negra,62,15
+248,Papa,LIM,1.20,2026-10-09,GMML: Papa Yungay,62,15
+249,Yacon,LIM,4.50,2026-10-09,GMML: Yacón,75,15
+250,Maracuya,LIM,4.00,2026-10-09,GMML: Maracuyá,55,15
+251,Manzana,LIM,5.00,2026-10-09,GMML: Manzana Israel,53,15
+252,Palta,LIM,5.00,2026-10-09,GMML: Palta Hall,13,15
+253,Papaya,LIM,3.50,2026-10-09,GMML: Papaya Selva,63,15
+254,Membrillo,LIM,5.00,2026-10-09,GMML: Membrillo,57,15
+255,Aji montana,LIM,3.50,2026-10-12,GMML: Ají Montaña,20,15
+256,Ajo,LIM,3.50,2026-10-12,GMML: Ajo Criollo,21,15
+257,Camote,LIM,1.40,2026-10-12,GMML: Camote Amarillo,9,15
+258,Cebolla roja,LIM,2.20,2026-10-12,GMML: Cebolla Roja,6,15
+259,Papa,LIM,1.10,2026-10-12,GMML: Papa Yungay,62,15
+260,Rabanito,LIM,4.00,2026-10-12,GMML: Rabanito,70,15
+261,Zapallo,LIM,1.60,2026-10-12,GMML: Zapallo Macre,76,15
+262,Aguaymanto,LIM,4.50,2026-10-12,GMML: Aguaymanto,18,15
+263,Sandia,LIM,1.50,2026-10-12,GMML: Sandía,72,15
+264,Durazno,LIM,6.50,2026-10-12,GMML: Durazno,41,15
+265,Manzana,LIM,4.00,2026-10-12,GMML: Manzana Delicia,53,15
+266,Cocona,LIM,3.00,2026-10-12,GMML: Cocona Selva,37,15
+267,Papaya,LIM,3.50,2026-10-12,GMML: Papaya Selva,63,15
+268,Limon,LIM,2.62,2026-10-13,GMML: Limón,2,15
+269,Cebolla roja,LIM,2.20,2026-10-13,GMML: Cebolla Roja,6,15
+270,Aji escabeche,LIM,5.00,2026-10-13,GMML: Ají Escabeche,19,15
+271,Tomate,LIM,4.50,2026-10-13,GMML: Tomate Katia,5,15
+272,Zapallo,LIM,5.00,2026-10-13,GMML: Zapallo Loche,76,15
+273,Papa,LIM,2.00,2026-10-13,GMML: Papa Única,62,15
+274,Papa,LIM,1.10,2026-10-13,GMML: Papa Yungay,62,15
+275,Carambola,LIM,2.50,2026-10-13,GMML: Carambola,30,15
+276,Platano,LIM,2.00,2026-10-13,GMML: Plátano Seda,3,15
+277,Mango,LIM,5.00,2026-10-13,GMML: Mango Haden,1,15
+278,Naranja,LIM,1.09,2026-10-13,GMML: Naranja Valencia,59,15
+279,Pina,LIM,1.94,2026-10-13,GMML: Piña Golden,68,15
+280,Palta,LIM,5.00,2026-10-13,GMML: Palta Hall,13,15
+281,Aji escabeche,LIM,5.00,2026-10-14,GMML: Ají Escabeche,19,15
+282,Betarraga,LIM,2.67,2026-10-14,GMML: Betarraga,26,15
+283,Caigua,LIM,5.42,2026-10-14,GMML: Caigua,28,15
+284,Kion,LIM,2.50,2026-10-14,GMML: Kión,48,15
+285,Limon,LIM,2.80,2026-10-14,GMML: Limón,2,15
+286,Papa,LIM,1.80,2026-10-14,GMML: Papa Única,62,15
+287,Papa,LIM,1.60,2026-10-14,GMML: Papa Negra,62,15
+288,Granadilla,LIM,5.00,2026-10-14,GMML: Granadilla,44,15
+289,Platano,LIM,2.30,2026-10-14,GMML: Plátano Bellaco,3,15
+290,Manzana,LIM,4.00,2026-10-14,GMML: Manzana Israel,53,15
+291,Maracuya,LIM,3.50,2026-10-14,GMML: Maracuyá,55,15
+292,Papaya,LIM,3.50,2026-10-14,GMML: Papaya,63,15
+293,Melon,LIM,3.00,2026-10-14,GMML: Melón,56,15
+294,Aji escabeche,LIM,4.50,2026-10-16,GMML: Ají Escabeche,19,15
+295,Rocoto,LIM,3.89,2026-10-16,GMML: Ají Rocoto,71,15
+296,Ajo,LIM,6.00,2026-10-16,GMML: Ajo Pelado,21,15
+297,Betarraga,LIM,2.40,2026-10-16,GMML: Betarraga,26,15
+298,Calabaza,LIM,1.25,2026-10-16,GMML: Calabaza,29,15
+299,Papa,LIM,2.10,2026-10-16,GMML: Papa Canchán,62,15
+300,Papa,LIM,1.10,2026-10-16,GMML: Papa Yungay,62,15
+301,Zanahoria,LIM,2.22,2026-10-16,GMML: Zanahoria,7,15
+302,Pina,LIM,1.83,2026-10-16,GMML: Piña Golden,68,15
+303,Papaya,LIM,3.50,2026-10-16,GMML: Papaya,63,15
+304,Coco,LIM,2.00,2026-10-16,GMML: Coco,36,15
+305,Toronja,LIM,6.00,2026-10-16,GMML: Toronja,73,15
+306,Maracuya,LIM,3.80,2026-10-16,GMML: Maracuyá,55,15
+307,Rocoto,LIM,3.89,2026-10-15,GMML: Ají Rocoto,71,15
+308,Ajo,LIM,3.50,2026-10-15,GMML: Ajo Napuri,21,15
+309,Cebolla roja,LIM,2.50,2026-10-15,GMML: Cebolla Roja,6,15
+310,Vainita,LIM,3.80,2026-10-15,GMML: Vainita,74,15
+311,Yuca,LIM,2.00,2026-10-15,GMML: Yuca Amarilla,10,15
+312,Papa,LIM,1.60,2026-10-15,GMML: Papa Negra,62,15
+313,Papa,LIM,2.50,2026-10-15,GMML: Papa Huamantanga,62,15
+314,Yacon,LIM,4.50,2026-10-15,GMML: Yacón,75,15
+315,Mandarina,LIM,2.50,2026-10-15,GMML: Mandarina,14,15
+316,Membrillo,LIM,4.50,2026-10-15,GMML: Membrillo,57,15
+317,Palta,LIM,4.50,2026-10-15,GMML: Palta Hall,13,15
+318,Naranja,LIM,1.09,2026-10-15,GMML: Naranja Valencia,59,15
+319,Mango,LIM,5.00,2026-10-15,GMML: Mango Haden,1,15
+320,Zanahoria,LIM,2.22,2026-10-19,GMML: Zanahoria,7,15
+321,Limon,LIM,2.62,2026-10-19,GMML: Limón Cajón,2,15
+322,Nabo,LIM,2.50,2026-10-19,GMML: Nabo,58,15
+323,Zapallo,LIM,1.60,2026-10-19,GMML: Zapallo Macre,76,15
+324,Carambola,LIM,2.50,2026-10-19,GMML: Carambola,30,15
+325,Papa,LIM,0.90,2026-10-19,GMML: Papa Blanca,62,15
+326,Cebolla roja,LIM,2.50,2026-10-19,GMML: Cebolla Roja,6,15
+327,Espinaca,LIM,2.50,2026-10-19,GMML: Espinaca,42,15
+328,Camote,LIM,1.20,2026-10-19,GMML: Camote Amarillo,9,15
+329,Brocoli,LIM,2.50,2026-10-19,GMML: Brócoli,27,15
+330,Maiz morado,LIM,3.50,2026-10-19,GMML: Maíz Morado,52,15
+331,Uva,LIM,6.00,2026-10-19,GMML: Uva Italia,4,15
+332,Pina,LIM,1.83,2026-10-19,GMML: Piña Golden,68,15
+333,Aji escabeche,LIM,4.80,2026-10-28,GMML: Ají Escabeche,19,15
+334,Cebolla roja,LIM,1.80,2026-10-28,GMML: Cebolla Roja,6,15
+335,Caigua,LIM,4.58,2026-10-28,GMML: Caigua,28,15
+336,Limon,LIM,2.14,2026-10-28,GMML: Limón,2,15
+337,Vainita,LIM,3.50,2026-10-28,GMML: Vainita,74,15
+338,Papa,LIM,2.20,2026-10-28,GMML: Papa Canchán,62,15
+339,Papa,LIM,2.50,2026-10-28,GMML: Papa Peruanita,62,15
+340,Zanahoria,LIM,1.78,2026-10-28,GMML: Zanahoria,7,15
+341,Maiz morado,LIM,3.80,2026-10-28,GMML: Maíz Morado,52,15
+342,Mango,LIM,5.00,2026-10-28,GMML: Mango Haden,1,15
+343,Naranja,LIM,1.18,2026-10-28,GMML: Naranja Valencia,59,15
+344,Membrillo,LIM,4.50,2026-10-28,GMML: Membrillo,57,15
+345,Papaya,LIM,3.50,2026-10-28,GMML: Papaya,63,15
+346,Zanahoria,LIM,2.44,2026-11-02,GMML: Zanahoria,7,15
+347,Cebolla china,LIM,4.00,2026-11-02,GMML: Cebolla China,32,15
+348,Aji escabeche,LIM,4.50,2026-11-02,GMML: Ají Escabeche,19,15
+349,Tomate,LIM,3.50,2026-11-02,GMML: Tomate Katia,5,15
+350,Haba verde,LIM,2.00,2026-11-02,GMML: Haba Verde,45,15
+351,Papa,LIM,1.70,2026-11-02,GMML: Papa Negra,62,15
+352,Papa,LIM,1.50,2026-11-02,GMML: Papa Yungay,62,15
+353,Yacon,LIM,4.50,2026-11-02,GMML: Yacón,75,15
+354,Maracuya,LIM,3.80,2026-11-02,GMML: Maracuyá,55,15
+355,Manzana,LIM,4.50,2026-11-02,GMML: Manzana Israel,53,15
+356,Palta,LIM,5.50,2026-11-02,GMML: Palta Hall,13,15
+357,Papaya,LIM,3.50,2026-11-02,GMML: Papaya Selva,63,15
+358,Membrillo,LIM,4.00,2026-11-02,GMML: Membrillo,57,15
+359,Aji escabeche,LIM,4.50,2026-11-03,GMML: Ají Escabeche,19,15
+360,Ajo,LIM,6.00,2026-11-03,GMML: Ajo Napuri,21,15
+361,Arveja verde,LIM,6.30,2026-11-03,GMML: Arveja Verde,25,15
+362,Betarraga,LIM,3.20,2026-11-03,GMML: Betarraga,26,15
+363,Camote,LIM,1.00,2026-11-03,GMML: Camote Amarillo,9,15
+364,Papa,LIM,1.85,2026-11-03,GMML: Papa Única,62,15
+365,Papa,LIM,2.60,2026-11-03,GMML: Papa Canchán,62,15
+366,Limon,LIM,2.14,2026-11-03,GMML: Limón,2,15
+367,Fresa,LIM,9.00,2026-11-03,GMML: Fresa,43,15
+368,Granadilla,LIM,5.00,2026-11-03,GMML: Granadilla,44,15
+369,Uva,LIM,5.00,2026-11-03,GMML: Uva Italia/Borgoña,4,15
+370,Mango,LIM,5.00,2026-11-03,GMML: Mango Haden,1,15
+371,Naranja,LIM,1.23,2026-11-03,GMML: Naranja Valencia,59,15
+372,Rocoto,LIM,2.78,2026-11-04,GMML: Ají Rocoto,71,15
+373,Ajo,LIM,6.50,2026-11-04,GMML: Ajo Chino,21,15
+374,Caigua,LIM,4.17,2026-11-04,GMML: Caigua,28,15
+375,Col,LIM,0.86,2026-11-04,GMML: Col,38,15
+376,Pacchoy,LIM,5.00,2026-11-04,GMML: Pacchoy,61,15
+377,Papa,LIM,1.85,2026-11-04,GMML: Papa Única,62,15
+378,Papa,LIM,1.60,2026-11-04,GMML: Papa Yungay,62,15
+379,Zapallo,LIM,2.50,2026-11-04,GMML: Zapallo Macre,76,15
+380,Mandarina,LIM,3.50,2026-11-04,GMML: Mandarina,14,15
+381,Platano,LIM,2.07,2026-11-04,GMML: Plátano Seda,3,15
+382,Pina,LIM,1.78,2026-11-04,GMML: Piña Golden,68,15
+383,Papaya,LIM,3.50,2026-11-04,GMML: Papaya,63,15
+384,Palta,LIM,5.50,2026-11-04,GMML: Palta Hall,13,15
+385,Apio,LIM,5.33,2026-11-05,GMML: Apio,24,15
+386,Ajo,LIM,6.00,2026-11-05,GMML: Ajo Criollo,21,15
+387,Camote,LIM,1.00,2026-11-05,GMML: Camote Amarillo,9,15
+388,Cebolla roja,LIM,1.80,2026-11-05,GMML: Cebolla Roja,6,15
+389,Haba verde,LIM,2.20,2026-11-05,GMML: Haba Verde,45,15
+390,Limon,LIM,2.20,2026-11-05,GMML: Limón Bolsa,2,15
+391,Papa,LIM,1.60,2026-11-05,GMML: Papa Blanca,62,15
+392,Papa,LIM,1.60,2026-11-05,GMML: Papa Yungay,62,15
+393,Pimiento morron,LIM,2.78,2026-11-05,GMML: Pimiento Morrón,67,15
+394,Zanahoria,LIM,3.33,2026-11-05,GMML: Zanahoria,7,15
+395,Zapallo,LIM,1.50,2026-11-05,GMML: Zapallo Italiano,76,15
+396,Papaya,LIM,3.50,2026-11-05,GMML: Papaya Selva,63,15
+397,Melon,LIM,3.00,2026-11-05,GMML: Melón,56,15
+398,Zanahoria,LIM,4.40,2026-11-06,GMML: Zanahoria,7,15
+399,Cebolla china,LIM,4.50,2026-11-06,GMML: Cebolla China,32,15
+400,Aji escabeche,LIM,5.20,2026-11-06,GMML: Ají Escabeche,19,15
+401,Tomate,LIM,3.80,2026-11-06,GMML: Tomate Katia,5,15
+402,Haba verde,LIM,2.40,2026-11-06,GMML: Haba Verde,45,15
+403,Papa,LIM,1.90,2026-11-06,GMML: Papa Negra,62,15
+404,Papa,LIM,1.80,2026-11-06,GMML: Papa Yungay,62,15
+405,Yacon,LIM,4.50,2026-11-06,GMML: Yacón,75,15
+406,Maracuya,LIM,3.50,2026-11-06,GMML: Maracuyá,55,15
+407,Manzana,LIM,4.50,2026-11-06,GMML: Manzana Israel,53,15
+408,Palta,LIM,5.50,2026-11-06,GMML: Palta Hall,13,15
+409,Papaya,LIM,3.50,2026-11-06,GMML: Papaya,63,15
+410,Membrillo,LIM,4.00,2026-11-06,GMML: Membrillo,57,15
+411,Sandia,LIM,1.20,2026-11-06,GMML: Sandía,72,15
+412,Arveja verde,LIM,7.50,2026-11-06,GMML: Arveja Verde,25,15
+413,Kion,LIM,3.50,2026-11-06,GMML: Kión,48,15
+414,Lechuga,LIM,2.50,2026-11-06,GMML: Lechuga Americana,49,15
+415,Brocoli,LIM,3.50,2026-11-06,GMML: Brócoli,27,15
+416,Limon,LIM,2.14,2026-11-06,GMML: Limón,2,15
+417,Maiz morado,LIM,3.50,2026-11-06,GMML: Maíz Morado,52,15
+418,Olluco,LIM,4.60,2026-11-06,GMML: Olluco,60,15
+419,Pepinillo,LIM,0.67,2026-11-06,GMML: Pepinillo,64,15
+420,Poro,LIM,2.69,2026-11-06,GMML: Poro,69,15
+421,Rabanito,LIM,4.00,2026-11-06,GMML: Rabanito,70,15
+422,Vainita,LIM,5.00,2026-11-06,GMML: Vainita,74,15
+423,Yuca,LIM,1.80,2026-11-06,GMML: Yuca,10,15
+424,Zapallo,LIM,2.40,2026-11-06,GMML: Zapallo,76,15
+425,Zapallo,LIM,5.33,2026-11-06,GMML: Zapallo Loche,76,15
+426,Hierba luisa,LIM,1.67,2026-11-06,GMML: Hierba Luisa,47,15
+427,Manzanilla,LIM,6.00,2026-11-06,GMML: Manzanilla,54,15
+428,Champinones,LIM,5.00,2026-11-06,GMML: Champiñones,33,15
+429,Pina,LIM,1.67,2026-11-06,GMML: Piña Golden,68,15
+430,Naranja,LIM,1.23,2026-11-06,GMML: Naranja Valencia,59,15
+431,Acelga,LIM,3.50,2026-11-10,GMML: Acelga,16,15
+432,Rocoto,LIM,3.06,2026-11-10,GMML: Ají Rocoto,71,15
+433,Aji escabeche,LIM,4.50,2026-11-10,GMML: Ají Escabeche,19,15
+434,Ajo,LIM,5.00,2026-11-10,GMML: Ajo Napuri,21,15
+435,Betarraga,LIM,4.00,2026-11-10,GMML: Betarraga,26,15
+436,Caigua,LIM,2.92,2026-11-10,GMML: Caigua,28,15
+437,Papa,LIM,2.80,2026-11-10,GMML: Papa Canchán,62,15
+438,Papa,LIM,2.85,2026-11-10,GMML: Papa Única,62,15
+439,Papa,LIM,1.80,2026-11-10,GMML: Papa Yungay,62,15
+440,Papa,LIM,3.80,2026-11-10,GMML: Papa Peruanita,62,15
+441,Papa,LIM,2.40,2026-11-10,GMML: Papa Negra,62,15
+442,Papa,LIM,3.00,2026-11-10,GMML: Papa Huamantanga,62,15
+443,Papa amarilla,LIM,5.10,2026-11-10,GMML: Papa Amarilla,8,15
+444,Cebolla roja,LIM,2.70,2026-11-10,GMML: Cebolla Roja,6,15
+445,Arveja verde,LIM,7.00,2026-11-10,GMML: Arveja Verde,25,15
+446,Kion,LIM,3.50,2026-11-10,GMML: Kión,48,15
+447,Limon,LIM,2.07,2026-11-10,GMML: Limón,2,15
+448,Brocoli,LIM,3.50,2026-11-10,GMML: Brócoli,27,15
+449,Pimiento morron,LIM,2.78,2026-11-10,GMML: Pimiento Morrón,67,15
+450,Maiz morado,LIM,3.50,2026-11-10,GMML: Maíz Morado,52,15
+451,Olluco,LIM,4.20,2026-11-10,GMML: Olluco,60,15
+452,Pepinillo,LIM,0.67,2026-11-10,GMML: Pepinillo,64,15
+453,Poro,LIM,2.69,2026-11-10,GMML: Poro,69,15
+454,Carambola,LIM,2.80,2026-11-10,GMML: Carambola,30,15
+455,Granadilla,LIM,5.00,2026-11-10,GMML: Granadilla,44,15
+456,Platano,LIM,1.80,2026-11-10,GMML: Plátano Bellaco,3,15
+457,Mango,LIM,6.00,2026-11-10,GMML: Mango Kent,1,15
+458,Maracuya,LIM,3.60,2026-11-10,GMML: Maracuyá,55,15
+459,Sandia,LIM,1.20,2026-11-10,GMML: Sandía,72,15
+460,Naranja,LIM,6.00,2026-11-10,GMML: Naranja Valencia,59,15
+461,Papaya,LIM,3.50,2026-11-10,GMML: Papaya,63,15
+462,Pina,LIM,1.67,2026-11-10,GMML: Piña Golden,68,15
+463,Mandarina,LIM,3.50,2026-11-10,GMML: Mandarina,14,15
+464,Papa,LIM,2.90,2026-11-12,GMML: Papa Única,62,15
+465,Papa,LIM,2.90,2026-11-12,GMML: Papa Canchán,62,15
+466,Pepinillo,LIM,0.67,2026-11-12,GMML: Pepinillo,64,15
+467,Poro,LIM,2.69,2026-11-12,GMML: Poro,69,15
+468,Rabanito,LIM,4.00,2026-11-12,GMML: Rabanito,70,15
+469,Tomate,LIM,4.00,2026-11-12,GMML: Tomate Katia,5,15
+470,Tomate,LIM,4.00,2026-11-12,GMML: Tomate Cherry,5,15
+471,Tomate,LIM,4.00,2026-11-12,GMML: Tomate Orgánico,5,15
+472,Ajo,LIM,5.00,2026-11-12,GMML: Ajo Napuri,21,15
+473,Vainita,LIM,4.00,2026-11-12,GMML: Vainita,74,15
+474,Yuca,LIM,1.90,2026-11-12,GMML: Yuca Amarilla,10,15
+475,Zapallo,LIM,5.33,2026-11-12,GMML: Zapallo Loche,76,15
+476,Achiote,LIM,10.00,2026-11-12,GMML: Achiote,17,15
+477,Cebolla blanca,LIM,2.80,2026-11-12,GMML: Cebolla Blanca,31,15
+478,Cebolla roja,LIM,2.90,2026-11-12,GMML: Cebolla Roja,6,15
+479,Platano,LIM,1.90,2026-11-12,GMML: Plátano Bellaco,3,15
+480,Manzana,LIM,4.00,2026-11-12,GMML: Manzana Israel,53,15
+481,Sandia,LIM,1.20,2026-11-12,GMML: Sandía,72,15
+482,Pina,LIM,1.67,2026-11-12,GMML: Piña Golden,68,15
+483,Palta,LIM,6.00,2026-11-12,GMML: Palta Hall,13,15
+484,Zanahoria,LIM,2.89,2026-11-12,GMML: Zanahoria,7,15
+485,Caigua,LIM,3.58,2026-11-12,GMML: Caigua,28,15
+486,Apio,LIM,6.00,2026-11-12,GMML: Apio,24,15
+487,Aji escabeche,LIM,3.50,2026-11-12,GMML: Ají Escabeche,19,15
+488,Arveja verde,LIM,6.50,2026-11-12,GMML: Arveja Verde,25,15
+489,Betarraga,LIM,4.40,2026-11-12,GMML: Betarraga,26,15
+490,Calabaza,LIM,1.25,2026-11-12,GMML: Calabaza Criolla,29,15
+491,Camote,LIM,1.00,2026-11-12,GMML: Camote Amarillo,9,15
+492,Camote,LIM,1.60,2026-11-12,GMML: Camote Morado,9,15
+493,Papa amarilla,LIM,5.20,2026-11-12,GMML: Papa Amarilla,8,15
+494,Papa,LIM,3.00,2026-11-12,GMML: Papa Peruanita,62,15
+495,Papa,LIM,2.50,2026-11-12,GMML: Papa Negra Andina,62,15
+496,Papa,LIM,1.90,2026-11-12,GMML: Papa Yungay,62,15
+497,Aji escabeche,LIM,4.00,2026-11-16,GMML: Ají Escabeche,19,15
+498,Rocoto,LIM,2.50,2026-11-16,GMML: Ají Rocoto,71,15
+499,Ajo,LIM,5.00,2026-11-16,GMML: Ajo Napuri,21,15
+500,Albahaca,LIM,3.85,2026-11-16,GMML: Albahaca,22,15
+501,Alcachofa,LIM,5.00,2026-11-16,GMML: Alcachofa,23,15
+502,Arveja verde,LIM,6.00,2026-11-16,GMML: Arveja Verde,25,15
+503,Betarraga,LIM,4.67,2026-11-16,GMML: Betarraga,26,15
+504,Caigua,LIM,3.33,2026-11-16,GMML: Caigua,28,15
+505,Camote,LIM,1.60,2026-11-16,GMML: Camote Morado,9,15
+506,Papa amarilla,LIM,4.20,2026-11-16,GMML: Papa Amarilla,8,15
+507,Papa,LIM,2.50,2026-11-16,GMML: Papa Negra Andina,62,15
+508,Papa,LIM,2.00,2026-11-16,GMML: Papa Yungay,62,15
+509,Papa,LIM,3.00,2026-11-16,GMML: Papa Huayro,62,15
+510,Papa,LIM,2.50,2026-11-16,GMML: Papa Huamantanga,62,15
+511,Papa,LIM,2.80,2026-11-16,GMML: Papa Única,62,15
+512,Cebolla roja,LIM,2.60,2026-11-16,GMML: Cebolla Roja,6,15
+513,Cebolla blanca,LIM,2.80,2026-11-16,GMML: Cebolla Blanca,31,15
+514,Tomate,LIM,4.25,2026-11-16,GMML: Tomate Katia,5,15
+515,Pepinillo,LIM,0.67,2026-11-16,GMML: Pepinillo,64,15
+516,Vainita,LIM,3.80,2026-11-16,GMML: Vainita,74,15
+517,Poro,LIM,2.69,2026-11-16,GMML: Poro,69,15
+518,Aguaymanto,LIM,4.50,2026-11-16,GMML: Aguaymanto,18,15
+519,Carambola,LIM,2.80,2026-11-16,GMML: Carambola,30,15
+520,Granadilla,LIM,4.50,2026-11-16,GMML: Granadilla,44,15
+521,Pera,LIM,7.50,2026-11-16,GMML: Pera de Agua,66,15
+522,Sandia,LIM,1.20,2026-11-16,GMML: Sandía,72,15
+523,Durazno,LIM,5.00,2026-11-16,GMML: Durazno,41,15
+524,Platano,LIM,2.00,2026-11-16,GMML: Plátano Seda,3,15
+525,Uva,LIM,5.00,2026-11-16,GMML: Uva Italia,4,15
+526,Mango,LIM,6.00,2026-11-16,GMML: Mango Kent,1,15
+527,Pina,LIM,1.56,2026-11-16,GMML: Piña Golden,68,15
+528,Maracuya,LIM,3.80,2026-11-16,GMML: Maracuyá,55,15
+529,Aji escabeche,LIM,3.50,2026-11-17,GMML: Ají Escabeche,19,15
+530,Aji montana,LIM,4.50,2026-11-17,GMML: Ají Montaña,20,15
+531,Ajo,LIM,5.00,2026-11-17,GMML: Ajo Napuri,21,15
+532,Ajo,LIM,8.50,2026-11-17,GMML: Ajo Pelado,21,15
+533,Albahaca,LIM,3.85,2026-11-17,GMML: Albahaca,22,15
+534,Arveja verde,LIM,6.30,2026-11-17,GMML: Arveja Verde,25,15
+535,Betarraga,LIM,4.67,2026-11-17,GMML: Betarraga,26,15
+536,Caigua,LIM,3.75,2026-11-17,GMML: Caigua,28,15
+537,Camote,LIM,1.60,2026-11-17,GMML: Camote Morado,9,15
+538,Papa amarilla,LIM,4.00,2026-11-17,GMML: Papa Amarilla,8,15
+539,Papa,LIM,3.00,2026-11-17,GMML: Papa Peruanita,62,15
+540,Papa,LIM,1.90,2026-11-17,GMML: Papa Yungay,62,15
+541,Papa,LIM,1.90,2026-11-17,GMML: Papa Blanca,62,15
+542,Papa,LIM,2.80,2026-11-17,GMML: Papa Huamantanga,62,15
+543,Papa,LIM,2.80,2026-11-17,GMML: Papa Única,62,15
+544,Cebolla roja,LIM,2.70,2026-11-17,GMML: Cebolla Roja,6,15
+545,Cebolla blanca,LIM,2.80,2026-11-17,GMML: Cebolla Blanca,31,15
+546,Zanahoria,LIM,4.00,2026-11-17,GMML: Zanahoria,7,15
+547,Pepinillo,LIM,0.67,2026-11-17,GMML: Pepinillo,64,15
+548,Vainita,LIM,3.70,2026-11-17,GMML: Vainita,74,15
+549,Poro,LIM,2.69,2026-11-17,GMML: Poro,69,15
+550,Aguaymanto,LIM,4.50,2026-11-17,GMML: Aguaymanto,18,15
+551,Carambola,LIM,2.80,2026-11-17,GMML: Carambola,30,15
+552,Granadilla,LIM,4.50,2026-11-17,GMML: Granadilla,44,15
+553,Pera,LIM,7.00,2026-11-17,GMML: Pera de Agua,66,15
+554,Sandia,LIM,1.20,2026-11-17,GMML: Sandía,72,15
+555,Durazno,LIM,5.00,2026-11-17,GMML: Durazno,41,15
+556,Platano,LIM,1.80,2026-11-17,GMML: Plátano Bellaco,3,15
+557,Uva,LIM,5.00,2026-11-17,GMML: Uva Italia,4,15
+558,Mango,LIM,6.00,2026-11-17,GMML: Mango Kent,1,15
+559,Pina,LIM,1.56,2026-11-17,GMML: Piña Golden,68,15
+560,Maracuya,LIM,3.60,2026-11-17,GMML: Maracuyá,55,15
+561,Zanahoria,LIM,3.94,2026-11-20,GMML: Zanahoria,7,15
+562,Aji escabeche,LIM,4.40,2026-11-20,GMML: Ají Escabeche,19,15
+563,Aji montana,LIM,5.25,2026-11-20,GMML: Ají Montaña,20,15
+564,Ajo,LIM,5.13,2026-11-20,GMML: Ajo Napuri,21,15
+565,Ajo,LIM,8.13,2026-11-20,GMML: Ajo Pelado,21,15
+566,Albahaca,LIM,5.31,2026-11-20,GMML: Albahaca,22,15
+567,Papa amarilla,LIM,4.38,2026-11-20,GMML: Papa Amarilla,8,15
+568,Papa,LIM,3.15,2026-11-20,GMML: Papa Huayro,62,15
+569,Papa,LIM,2.45,2026-11-20,GMML: Papa Negra Andina,62,15
+570,Papa,LIM,3.63,2026-11-20,GMML: Papa Peruanita,62,15
+571,Papa,LIM,2.95,2026-11-20,GMML: Papa Huamantanga,62,15
+572,Papa,LIM,2.75,2026-11-20,GMML: Papa Única,62,15
+573,Papa,LIM,2.98,2026-11-20,GMML: Papa Canchán,62,15
+574,Alcachofa,LIM,5.94,2026-11-20,GMML: Alcachofa (fecha inferida),23,15
+575,Apio,LIM,7.33,2026-11-20,GMML: Apio (fecha inferida),24,15
+576,Arveja verde,LIM,6.50,2026-11-20,GMML: Arveja Verde (fecha inferida),25,15
+577,Betarraga,LIM,5.33,2026-11-20,GMML: Betarraga (fecha inferida),26,15
+578,Caigua,LIM,4.27,2026-11-20,GMML: Caigua (fecha inferida),28,15
+579,Camote,LIM,1.38,2026-11-20,GMML: Camote Amarillo (fecha inferida),9,15
+580,Camote,LIM,2.18,2026-11-20,GMML: Camote Morado (fecha inferida),9,15
+581,Yuca,LIM,1.93,2026-11-20,GMML: Yuca (fecha inferida),10,15
+582,Cebolla roja,LIM,2.98,2026-11-20,GMML: Cebolla Roja (fecha inferida),6,15
+583,Cebolla blanca,LIM,2.70,2026-11-20,GMML: Cebolla Blanca (fecha inferida),31,15
+584,Haba verde,LIM,3.10,2026-11-20,GMML: Haba Verde (fecha inferida),45,15
+585,Limon,LIM,2.68,2026-11-20,GMML: Limón (fecha inferida),2,15
+586,Maiz morado,LIM,4.99,2026-11-20,GMML: Maíz Morado (fecha inferida),52,15
+587,Zapallo,LIM,6.17,2026-11-20,GMML: Zapallo Loche (fecha inferida),76,15
+588,Aguaymanto,LIM,5.00,2026-11-20,GMML: Aguaymanto (fecha inferida),18,15
+589,Durazno,LIM,5.50,2026-11-20,GMML: Durazno (fecha inferida),41,15
+590,Platano,LIM,2.06,2026-11-20,GMML: Plátano Seda (fecha inferida),3,15
+591,Granadilla,LIM,5.38,2026-11-20,GMML: Granadilla (fecha inferida),44,15
+592,Uva,LIM,5.50,2026-11-20,GMML: Uva Italia (fecha inferida),4,15
+593,Acelga,LIM,4.00,2026-11-24,GMML: Acelga,16,15
+594,Aji escabeche,LIM,4.95,2026-11-24,GMML: Ají Escabeche,19,15
+595,Aji montana,LIM,5.63,2026-11-24,GMML: Ají Montaña,20,15
+596,Ajo,LIM,5.88,2026-11-24,GMML: Ajo Napuri,21,15
+597,Ajo,LIM,9.13,2026-11-24,GMML: Ajo Pelado,21,15
+598,Albahaca,LIM,4.73,2026-11-24,GMML: Albahaca,22,15
+599,Papa amarilla,LIM,4.43,2026-11-24,GMML: Papa Amarilla,8,15
+600,Papa,LIM,3.77,2026-11-24,GMML: Papa Huayro,62,15
+601,Papa,LIM,2.53,2026-11-24,GMML: Papa Negra Andina,62,15
+602,Papa,LIM,3.50,2026-11-24,GMML: Papa Peruanita,62,15
+603,Papa,LIM,2.83,2026-11-24,GMML: Papa Huamantanga,62,15
+604,Papa,LIM,3.15,2026-11-24,GMML: Papa Única,62,15
+605,Papa,LIM,2.83,2026-11-24,GMML: Papa Canchán,62,15
+606,Limon,LIM,2.47,2026-11-25,GMML: Limón,2,15
+607,Aji escabeche,LIM,5.03,2026-11-25,GMML: Ají Escabeche,19,15
+608,Aji montana,LIM,5.00,2026-11-25,GMML: Ají Montaña,20,15
+609,Ajo,LIM,5.75,2026-11-25,GMML: Ajo Napuri,21,15
+610,Ajo,LIM,9.13,2026-11-25,GMML: Ajo Pelado,21,15
+611,Albahaca,LIM,5.46,2026-11-25,GMML: Albahaca,22,15
+612,Papa amarilla,LIM,4.50,2026-11-25,GMML: Papa Amarilla,8,15
+613,Papa,LIM,3.83,2026-11-25,GMML: Papa Huayro,62,15
+614,Papa,LIM,2.53,2026-11-25,GMML: Papa Negra Andina,62,15
+615,Papa,LIM,3.70,2026-11-25,GMML: Papa Peruanita,62,15
+616,Papa,LIM,2.95,2026-11-25,GMML: Papa Huamantanga,62,15
+617,Yuca,LIM,1.93,2026-11-25,GMML: Yuca,10,15
+618,Zapallo,LIM,6.17,2026-11-25,GMML: Zapallo Loche,76,15
+619,Alcachofa,LIM,5.94,2026-11-25,GMML: Alcachofa,23,15
+620,Apio,LIM,6.83,2026-11-25,GMML: Apio,24,15
+621,Arveja verde,LIM,5.35,2026-11-25,GMML: Arveja Verde,25,15
+622,Betarraga,LIM,5.40,2026-11-25,GMML: Betarraga,26,15
+623,Caigua,LIM,4.27,2026-11-25,GMML: Caigua,28,15
+624,Camote,LIM,1.39,2026-11-25,GMML: Camote Amarillo,9,15
+625,Camote,LIM,2.25,2026-11-25,GMML: Camote Morado,9,15
+626,Coliflor,LIM,1.18,2026-11-25,GMML: Coliflor,39,15
+627,Cebolla roja,LIM,3.38,2026-11-25,GMML: Cebolla Roja,6,15
+628,Cebolla blanca,LIM,2.73,2026-11-25,GMML: Cebolla Blanca,31,15
+629,Haba verde,LIM,3.08,2026-11-25,GMML: Haba Verde,45,15
+630,Hierba buena,LIM,2.09,2026-11-25,GMML: Hierba Buena,46,15
+631,Maiz morado,LIM,4.27,2026-11-25,GMML: Maíz Morado,52,15
+632,Zanahoria,LIM,3.95,2026-11-25,GMML: Zanahoria,7,15
+633,Tomate,LIM,3.25,2026-11-25,GMML: Tomate Katia,5,15
+634,Carambola,LIM,3.08,2026-11-25,GMML: Carambola,30,15
+635,Platano,LIM,2.73,2026-11-25,GMML: Plátano Isla,3,15
+636,Platano,LIM,2.06,2026-11-25,GMML: Plátano Seda,3,15
+637,Granadilla,LIM,5.00,2026-11-25,GMML: Granadilla,44,15
+638,Manzana,LIM,4.50,2026-11-25,GMML: Manzana Delicia,53,15
+639,Limon,LIM,2.36,2026-11-26,GMML: Limón,2,15
+640,Aji escabeche,LIM,4.30,2026-11-26,GMML: Ají Escabeche,19,15
+641,Aji montana,LIM,4.00,2026-11-26,GMML: Ají Montaña,20,15
+642,Ajo,LIM,5.75,2026-11-26,GMML: Ajo Napuri,21,15
+643,Ajo,LIM,9.13,2026-11-26,GMML: Ajo Pelado,21,15
+644,Albahaca,LIM,5.46,2026-11-26,GMML: Albahaca,22,15
+645,Papa amarilla,LIM,4.50,2026-11-26,GMML: Papa Amarilla,8,15
+646,Papa,LIM,3.83,2026-11-26,GMML: Papa Huayro,62,15
+647,Papa,LIM,2.53,2026-11-26,GMML: Papa Negra Andina,62,15
+648,Papa,LIM,3.70,2026-11-26,GMML: Papa Peruanita,62,15
+649,Papa,LIM,2.95,2026-11-26,GMML: Papa Huamantanga,62,15
+650,Yuca,LIM,1.93,2026-11-26,GMML: Yuca,10,15
+651,Zapallo,LIM,6.17,2026-11-26,GMML: Zapallo Loche,76,15
+652,Alcachofa,LIM,5.88,2026-11-26,GMML: Alcachofa,23,15
+653,Apio,LIM,6.67,2026-11-26,GMML: Apio,24,15
+654,Arveja verde,LIM,5.00,2026-11-26,GMML: Arveja Verde,25,15
+655,Betarraga,LIM,5.40,2026-11-26,GMML: Betarraga,26,15
+656,Caigua,LIM,4.06,2026-11-26,GMML: Caigua,28,15
+657,Camote,LIM,1.39,2026-11-26,GMML: Camote Amarillo,9,15
+658,Camote,LIM,2.25,2026-11-26,GMML: Camote Morado,9,15
+659,Coliflor,LIM,1.18,2026-11-26,GMML: Coliflor,39,15
+660,Cebolla roja,LIM,3.38,2026-11-26,GMML: Cebolla Roja,6,15
+661,Cebolla blanca,LIM,2.73,2026-11-26,GMML: Cebolla Blanca,31,15
+662,Haba verde,LIM,3.25,2026-11-26,GMML: Haba Verde,45,15
+663,Hierba buena,LIM,2.09,2026-11-26,GMML: Hierba Buena,46,15
+664,Maiz morado,LIM,4.75,2026-11-26,GMML: Maíz Morado,52,15
+665,Zanahoria,LIM,3.83,2026-11-26,GMML: Zanahoria,7,15
+666,Tomate,LIM,3.25,2026-11-26,GMML: Tomate Katia,5,15
+667,Carambola,LIM,3.08,2026-11-26,GMML: Carambola,30,15
+668,Platano,LIM,2.73,2026-11-26,GMML: Plátano Isla,3,15
+669,Platano,LIM,2.06,2026-11-26,GMML: Plátano Seda,3,15
+670,Granadilla,LIM,5.00,2026-11-26,GMML: Granadilla,44,15
+671,Sandia,LIM,1.28,2026-11-26,GMML: Sandía,72,15
+672,Limon,LIM,3.05,2026-12-01,GMML: Limón,2,15
+673,Aji escabeche,LIM,4.18,2026-12-01,GMML: Ají Escabeche,19,15
+674,Aji montana,LIM,3.88,2026-12-01,GMML: Ají Montaña,20,15
+675,Ajo,LIM,5.50,2026-12-01,GMML: Ajo Napuri,21,15
+676,Ajo,LIM,8.63,2026-12-01,GMML: Ajo Pelado,21,15
+677,Albahaca,LIM,5.96,2026-12-01,GMML: Albahaca,22,15
+678,Papa amarilla,LIM,4.53,2026-12-01,GMML: Papa Amarilla,8,15
+679,Papa,LIM,3.90,2026-12-01,GMML: Papa Huayro,62,15
+680,Pepinillo,LIM,1.42,2026-12-01,GMML: Pepinillo,64,15
+681,Poro,LIM,3.56,2026-12-01,GMML: Poro,69,15
+682,Rabanito,LIM,5.17,2026-12-01,GMML: Rabanito,70,15
+683,Yuca,LIM,1.78,2026-12-01,GMML: Yuca,10,15
+684,Zapallo,LIM,6.17,2026-12-01,GMML: Zapallo Loche,76,15
+685,Alcachofa,LIM,5.81,2026-12-01,GMML: Alcachofa,23,15
+686,Apio,LIM,6.83,2026-12-01,GMML: Apio,24,15
+687,Arveja verde,LIM,5.20,2026-12-01,GMML: Arveja Verde,25,15
+688,Betarraga,LIM,5.57,2026-12-01,GMML: Betarraga,26,15
+689,Caigua,LIM,4.17,2026-12-01,GMML: Caigua,28,15
+690,Camote,LIM,1.24,2026-12-01,GMML: Camote Amarillo,9,15
+691,Camote,LIM,2.30,2026-12-01,GMML: Camote Morado,9,15
+692,Coliflor,LIM,1.18,2026-12-01,GMML: Coliflor,39,15
+693,Cebolla roja,LIM,3.55,2026-12-01,GMML: Cebolla Roja,6,15
+694,Cebolla blanca,LIM,2.65,2026-12-01,GMML: Cebolla Blanca,31,15
+695,Haba verde,LIM,2.75,2026-12-01,GMML: Haba Verde,45,15
+696,Hierba buena,LIM,2.65,2026-12-01,GMML: Hierba Buena,46,15
+697,Maiz morado,LIM,4.50,2026-12-01,GMML: Maíz Morado,52,15
+698,Zanahoria,LIM,3.89,2026-12-01,GMML: Zanahoria,7,15
+699,Tomate,LIM,4.75,2026-12-01,GMML: Tomate Katia,5,15
+700,Carambola,LIM,3.15,2026-12-01,GMML: Carambola,30,15
+701,Platano,LIM,2.55,2026-12-01,GMML: Plátano Isla,3,15
+702,Platano,LIM,2.06,2026-12-01,GMML: Plátano Seda,3,15
+703,Granadilla,LIM,5.25,2026-12-01,GMML: Granadilla,44,15
+704,Sandia,LIM,1.15,2026-12-01,GMML: Sandía,72,15
+705,Alcachofa,LIM,5.75,2026-12-02,GMML: Alcachofa,23,15
+706,Apio,LIM,7.17,2026-12-02,GMML: Apio,24,15
+707,Calabaza,LIM,1.29,2026-12-02,GMML: Calabaza,29,15
+708,Betarraga,LIM,5.60,2026-12-02,GMML: Betarraga,26,15
+709,Caigua,LIM,3.92,2026-12-02,GMML: Caigua,28,15
+710,Camote,LIM,1.35,2026-12-02,GMML: Camote Amarillo,9,15
+711,Camote,LIM,2.25,2026-12-02,GMML: Camote Morado,9,15
+712,Coliflor,LIM,1.17,2026-12-02,GMML: Coliflor,39,15
+713,Cebolla roja,LIM,3.55,2026-12-02,GMML: Cebolla Roja,6,15
+714,Cebolla blanca,LIM,2.65,2026-12-02,GMML: Cebolla Blanca,31,15
+715,Haba verde,LIM,2.95,2026-12-02,GMML: Haba Verde,45,15
+716,Hierba buena,LIM,2.65,2026-12-02,GMML: Hierba Buena,46,15
+717,Maiz morado,LIM,3.75,2026-12-02,GMML: Maíz Morado,52,15
+718,Zanahoria,LIM,3.89,2026-12-02,GMML: Zanahoria,7,15
+719,Tomate,LIM,4.75,2026-12-02,GMML: Tomate Katia,5,15
+720,Carambola,LIM,3.15,2026-12-02,GMML: Carambola,30,15
+721,Platano,LIM,2.58,2026-12-02,GMML: Plátano Isla,3,15
+722,Platano,LIM,2.05,2026-12-02,GMML: Plátano Seda,3,15
+723,Granadilla,LIM,5.25,2026-12-02,GMML: Granadilla,44,15
+724,Sandia,LIM,1.23,2026-12-02,GMML: Sandía,72,15
+725,Arveja verde,LIM,3.93,2026-12-02,GMML: Arveja Verde,25,15
+726,Choclo,LIM,4.04,2026-12-02,GMML: Choclo,35,15
+727,Aji escabeche,LIM,4.25,2026-12-02,GMML: Ají Escabeche,19,15
+728,Ajo,LIM,5.75,2026-12-02,GMML: Ajo Napuri,21,15
+729,Ajo,LIM,9.63,2026-12-02,GMML: Ajo Pelado,21,15
+730,Albahaca,LIM,5.31,2026-12-02,GMML: Albahaca,22,15
+731,Papa amarilla,LIM,4.80,2026-12-02,GMML: Papa Amarilla,8,15
+732,Papa,LIM,3.83,2026-12-02,GMML: Papa Huayro,62,15
+733,Pepinillo,LIM,1.42,2026-12-02,GMML: Pepinillo,64,15
+734,Poro,LIM,3.56,2026-12-02,GMML: Poro,69,15
+735,Rabanito,LIM,6.84,2026-12-02,GMML: Rabanito,70,15
+736,Yuca,LIM,1.90,2026-12-02,GMML: Yuca,10,15
+737,Zapallo,LIM,6.17,2026-12-02,GMML: Zapallo Loche,76,15
