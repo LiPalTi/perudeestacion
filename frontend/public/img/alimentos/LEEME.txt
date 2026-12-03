@@ -1,16 +1,15 @@
-Coloca aqui las imagenes de los alimentos, una por alimento.
+Imagenes de los alimentos
+=========================
 
-Nombre del archivo: el nombre del alimento en minusculas, sin tildes y con guiones en lugar de espacios.
-Formatos aceptados: .webp, .jpg o .png (se busca en ese orden).
+Las fotos de esta carpeta son copias locales de Wikimedia Commons (licencias libres; el autor y la
+licencia estan en la pagina de cada archivo, enlazada en la ficha del alimento y en la pagina Fuentes).
+Las descarga el flujo de GitHub Actions "Actualizar recursos" (.github/scripts/descargar_imagenes.sh).
 
-Ejemplos:
-  Mango          -> mango.webp
-  Platano        -> platano.jpg
-  Cebolla roja   -> cebolla-roja.webp
-  Papa amarilla  -> papa-amarilla.png
-  Limon          -> limon.webp
+Para poner o cambiar una imagen:
+1. Guarda la foto con el nombre del alimento en minusculas, sin tildes y con guiones:
+   mango.jpg, limon.jpg, cebolla-roja.jpg, papa-amarilla.jpg, arandano.jpg
+2. Formatos aceptados: .jpg, .webp o .png (se prueba en ese orden). Recomendado: 500 x 500 px y menos de 150 KB.
+3. Recarga la pagina.
 
-Recomendado: imagen cuadrada de 600 x 600 px, menos de 150 KB.
-Si un alimento tiene una URL en el campo "URL de imagen" del panel de administracion, se usa esa URL primero.
-
-Ejemplo incluido: mango.webp (dibujo simple de prueba). Reemplazalo por una foto propia con el mismo nombre.
+Orden en que la aplicacion busca la imagen: primero el enlace "URL de imagen" guardado en el alimento
+(panel de administracion), luego el archivo de esta carpeta y al final public/img/sin-imagen.svg.

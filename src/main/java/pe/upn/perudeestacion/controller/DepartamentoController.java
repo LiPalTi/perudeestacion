@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
@@ -13,6 +15,7 @@ import pe.upn.perudeestacion.service.DepartamentoService;
 
 @RestController
 @RequestMapping("/api/v1/departamentos")
+@Tag(name = "Departamentos", description = "24 departamentos y el Callao")
 public class DepartamentoController {
 
     private final DepartamentoService service;

@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -14,6 +16,7 @@ import pe.upn.perudeestacion.service.SimulacionService;
 
 @RestController
 @RequestMapping("/api/v1/simulaciones")
+@Tag(name = "Simulador", description = "Racion minima del hogar ante una emergencia")
 public class SimulacionController {
 
     private final SimulacionService service;

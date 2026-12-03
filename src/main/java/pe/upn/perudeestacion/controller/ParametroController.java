@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
@@ -17,6 +19,7 @@ import pe.upn.perudeestacion.service.ParametroService;
 /** Parametros del simulador. Solo ADMIN (lectura y escritura). */
 @RestController
 @RequestMapping("/api/v1/parametros-simulador")
+@Tag(name = "Parametros del simulador", description = "Valores de la formula (solo ADMIN)")
 public class ParametroController {
 
     private final ParametroService service;

@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.net.URI;
 import java.util.List;
 
@@ -22,6 +24,7 @@ import pe.upn.perudeestacion.service.AlertaService;
 
 @RestController
 @RequestMapping("/api/v1/alertas")
+@Tag(name = "El Nino - alertas", description = "Comunicados ENFEN y alerta vigente")
 public class AlertaController {
 
     private final AlertaService service;

@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.net.URI;
 import java.util.List;
 
@@ -25,6 +27,7 @@ import pe.upn.perudeestacion.service.AlimentoService;
 
 @RestController
 @RequestMapping("/api/v1/alimentos")
+@Tag(name = "Alimentos", description = "Catalogo, ficha y calendario de 12 meses")
 public class AlimentoController {
 
     private final AlimentoService service;

@@ -1,0 +1,9 @@
+.git
+.github
+.mvn
+frontend
+docs
+target
+*.md
+.env
+.env.*

@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.net.URI;
 import java.util.List;
 
@@ -20,6 +22,7 @@ import pe.upn.perudeestacion.service.ProgramaApoyoService;
 
 @RestController
 @RequestMapping("/api/v1/programas-apoyo")
+@Tag(name = "Programas de apoyo", description = "Programas del Estado y sus requisitos")
 public class ProgramaApoyoController {
 
     private final ProgramaApoyoService service;

@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.net.URI;
 
 import org.springframework.http.ResponseEntity;
@@ -19,6 +21,7 @@ import pe.upn.perudeestacion.service.ImpactoService;
 
 @RestController
 @RequestMapping("/api/v1/impactos")
+@Tag(name = "El Nino - impactos", description = "Impactos por departamento y alimentos con riesgo de alza")
 public class ImpactoController {
 
     private final ImpactoService service;

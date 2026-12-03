@@ -1,0 +1,42 @@
+<section class="portada py-4">
+  <div class="container-xl">
+    <h1 class="mb-1">Fuentes de los datos</h1>
+    <p class="mb-0">Temporadas, precios, alertas e imágenes provienen de instituciones públicas y fuentes abiertas.</p>
+  </div>
+</section>
+
+<div class="container-xl py-4">
+  <div class="panel mb-4 small">
+    <strong>Cómo se leen los datos.</strong> Temporada <em>Alta</em> son los meses de cosecha o de pesca que indica la fuente;
+    <em>Media</em>, el mes anterior y el posterior; <em>Baja</em>, el resto del año. Solo se muestran los departamentos que la fuente
+    nombra como productores. Los precios son mayoristas de Lima por kilogramo, con la fecha de publicación; el precio al consumidor es mayor.
+  </div>
+
+  @if (error()) {
+    <div class="alert alert-danger" role="alert">{{ error() }}</div>
+  }
+  @if (cargando()) {
+    <div class="text-center py-5"><div class="spinner-border text-success" role="status"><span class="visually-hidden">Cargando</span></div></div>
+  }
+
+  @for (g of grupos(); track g.tema) {
+    <section class="mb-4">
+      <h2 class="h5">{{ g.tema }}</h2>
+      <div class="table-responsive panel p-0">
+        <table class="table mb-0 align-middle" [attr.id]="'fuentes-' + $index">
+          <thead><tr><th>Institución</th><th>Documento</th><th>Fecha</th><th>Se usa para</th></tr></thead>
+          <tbody>
+            @for (f of g.lista; track f.id) {
+              <tr class="fuente">
+                <td class="small">{{ f.institucion }}</td>
+                <td><a [href]="f.url" target="_blank" rel="noopener">{{ f.titulo }}</a></td>
+                <td class="small text-nowrap">{{ f.fecha ? (f.fecha | date: 'd MMM y') : '—' }}</td>
+                <td class="small texto-suave">{{ f.uso }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  }
+</div>

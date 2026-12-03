@@ -7,7 +7,7 @@ import { ApiService } from '../../core/api.service';
 import { leerProblema } from '../../core/errores';
 import { Calendario, FichaAlimento, MESES } from '../../core/models';
 import { SeleccionService } from '../../core/seleccion.service';
-import { ImagenAlimento } from '../../shared/imagen-alimento';
+import { ImagenAlimento, paginaCredito } from '../../shared/imagen-alimento';
 import { Nivel } from '../../shared/nivel';
 
 @Component({
@@ -27,6 +27,8 @@ export class Ficha {
   protected readonly error = signal<string | null>(null);
 
   /** Precio mas reciente del departamento elegido; si no hay, el mas reciente de cualquier departamento. */
+  protected readonly credito = computed(() => paginaCredito(this.ficha()?.alimento.imagenUrl));
+  protected readonly tieneCalendario = computed(() => (this.calendario()?.meses ?? []).some((m) => !!m.nivel));
   protected readonly precio = computed(() => {
     const precios = this.ficha()?.preciosRecientes ?? [];
     return precios.find((p) => p.departamento === this.seleccion.departamento()) ?? precios[0] ?? null;

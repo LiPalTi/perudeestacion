@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
@@ -18,6 +20,7 @@ import pe.upn.perudeestacion.security.TokenService;
 /** POST /api/v1/auth/login: valida credenciales y devuelve el access token (flujo visto en clase). */
 @RestController
 @RequestMapping("/api/v1/auth")
+@Tag(name = "Autenticacion", description = "Login del administrador; devuelve el token JWT")
 public class AuthController {
 
     private final AuthenticationManager authenticationManager;

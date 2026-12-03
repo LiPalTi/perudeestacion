@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.net.URI;
 import java.util.List;
 
@@ -21,6 +23,7 @@ import pe.upn.perudeestacion.service.PrecioService;
 
 @RestController
 @RequestMapping("/api/v1/precios")
+@Tag(name = "Precios", description = "Precios de referencia por kg")
 public class PrecioController {
 
     private final PrecioService service;

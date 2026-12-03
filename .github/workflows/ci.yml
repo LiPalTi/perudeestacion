@@ -58,10 +58,16 @@ jobs:
           psql -h localhost -U postgres -At -F ' ' -c "
             SELECT 'departamento', count(*) FROM departamento UNION ALL
             SELECT 'temporada', count(*) FROM temporada UNION ALL
+            SELECT 'alimento', count(*) FROM alimento UNION ALL
+            SELECT 'precio_referencia', count(*) FROM precio_referencia UNION ALL
+            SELECT 'fuente_dato', count(*) FROM fuente_dato UNION ALL
             SELECT 'simulacion', count(*) FROM simulacion UNION ALL
             SELECT 'usuario_admin', count(*) FROM usuario_admin" | tee conteos.txt
           grep -qx "departamento 25" conteos.txt
-          grep -qx "temporada 360" conteos.txt
+          grep -qx "temporada 336" conteos.txt
+          grep -qx "alimento 15" conteos.txt
+          grep -qx "precio_referencia 22" conteos.txt
+          grep -qx "fuente_dato 12" conteos.txt
           grep -qx "simulacion 8" conteos.txt
           grep -qx "usuario_admin 1" conteos.txt
 
@@ -73,6 +79,14 @@ jobs:
           for i in $(seq 1 60); do curl -sf http://localhost:8080/api/v1/departamentos > /dev/null && break; sleep 2; done
           curl -sf http://localhost:8080/api/v1/departamentos > /dev/null
 
+      - name: Documentacion de la API (OpenAPI y Swagger UI) y estado del servicio
+        run: |
+          curl -sf http://localhost:8080/v3/api-docs -o resultados-openapi.json
+          python3 -c "import json; d=json.load(open('resultados-openapi.json')); print(d['info']['title'], d['info']['version'], '-', len(d['paths']), 'rutas documentadas')"
+          curl -sf -o /dev/null http://localhost:8080/swagger-ui/index.html && echo "Swagger UI disponible"
+          curl -sf http://localhost:8080/actuator/health | tee /dev/stderr | grep -q '"UP"'
+          curl -sf http://localhost:8080/api/v1/fuentes | python3 -c "import json,sys; print(len(json.load(sys.stdin)), 'fuentes publicadas')"
+
       - uses: actions/setup-node@v5
         with:
           node-version: "22"
@@ -81,6 +95,8 @@ jobs:
 
       - name: Compilar el frontend Angular
         working-directory: frontend
+        env:
+          API_URL: http://localhost:8080/api/v1
         run: |
           npm ci --no-audit --no-fund
           npm run build
@@ -119,6 +135,31 @@ jobs:
           echo "Codigo HTTP con la base caida: $code"
           test "$code" = "503"
 
+      - name: Imagen Docker para Render (compila y responde con la base de prueba)
+        run: |
+          docker build -t perudeestacion-api .
+          docker run -d --name api --network host \
+            -e DB_URL=jdbc:postgresql://localhost:5432/postgres -e DB_USER=postgres -e DB_PASSWORD=postgres \
+            -e JWT_SECRET="$JWT_SECRET" -e ADMIN_EMAIL=admin@perudeestacion.pe -e ADMIN_PASSWORD="$ADMIN_PASSWORD" \
+            -e PORT=8082 perudeestacion-api
+          for i in $(seq 1 60); do curl -sf http://localhost:8082/actuator/health > /dev/null && break; sleep 2; done
+          curl -sf http://localhost:8082/actuator/health
+          echo
+          curl -sf "http://localhost:8082/api/v1/temporadas?departamento=PIU&mes=11" | python3 -c "import json,sys; r=json.load(sys.stdin)['resultados']; print('Contenedor OK:', [x['nombre'] for x in r])"
+          docker image ls perudeestacion-api --format "Imagen: {{.Repository}} {{.Size}}"
+          docker logs api 2>&1 | grep -E "Started|ERROR" || true
+          docker rm -f api
+
+      - name: Comprobar que las imagenes de los alimentos existen en Wikimedia Commons
+        continue-on-error: true
+        run: |
+          UA="PeruDeEstacion/1.0 (proyecto academico UPN; https://github.com/LiPalTi/perudeestacion)"
+          grep -o "https://commons.wikimedia.org/wiki/Special:FilePath/[^']*" src/main/resources/db/02_datos_iniciales.sql | sort -u | while read -r u; do
+            tipo=$(curl -sL -A "$UA" -o /dev/null -w "%{http_code} %{content_type}" "$u")
+            echo "$tipo  $u"
+          done | tee imagenes.txt
+          ! grep -v "^200 image/" imagenes.txt
+
       - name: Resumen de los arranques
         if: always()
         run: |
@@ -135,3 +176,4 @@ jobs:
           path: |
             arranque-*.log
             resultados/
+            resultados-openapi.json

@@ -1,5 +1,7 @@
 package pe.upn.perudeestacion.controller;
 
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.net.URI;
 
 import org.springframework.http.ResponseEntity;
@@ -24,6 +26,7 @@ import pe.upn.perudeestacion.service.TemporadaService;
 
 @RestController
 @RequestMapping("/api/v1/temporadas")
+@Tag(name = "Temporadas", description = "Que alimentos estan en temporada por departamento y mes")
 public class TemporadaController {
 
     private final TemporadaService service;

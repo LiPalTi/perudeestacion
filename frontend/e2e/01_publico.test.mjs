@@ -8,18 +8,19 @@ describe('Paginas publicas', () => {
   before(async () => { d = await abrirNavegador(); });
   after(async () => { await d?.quit(); });
 
-  it('consulta Piura en noviembre: muestra Mango, la alerta de El Nino y filtra por categoria', async () => {
+  it('consulta Piura en noviembre: muestra Mango y Perico, la alerta de El Nino y filtra por categoria', async () => {
     await ir(d, '/');
     await seleccionar(d, '#sel-departamento', 'Piura');
     await seleccionar(d, '#sel-mes', 'Noviembre');
     await clic(d, '#btn-buscar');
     await esperarTexto(d, '#titulo-consulta', 'Piura');
     await elemento(d, '[data-alimento="Mango"]');
+    await elemento(d, '[data-alimento="Perico"]');
     await esperarTexto(d, '#aviso-nino', 'El Niño');
 
-    await clic(d, 'label[for="cat-VERDURA"]');
+    await clic(d, 'label[for="cat-PESCADO"]');
     await esperarAusencia(d, '[data-alimento="Mango"]');
-    await elemento(d, '[data-alimento="Tomate"]');
+    await elemento(d, '[data-alimento="Perico"]');
     await clic(d, 'label[for="cat-todos"]');
     await elemento(d, '[data-alimento="Mango"]');
   });
@@ -29,6 +30,15 @@ describe('Paginas publicas', () => {
     await esperarTexto(d, '#nombre-ficha', 'Mango');
     const meses = await (await elemento(d, '#calendario')).findElements(By.css('.mes'));
     assert.equal(meses.length, 12);
+    await esperarTexto(d, '#credito-imagen', 'Wikimedia Commons');
+  });
+
+  it('la pagina Fuentes lista el comunicado ENFEN y el calendario de MIDAGRI', async () => {
+    await ir(d, '/fuentes');
+    await esperarTexto(d, 'main', 'ENFEN');
+    await esperarTexto(d, 'main', 'calendario de cosecha');
+    const filas = await d.findElements(By.css('tr.fuente'));
+    assert.ok(filas.length >= 10, `se esperaban al menos 10 fuentes y hay ${filas.length}`);
   });
 
   it('muestra los impactos de El Nino por departamento', async () => {

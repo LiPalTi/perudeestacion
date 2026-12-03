@@ -22,7 +22,8 @@ import org.springframework.transaction.support.TransactionTemplate;
 /**
  * Prepara la base de datos al arrancar, para que un proyecto de Supabase nuevo o restaurado funcione sin pasos
  * manuales: si no existen las tablas ejecuta db/01_esquema.sql, si estan vacias ejecuta db/02_datos_iniciales.sql
- * y si no hay simulaciones carga las de ejemplo de db/03_simulaciones_prueba.sql.
+ * si no hay simulaciones carga las de ejemplo de db/03_simulaciones_prueba.sql y, si falta la tabla de
+ * fuentes, la crea con db/04_fuentes.sql.
  * Cada script corre en una sola transaccion: o se aplica completo o no se aplica nada.
  * Si la base no responde (proyecto pausado, credenciales erroneas) la app arranca igual, registra la causa probable
  * y las peticiones responden 503 hasta que la base vuelva.
@@ -63,6 +64,11 @@ public class BaseDatosInicializador implements ApplicationRunner {
             if (simulaciones != null && simulaciones == 0) {
                 log.info("Sin simulaciones: ejecutando db/03_simulaciones_prueba.sql");
                 ejecutar("db/03_simulaciones_prueba.sql");
+            }
+            Boolean hayFuentes = jdbc.queryForObject("SELECT to_regclass('public.fuente_dato') IS NOT NULL", Boolean.class);
+            if (!Boolean.TRUE.equals(hayFuentes)) {
+                log.info("Sin tabla de fuentes: ejecutando db/04_fuentes.sql");
+                ejecutar("db/04_fuentes.sql");
             }
             log.info("Base de datos lista");
         } catch (DataAccessException | TransactionException e) {

@@ -11,6 +11,9 @@
         <div class="tarjeta-imagen rounded-4 overflow-hidden">
           <app-imagen-alimento [nombre]="f.alimento.nombre" [imagenUrl]="f.alimento.imagenUrl" />
         </div>
+        @if (credito(); as c) {
+          <p class="small texto-suave mt-2 mb-0" id="credito-imagen">Imagen: <a [href]="c" target="_blank" rel="noopener">Wikimedia Commons</a> (autor y licencia en la página del archivo)</p>
+        }
       </div>
       <div class="col-12 col-md-7 col-lg-8 d-flex flex-column gap-3">
         <div>
@@ -32,6 +35,9 @@
         @if (calendario(); as cal) {
           <section>
             <h2 class="h5">Calendario en {{ cal.departamento }}</h2>
+            @if (!tieneCalendario()) {
+              <p class="small texto-suave" id="sin-calendario">No hay calendario oficial de este alimento para el departamento elegido. Prueba con otro departamento o revisa las <a routerLink="/fuentes">fuentes</a>.</p>
+            }
             <div class="calendario" id="calendario">
               @for (m of cal.meses; track m.mes) {
                 <div class="mes" [class.mes-alta]="m.nivel === 'ALTA'" [class.mes-media]="m.nivel === 'MEDIA'"
@@ -40,6 +46,7 @@
                 </div>
               }
             </div>
+            <p class="small texto-suave mt-2 mb-0">Calendario según MIDAGRI y PRODUCE. <a routerLink="/fuentes">Ver fuentes</a></p>
           </section>
         }
 

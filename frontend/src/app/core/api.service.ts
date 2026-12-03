@@ -5,8 +5,7 @@ import { Observable } from 'rxjs';
 import { environment } from '../../environments/environment';
 import {
   Alerta, Alimento, AlimentoRequest, Calendario, Categoria, Centro, ConsultaTemporada, Departamento,
-  DepartamentoDetalle, FichaAlimento, Programa, RacionRequest, RacionResponse, Temporada, TemporadaRequest,
-} from './models';
+  DepartamentoDetalle, FichaAlimento, Programa, RacionRequest, RacionResponse, Temporada, TemporadaRequest, Fuente } from './models';
 
 /** Unico punto de acceso a la API REST de Spring Boot. */
 @Injectable({ providedIn: 'root' })
@@ -46,6 +45,10 @@ export class ApiService {
 
   alertasVigentes(): Observable<Alerta[]> {
     return this.http.get<Alerta[]>(`${this.url}/alertas`, { params: { vigente: true } });
+  }
+
+  fuentes(): Observable<Fuente[]> {
+    return this.http.get<Fuente[]>(`${this.url}/fuentes`);
   }
 
   programas(): Observable<Programa[]> {

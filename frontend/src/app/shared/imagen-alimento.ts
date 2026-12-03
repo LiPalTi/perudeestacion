@@ -8,10 +8,16 @@ export function nombreArchivo(nombre: string): string {
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
+/** Si la imagen viene de Wikimedia Commons, devuelve la pagina del archivo (autor y licencia). */
+export function paginaCredito(url: string | null | undefined): string | null {
+  const m = url?.match(/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?#]+)/);
+  return m ? `https://commons.wikimedia.org/wiki/File:${m[1]}` : null;
+}
+
 /**
  * Imagen de un alimento. Prueba en este orden y usa la primera que exista:
  *  1. la URL guardada en el alimento (campo imagenUrl, editable desde el panel de administracion);
- *  2. un archivo en public/img/alimentos/ con el nombre del alimento: mango.webp, mango.jpg o mango.png;
+ *  2. un archivo en public/img/alimentos/ con el nombre del alimento: mango.jpg, mango.webp o mango.png;
  *  3. la imagen por defecto public/img/sin-imagen.svg.
  */
 @Component({
@@ -25,7 +31,7 @@ export class ImagenAlimento {
 
   private readonly candidatas = computed(() => {
     const archivo = `/img/alimentos/${nombreArchivo(this.nombre())}`;
-    const lista = [`${archivo}.webp`, `${archivo}.jpg`, `${archivo}.png`, '/img/sin-imagen.svg'];
+    const lista = [`${archivo}.jpg`, `${archivo}.webp`, `${archivo}.png`, '/img/sin-imagen.svg'];
     const url = this.imagenUrl()?.trim();
     return url ? [url, ...lista] : lista;
   });

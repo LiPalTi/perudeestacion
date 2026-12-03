@@ -59,6 +59,9 @@ public class SecurityConfig {
             .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers("/error").permitAll()
+                // Documentacion de la API y estado del servicio (para Render)
+                .requestMatchers(HttpMethod.GET, "/v3/api-docs/**", "/swagger-ui.html", "/swagger-ui/**",
+                        "/actuator/health").permitAll()
                 .requestMatchers(HttpMethod.POST, API + "/auth/login").permitAll()
                 .requestMatchers(HttpMethod.POST, API + "/simulaciones/racion").permitAll()
                 .requestMatchers(HttpMethod.GET, API + "/parametros-simulador").hasRole("ADMIN")

@@ -46,11 +46,11 @@ h1, h2, h3, .marca { font-family: 'Bricolage Grotesque', Inter, sans-serif; font
 .filtros .btn { border: 1px solid #c9c6ba; background: #fff; color: var(--pe-tinta); border-radius: 8px; }
 .filtros .btn-check:checked + .btn { background: var(--pe-tinta); border-color: var(--pe-tinta); color: #fff; font-weight: 600; }
 
-/* Portada: si existe public/img/portada.webp se muestra detras del verde */
+/* Portada: si existe public/img/portada.jpg se muestra detras del verde */
 .portada {
   color: #fff;
   background-color: var(--pe-verde);
-  background-image: linear-gradient(rgba(21, 77, 48, .82), rgba(21, 77, 48, .82)), url('/img/portada.webp');
+  background-image: linear-gradient(rgba(21, 77, 48, .82), rgba(21, 77, 48, .82)), url('/img/portada.jpg');
   background-size: cover;
   background-position: center;
 }
