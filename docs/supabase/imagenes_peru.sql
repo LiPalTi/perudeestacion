@@ -1,4 +1,4 @@
--- Reemplaza la imagen de cada alimento por una foto del producto tomada en Peru.
+-- Reemplaza la imagen de cada alimento por una foto real del producto (de Peru cuando existe una buena).
 -- Ejecutar en Supabase: SQL Editor > New query > pegar todo > Run.
 UPDATE alimento a
 SET imagen_url = x.url

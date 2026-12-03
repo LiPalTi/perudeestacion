@@ -189,7 +189,7 @@ def main():
         for _, nombre, archivo, _ in filas)
     with open('docs/supabase/imagenes_peru.sql', 'w', encoding='utf-8') as f:
         f.write(
-            '-- Reemplaza la imagen de cada alimento por una foto del producto tomada en Peru.\n'
+            '-- Reemplaza la imagen de cada alimento por una foto real del producto (de Peru cuando existe una buena).\n'
             '-- Ejecutar en Supabase: SQL Editor > New query > pegar todo > Run.\n'
             'UPDATE alimento a\nSET imagen_url = x.url\nFROM (VALUES\n' + valores + '\n) AS x (nombre, url)\n'
             "WHERE lower(translate(a.nombre, 'áéíóúñÁÉÍÓÚÑ', 'aeiounAEIOUN'))\n"
