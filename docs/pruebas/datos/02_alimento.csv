@@ -8,8 +8,8 @@ id,nombre,categoria,descripcion,imagen_url
 7,Zanahoria,VERDURA,Hortaliza de raiz.,https://commons.wikimedia.org/wiki/Special:FilePath/Fresh_orange_carrots.jpg?width=500
 8,Papa amarilla,TUBERCULO,Tuberculo andino; campana grande con siembra desde agosto y cosecha hasta junio.,https://commons.wikimedia.org/wiki/Special:FilePath/Papa_amarilla.jpg?width=500
 9,Camote,TUBERCULO,Tuberculo de costa.,https://commons.wikimedia.org/wiki/Special:FilePath/Camote_tuber.jpg?width=500
-10,Yuca,TUBERCULO,Raiz de selva y costa norte.,https://commons.wikimedia.org/wiki/Special:FilePath/Yuca_(Manihot_esculenta).jpg?width=500
-11,Bonito,PESCADO,Pescado azul del litoral.,https://commons.wikimedia.org/wiki/Special:FilePath/Sarda_chiliensis.jpg?width=500
+10,Yuca,TUBERCULO,Raiz de selva y costa norte.,https://commons.wikimedia.org/wiki/Special:FilePath/Cassava_root_(4626690699).jpg?width=500
+11,Bonito,PESCADO,Pescado azul del litoral.,https://commons.wikimedia.org/wiki/Special:FilePath/Sarda_sarda_1.jpg?width=500
 12,Perico,PESCADO,Pesca artesanal; temporada del 1 de octubre al 30 de abril (RM 245-2014-PRODUCE).,https://commons.wikimedia.org/wiki/Special:FilePath/Dolphinfish_(Coryphaena_hippurus).jpg?width=500
 13,Palta,FRUTA,"La Libertad, Lima, Ica y Ancash entre las principales regiones productoras (MIDAGRI).",https://commons.wikimedia.org/wiki/Special:FilePath/Avocado_Hass_-_single_and_halved.jpg?width=500
 14,Mandarina,FRUTA,"Lima (54 %) e Ica (28 %) concentran la produccion nacional (MIDAGRI, 2025).",https://commons.wikimedia.org/wiki/Special:FilePath/Mandarin_Oranges_(Citrus_Reticulata).jpg?width=500
