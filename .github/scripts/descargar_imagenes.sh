@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Descarga las imagenes de Wikimedia Commons a frontend/public/img (copia local por si el enlace externo falla).
+# Descarga las imagenes de los alimentos a frontend/public/img (copia local por si el enlace externo falla).
 # Lo usa el flujo "Actualizar recursos". Cada linea: nombre-de-archivo-local | archivo en Commons.
 set -euo pipefail
 UA="PeruDeEstacion/1.0 (proyecto academico UPN; https://github.com/LiPalTi/perudeestacion)"

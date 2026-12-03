@@ -1,10 +1,6 @@
 Imagenes de los alimentos
 =========================
 
-Las fotos de esta carpeta son copias locales de Wikimedia Commons (licencias libres; el autor y la
-licencia estan en la pagina de cada archivo, enlazada en la ficha del alimento y en la pagina Fuentes).
-Las descarga el flujo de GitHub Actions "Actualizar recursos" (.github/scripts/descargar_imagenes.sh).
-
 Para poner o cambiar una imagen:
 1. Guarda la foto con el nombre del alimento en minusculas, sin tildes y con guiones:
    mango.jpg, limon.jpg, cebolla-roja.jpg, papa-amarilla.jpg, arandano.jpg

@@ -15,8 +15,7 @@ import pe.upn.perudeestacion.entity.PrecioReferencia;
 /**
  * Acceso a datos con EntityManager y @Repository (saber de la semana 2 del silabo).
  * Obtiene, en una sola consulta, el precio mas reciente de cada alimento en un departamento.
- * Si ese dia hay varias variedades (papa yungay, papa unica...) se toma la mas barata, como el
- * "precio desde" que publica el Gran Mercado Mayorista de Lima.
+ * Si ese dia hay varias variedades (papa yungay, papa unica...) se toma la mas barata ("precio desde").
  */
 @Repository
 public class PrecioConsultaRepository {

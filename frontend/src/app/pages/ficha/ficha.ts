@@ -7,7 +7,7 @@ import { ApiService } from '../../core/api.service';
 import { leerProblema } from '../../core/errores';
 import { Calendario, FichaAlimento, MESES } from '../../core/models';
 import { SeleccionService } from '../../core/seleccion.service';
-import { ImagenAlimento, paginaCredito } from '../../shared/imagen-alimento';
+import { ImagenAlimento } from '../../shared/imagen-alimento';
 import { Nivel } from '../../shared/nivel';
 
 @Component({
@@ -27,11 +27,15 @@ export class Ficha {
   protected readonly error = signal<string | null>(null);
 
   /** Precio mas reciente del departamento elegido; si no hay, el mas reciente de cualquier departamento. */
-  protected readonly credito = computed(() => paginaCredito(this.ficha()?.alimento.imagenUrl));
+  /** Variedad del precio mostrado (por ejemplo "Papa Yungay"), si se registro. */
+  protected readonly variedad = computed(() => {
+    const f = this.precio()?.fuente ?? '';
+    return f.startsWith('GMML: ') ? f.slice(6).replace(' (fecha inferida)', '') : null;
+  });
   protected readonly tieneCalendario = computed(() => (this.calendario()?.meses ?? []).some((m) => !!m.nivel));
   protected readonly precio = computed(() => {
     const precios = this.ficha()?.preciosRecientes ?? [];
-    // Precio del departamento elegido; si no tiene, el de Lima (mercado de referencia) o el mas reciente.
+    // Precio del departamento elegido; si no tiene, el de Lima o el mas reciente.
     return precios.find((p) => p.departamento === this.seleccion.departamento())
       ?? precios.find((p) => p.departamento === 'LIM') ?? precios[0] ?? null;
   });

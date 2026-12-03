@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
-# Para cada alimento de docs/fuentes/articulos_wikipedia.txt busca la imagen principal del articulo de
-# Wikipedia (API pageimages), la descarga de Wikimedia Commons a frontend/public/img/alimentos/<slug>.jpg
-# y anota el archivo de Commons en docs/fuentes/imagenes_wikipedia.tsv (lo usa generar_sql_lima.py).
+# Busca y descarga la imagen de cada alimento de docs/fuentes/articulos_wikipedia.txt en
+# frontend/public/img/alimentos/<slug>.jpg y la anota en docs/fuentes/imagenes_wikipedia.tsv.
 set -euo pipefail
 UA="PeruDeEstacion/1.0 (proyecto academico UPN; https://github.com/LiPalTi/perudeestacion)"
 DEST=frontend/public/img/alimentos

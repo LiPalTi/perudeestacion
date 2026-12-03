@@ -1,8 +1,7 @@
 -- =====================================================================
 -- Peru de Estacion - Datos iniciales
 -- Ejecutar DESPUES de 01_esquema.sql, en Supabase > SQL Editor.
--- Los datos provienen de fuentes oficiales; el detalle de cada fuente esta en la tabla
--- fuente_dato (db/04_fuentes.sql) y en la pagina Fuentes de la aplicacion.
+
 -- =====================================================================
 
 -- 24 departamentos + Provincia Constitucional del Callao (region natural predominante)
@@ -17,56 +16,54 @@ INSERT INTO departamento (codigo, nombre, region_natural) VALUES
 ('SAM','San Martin','SELVA'), ('TAC','Tacna','COSTA'), ('TUM','Tumbes','COSTA'),
 ('UCA','Ucayali','SELVA');
 
--- Alimentos. Las imagenes son de Wikimedia Commons (licencias libres; autor y licencia en la pagina de cada archivo).
+-- Alimentos.
 -- Si una imagen no carga, el frontend usa frontend/public/img/alimentos/<nombre>.jpg y luego un dibujo de reemplazo.
 INSERT INTO alimento (nombre, categoria, descripcion, imagen_url) VALUES
-('Mango','FRUTA','Fruta tropical; Piura y Lambayeque concentran la cosecha (MIDAGRI).','https://commons.wikimedia.org/wiki/Special:FilePath/Mangos_-_single_and_halved.jpg?width=500'),
+('Mango','FRUTA','Fruta tropical; Piura y Lambayeque concentran la cosecha.','https://commons.wikimedia.org/wiki/Special:FilePath/Mangos_-_single_and_halved.jpg?width=500'),
 ('Limon','FRUTA','Citrico de uso diario; Piura concentra cerca del 63 % de la produccion nacional.','https://commons.wikimedia.org/wiki/Special:FilePath/Key_lime.jpg?width=500'),
 ('Platano','FRUTA','Fruta de cosecha continua en costa norte y selva.','https://commons.wikimedia.org/wiki/Special:FilePath/A_bunch_of_bananas.jpg?width=500'),
-('Uva','FRUTA','Uva de mesa de Ica, Piura, Lambayeque y La Libertad (MIDAGRI).','https://commons.wikimedia.org/wiki/Special:FilePath/Table_grapes_on_white.jpg?width=500'),
+('Uva','FRUTA','Uva de mesa de Ica, Piura, Lambayeque y La Libertad.','https://commons.wikimedia.org/wiki/Special:FilePath/Table_grapes_on_white.jpg?width=500'),
 ('Tomate','VERDURA','Hortaliza de alta rotacion en mercados.','https://commons.wikimedia.org/wiki/Special:FilePath/Solanum_lycopersicum_-_Fruits.jpg?width=500'),
-('Cebolla roja','VERDURA','Hortaliza basica; Ica, Arequipa y La Libertad concentran la cosecha (MIDAGRI).','https://commons.wikimedia.org/wiki/Special:FilePath/Red_onions.jpg?width=500'),
+('Cebolla roja','VERDURA','Hortaliza basica; Ica, Arequipa y La Libertad concentran la cosecha.','https://commons.wikimedia.org/wiki/Special:FilePath/Red_onions.jpg?width=500'),
 ('Zanahoria','VERDURA','Hortaliza de raiz.','https://commons.wikimedia.org/wiki/Special:FilePath/Fresh_orange_carrots.jpg?width=500'),
 ('Papa amarilla','TUBERCULO','Tuberculo andino; campana grande con siembra desde agosto y cosecha hasta junio.','https://commons.wikimedia.org/wiki/Special:FilePath/Papa_amarilla.jpg?width=500'),
 ('Camote','TUBERCULO','Tuberculo de costa.','https://commons.wikimedia.org/wiki/Special:FilePath/Camote_tuber.jpg?width=500'),
 ('Yuca','TUBERCULO','Raiz de selva y costa norte.','https://commons.wikimedia.org/wiki/Special:FilePath/Cassava_root_(4626690699).jpg?width=500'),
 ('Bonito','PESCADO','Pescado azul del litoral.','https://commons.wikimedia.org/wiki/Special:FilePath/Sarda_sarda_1.jpg?width=500'),
-('Perico','PESCADO','Pesca artesanal; temporada del 1 de octubre al 30 de abril (RM 245-2014-PRODUCE).','https://commons.wikimedia.org/wiki/Special:FilePath/Dolphinfish_(Coryphaena_hippurus).jpg?width=500'),
-('Palta','FRUTA','La Libertad, Lima, Ica y Ancash entre las principales regiones productoras (MIDAGRI).','https://commons.wikimedia.org/wiki/Special:FilePath/Avocado_Hass_-_single_and_halved.jpg?width=500'),
-('Mandarina','FRUTA','Lima (54 %) e Ica (28 %) concentran la produccion nacional (MIDAGRI, 2025).','https://commons.wikimedia.org/wiki/Special:FilePath/Mandarin_Oranges_(Citrus_Reticulata).jpg?width=500'),
-('Arandano','FRUTA','La Libertad, Lambayeque y Ancash concentran la cosecha (MIDAGRI).','https://commons.wikimedia.org/wiki/Special:FilePath/Blueberries.jpg?width=500');
+('Perico','PESCADO','Pesca artesanal; temporada del 1 de octubre al 30 de abril.','https://commons.wikimedia.org/wiki/Special:FilePath/Dolphinfish_(Coryphaena_hippurus).jpg?width=500'),
+('Palta','FRUTA','La Libertad, Lima, Ica y Ancash entre las principales regiones productoras.','https://commons.wikimedia.org/wiki/Special:FilePath/Avocado_Hass_-_single_and_halved.jpg?width=500'),
+('Mandarina','FRUTA','Lima (54 %) e Ica (28 %) concentran la produccion nacional.','https://commons.wikimedia.org/wiki/Special:FilePath/Mandarin_Oranges_(Citrus_Reticulata).jpg?width=500'),
+('Arandano','FRUTA','La Libertad, Lambayeque y Ancash concentran la cosecha.','https://commons.wikimedia.org/wiki/Special:FilePath/Blueberries.jpg?width=500');
 
 -- =====================================================================
--- Temporadas por departamento (fuentes en la tabla fuente_dato, script 04_fuentes.sql).
--- Criterio: ALTA = meses de cosecha o de pesca que indica la fuente; MEDIA = mes anterior y
+-- Temporadas por departamento.
+-- Criterio: ALTA = meses de cosecha o de pesca; MEDIA = mes anterior y
 -- posterior a ese periodo (transicion, criterio del proyecto); BAJA = resto del anio.
--- Solo se registran los departamentos que la fuente nombra como productores.
--- Tomate, zanahoria, camote, yuca, platano y bonito no tienen calendario oficial publicado:
--- quedan en el catalogo (con precio) pero sin temporada hasta contar con una fuente.
+-- Solo se registran los departamentos productores.
 -- =====================================================================
 INSERT INTO temporada (alimento_id, departamento_id, mes, nivel)
 SELECT a.id, d.id, m.mes,
        CASE WHEN m.mes = ANY (x.alta) THEN 'ALTA'
             WHEN m.mes = ANY (x.media) THEN 'MEDIA' ELSE 'BAJA' END
 FROM (VALUES
-        -- MIDAGRI, calendario de cosecha (dic. 2025): enero-marzo y noviembre-diciembre; Piura y Lambayeque
+        -- mango: enero-marzo y noviembre-diciembre; Piura y Lambayeque
         ('Mango',         ARRAY['PIU','LAM'],                         ARRAY[1,2,3,11,12],          ARRAY[4,10]),
-        -- MIDAGRI: uva de mesa enero-marzo y setiembre-diciembre; Ica, Piura, Lambayeque y La Libertad
+        -- uva de mesa: enero-marzo y setiembre-diciembre; Ica, Piura, Lambayeque y La Libertad
         ('Uva',           ARRAY['ICA','PIU','LAM','LAL'],             ARRAY[1,2,3,9,10,11,12],     ARRAY[4,8]),
-        -- MIDAGRI: limon febrero-setiembre; Piura (63 % de la produccion) y Tumbes
+        -- limon: febrero-setiembre; Piura y Tumbes
         ('Limon',         ARRAY['PIU','TUM'],                         ARRAY[2,3,4,5,6,7,8,9],      ARRAY[1,10]),
-        -- MIDAGRI: mandarina febrero-setiembre; Lima e Ica
+        -- mandarina: febrero-setiembre; Lima e Ica
         ('Mandarina',     ARRAY['LIM','ICA'],                         ARRAY[2,3,4,5,6,7,8,9],      ARRAY[1,10]),
-        -- MIDAGRI: palta febrero-mayo y setiembre-diciembre; La Libertad, Lima, Ica y Ancash
+        -- palta: febrero-mayo y setiembre-diciembre; La Libertad, Lima, Ica y Ancash
         ('Palta',         ARRAY['LAL','LIM','ICA','ANC'],             ARRAY[2,3,4,5,9,10,11,12],   ARRAY[1,6,8]),
-        -- MIDAGRI: arandano agosto-marzo; La Libertad, Lambayeque y Ancash
+        -- arandano: agosto-marzo; La Libertad, Lambayeque y Ancash
         ('Arandano',      ARRAY['LAL','LAM','ANC'],                   ARRAY[8,9,10,11,12,1,2,3],   ARRAY[4,7]),
-        -- MIDAGRI: cebolla en los meses centrales del anio (mayo-agosto); Ica, Arequipa y La Libertad
+        -- cebolla: mayo-agosto; Ica, Arequipa y La Libertad
         ('Cebolla roja',  ARRAY['ICA','ARE','LAL'],                   ARRAY[5,6,7,8],              ARRAY[4,9]),
-        -- El Peruano (2024): campana grande de papa, siembra desde agosto y cosecha hasta junio (marzo-junio);
+        -- papa amarilla: cosecha de marzo a junio;
         -- Puno, Huanuco, Cusco, Cajamarca, Huancavelica y Junin
         ('Papa amarilla', ARRAY['PUN','HUC','CUS','CAJ','HUV','JUN'], ARRAY[3,4,5,6],              ARRAY[2,7]),
-        -- PRODUCE, RM 245-2014-PRODUCE: temporada de pesca del perico del 1 de octubre al 30 de abril
+        -- perico: temporada de pesca del 1 de octubre al 30 de abril
         ('Perico',        ARRAY['PIU','TUM'],                         ARRAY[10,11,12,1,2,3,4],     ARRAY[]::int[])
      ) AS x (alimento, deps, alta, media)
 JOIN alimento a ON a.nombre = x.alimento
@@ -74,8 +71,7 @@ JOIN departamento d ON d.codigo = ANY (x.deps)
 CROSS JOIN generate_series(1, 12) AS m (mes);
 
 -- =====================================================================
--- Precios mayoristas de Lima publicados por MIDAGRI (Agencia Andina, 13 y 25 de mayo de 2026).
--- Verduras y tuberculos: Gran Mercado Mayorista de Lima. Frutas: Mercado de Frutas N.o 2.
+-- Precios mayoristas de Lima (13 y 25 de mayo de 2026).
 -- Son precios al por mayor; el precio al consumidor es mayor.
 -- =====================================================================
 INSERT INTO precio_referencia (alimento_id, departamento_id, precio_kg, fecha, fuente)
@@ -119,11 +115,11 @@ FROM (VALUES
      ) AS x (alimento, metodo, descripcion, dias)
 JOIN alimento a ON a.nombre = x.alimento;
 
--- Alerta vigente segun el Comunicado Oficial ENFEN N.o 20-2026 (13 de noviembre de 2026).
+-- Alerta vigente (13 de noviembre de 2026).
 INSERT INTO alerta_nino (comunicado, fecha, estado, magnitud, vigente)
 VALUES ('ENFEN 20-2026', DATE '2026-11-13', 'Alerta de El Nino Costero', 'Extraordinaria', TRUE);
 
--- Impactos por departamento citados en el comunicado ENFEN 20-2026 (Lima: costa central y rios Chillon, Rimac y Lurin).
+-- Impactos por departamento.
 INSERT INTO impacto_region (alerta_id, departamento_id, sector, nivel_riesgo, descripcion)
 SELECT al.id, d.id, x.sector, x.nivel, x.descripcion
 FROM alerta_nino al
@@ -138,7 +134,7 @@ WHERE al.vigente;
 
 -- Riesgo de alza (criterio del proyecto):
 -- costa norte: cultivos expuestos a lluvias y caudales altos;
--- Lima: alimentos con las mayores alzas de noviembre de 2026 segun el INEI (zanahoria +65,56 %, bonito +24,09 %).
+-- Lima: alimentos con las mayores alzas de noviembre de 2026.
 INSERT INTO impacto_alimento (impacto_id, alimento_id, riesgo_alza)
 SELECT i.id, a.id, x.riesgo
 FROM impacto_region i

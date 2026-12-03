@@ -6,7 +6,7 @@
       <p class="mb-0" style="color:#fbd9c2">Comunicado {{ a.comunicado }} · {{ a.fecha | date: 'd MMMM y' }} · Magnitud {{ a.magnitud.toLowerCase() }}</p>
     } @else {
       <h1 class="display-6 my-2">Sin alerta vigente</h1>
-      <p class="mb-0" style="color:#fbd9c2">Cuando el ENFEN emita una alerta aparecerá aquí.</p>
+      <p class="mb-0" style="color:#fbd9c2">Cuando se emita una alerta aparecerá aquí.</p>
     }
   </div>
 </section>
@@ -50,7 +50,6 @@
         <h2 class="h5">Prepárate</h2>
         <a routerLink="/simulador" class="btn btn-pe">Calcular mi reserva de alimentos</a>
         <a routerLink="/apoyo" class="btn btn-pe-outline">Ver programas de apoyo</a>
-        <p class="small texto-suave mb-0">Fuente: comunicados oficiales del ENFEN.</p>
       </div>
     </div>
   </div>

@@ -23,8 +23,8 @@ import org.springframework.transaction.support.TransactionTemplate;
  * Prepara la base de datos al arrancar, para que un proyecto de Supabase nuevo o restaurado funcione sin pasos
  * manuales: si no existen las tablas ejecuta db/01_esquema.sql, si estan vacias ejecuta db/02_datos_iniciales.sql
  * si no hay simulaciones carga las de ejemplo de db/03_simulaciones_prueba.sql y, si falta la tabla de
- * fuentes, la crea con db/04_fuentes.sql. Por ultimo carga los precios y la temporada de Lima del Gran Mercado
- * Mayorista de Lima (db/05_lima_gmml.sql) si aun no estan; ese script no borra ni repite datos.
+ * fuentes, la crea con db/04_fuentes.sql. Por ultimo carga los precios y la temporada de Lima
+ * (db/05_lima_gmml.sql) si aun no estan; ese script no borra ni repite datos.
  * Cada script corre en una sola transaccion: o se aplica completo o no se aplica nada.
  * Si la base no responde (proyecto pausado, credenciales erroneas) la app arranca igual, registra la causa probable
  * y las peticiones responden 503 hasta que la base vuelva.
@@ -74,7 +74,7 @@ public class BaseDatosInicializador implements ApplicationRunner {
             Integer preciosGmml = jdbc.queryForObject(
                     "SELECT count(*) FROM precio_referencia WHERE fuente LIKE 'GMML:%'", Integer.class);
             if (preciosGmml != null && preciosGmml == 0) {
-                log.info("Sin precios del Gran Mercado Mayorista de Lima: ejecutando db/05_lima_gmml.sql");
+                log.info("Sin precios de Lima: ejecutando db/05_lima_gmml.sql");
                 ejecutar("db/05_lima_gmml.sql");
             }
             log.info("Base de datos lista");

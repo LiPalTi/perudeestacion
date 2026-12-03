@@ -23,12 +23,8 @@ try {
   await foto('01_inicio_piura_noviembre', 1200);
 
   await clic(d, '[data-alimento="Mango"]');
-  await esperarTexto(d, '#credito-imagen', 'Wikimedia');
+  await esperarTexto(d, '#nombre-ficha', 'Mango');
   await foto('02_ficha_mango', 1100);
-
-  await ir(d, '/fuentes');
-  await esperarTexto(d, 'main', 'ENFEN');
-  await foto('03_fuentes', 1900);
 
   await ir(d, '/el-nino');
   await esperarTexto(d, 'main', '20-2026');

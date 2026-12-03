@@ -53,7 +53,7 @@ Después pulsa **Manual Deploy > Deploy latest commit** en el sitio estático pa
 | Fuentes | `…/api/v1/fuentes` | 13 fuentes |
 | Documentación | `…/swagger-ui.html` | Swagger UI con las operaciones agrupadas |
 | Frontend | `https://perudeestacion.onrender.com` | Lima y noviembre muestran más de 30 alimentos con precio "desde" del GMML; Piura y noviembre muestran Mango, Uva y Perico |
-| Rutas de Angular | Recargar `https://perudeestacion.onrender.com/fuentes` | La página carga (regla de reescritura a `index.html`) |
+| Rutas de Angular | Recargar `https://perudeestacion.onrender.com/simulador` | La página carga (regla de reescritura a `index.html`) |
 | Seguridad | Ingresar con `admin@perudeestacion.pe` y tu `ADMIN_PASSWORD` | Panel de administración |
 
 Guarda capturas de estas comprobaciones como evidencia del despliegue (panel de Render en Live, `/actuator/health`, Swagger y la página principal).

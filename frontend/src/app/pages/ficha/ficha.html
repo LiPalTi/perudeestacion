@@ -11,9 +11,6 @@
         <div class="tarjeta-imagen rounded-4 overflow-hidden">
           <app-imagen-alimento [nombre]="f.alimento.nombre" [imagenUrl]="f.alimento.imagenUrl" />
         </div>
-        @if (credito(); as c) {
-          <p class="small texto-suave mt-2 mb-0" id="credito-imagen">Imagen: <a [href]="c" target="_blank" rel="noopener">Wikimedia Commons</a> (autor y licencia en la página del archivo)</p>
-        }
       </div>
       <div class="col-12 col-md-7 col-lg-8 d-flex flex-column gap-3">
         <div>
@@ -26,7 +23,7 @@
         <div class="panel d-flex flex-wrap justify-content-between align-items-center gap-2">
           @if (precio(); as p) {
             <div class="fs-3 fw-bold">{{ p.precioKg | currency: 'PEN' : 'S/ ' }} <span class="fs-6 fw-normal texto-suave">por kg</span></div>
-            <div class="small texto-suave text-end">{{ p.departamento }} · {{ p.fuente }}<br>{{ p.fecha | date: 'd MMM y' }}</div>
+            <div class="small texto-suave text-end">{{ p.departamento }}@if (variedad(); as v) { · {{ v }} }<br>{{ p.fecha | date: 'd MMM y' }}</div>
           } @else {
             <div class="texto-suave">Aún no hay precio de referencia para este alimento.</div>
           }
@@ -36,7 +33,7 @@
           <section>
             <h2 class="h5">Calendario en {{ cal.departamento }}</h2>
             @if (!tieneCalendario()) {
-              <p class="small texto-suave" id="sin-calendario">No hay calendario oficial de este alimento para el departamento elegido. Prueba con otro departamento o revisa las <a routerLink="/fuentes">fuentes</a>.</p>
+              <p class="small texto-suave" id="sin-calendario">No hay calendario de este alimento para el departamento elegido. Prueba con otro departamento.</p>
             }
             <div class="calendario" id="calendario">
               @for (m of cal.meses; track m.mes) {
@@ -46,7 +43,6 @@
                 </div>
               }
             </div>
-            <p class="small texto-suave mt-2 mb-0">Calendario según MIDAGRI y PRODUCE; en Lima, también según los precios del Gran Mercado Mayorista de Lima. <a routerLink="/fuentes">Ver fuentes</a></p>
           </section>
         }
 

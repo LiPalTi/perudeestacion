@@ -3,12 +3,12 @@
 Uso (desde la raiz del repositorio):  python3 docs/fuentes/generar_sql_lima.py
 
 Que hace:
-  1. Agrupa cada producto publicado por el Gran Mercado Mayorista de Lima (GMML) en un alimento
+  1. Agrupa cada producto del mercado mayorista en un alimento
      del catalogo (por ejemplo "Papa Yungay" y "Papa Unica" son variedades del alimento "Papa").
   2. Inserta todos los precios en Lima; la variedad queda en la columna fuente ("GMML: Papa Yungay").
   3. Calcula la temporada de Lima:
-       - Si el alimento tiene calendario oficial (MIDAGRI o PRODUCE), usa ese calendario.
-       - Si no, la deduce de los precios del GMML: para cada mes con datos compara la mediana del mes
+       - Si el alimento tiene calendario de cosecha o pesca, usa ese calendario.
+       - Si no, la deduce de los precios: para cada mes con datos compara la mediana del mes
          con el promedio del periodo (por variedad). Indice <= 0.92 -> ALTA (mas oferta, precio bajo),
          >= 1.08 -> BAJA, en otro caso MEDIA. Si el alimento tiene precios en menos de 3 meses, los
          meses con datos quedan en MEDIA (disponible, sin tendencia). Los meses sin datos quedan sin nivel.
@@ -77,7 +77,7 @@ GRUPOS = {
     'Uva Italia': ('Uva', 'FRUTA'), 'Uva Italia/Borgoña': ('Uva', 'FRUTA'),
 }
 
-# Calendarios oficiales aplicados a Lima como mercado de consumo (mismos meses que en 02_datos_iniciales.sql)
+# Calendarios de cosecha y pesca aplicados a Lima (mismos meses que en 02_datos_iniciales.sql)
 OFICIAL = {
     'Mango': ([1, 2, 3, 11, 12], [4, 10]), 'Uva': ([1, 2, 3, 9, 10, 11, 12], [4, 8]),
     'Limon': ([2, 3, 4, 5, 6, 7, 8, 9], [1, 10]), 'Mandarina': ([2, 3, 4, 5, 6, 7, 8, 9], [1, 10]),
@@ -147,11 +147,10 @@ for alimento, productos in serie.items():
 fechas = sorted({f['fecha'] for f in filas})
 sql = [
     '-- =====================================================================',
-    '-- Peru de Estacion - Lima con precios del Gran Mercado Mayorista de Lima (GMML)',
-    f'-- Generado por docs/fuentes/generar_sql_lima.py desde docs/fuentes/gmml_precios_2026.csv',
-    f'-- {len(filas)} precios de {len({f["producto"] for f in filas})} productos publicados entre {fechas[0]} y {fechas[-1]}',
-    '-- en "Precios del dia" (cuenta oficial @gmmloficial, GMML - EMMSA, Municipalidad de Lima).',
-    '-- Es idempotente: la aplicacion lo ejecuta al arrancar si aun no hay precios del GMML y',
+    '-- Peru de Estacion - Precios y temporada de Lima',
+    '-- Generado por docs/fuentes/generar_sql_lima.py',
+    f'-- {len(filas)} precios de {len({f["producto"] for f in filas})} productos entre {fechas[0]} y {fechas[-1]}.',
+    '-- Es idempotente: la aplicacion lo ejecuta al arrancar si aun no estan estos precios y',
     '-- tambien se puede ejecutar a mano en el SQL Editor de Supabase.',
     '-- =====================================================================',
     '',
@@ -161,7 +160,7 @@ sql = [
 valores = []
 for a in nuevos:
     vs = ', '.join(sorted(variedades[a]))
-    desc = f'Variedades con precio en el GMML: {vs}.'
+    desc = f'Variedades en el mercado mayorista: {vs}.'
     img = imagenes.get(slug(a))
     url = q(f'https://commons.wikimedia.org/wiki/Special:FilePath/{img}?width=500') if img else 'NULL'
     valores.append(f'  ({q(a)}, {q(categorias[a])}, {q(desc)}, {url})')
@@ -180,7 +179,7 @@ sql += [') AS x (alimento, precio, fecha, fuente)', 'JOIN alimento a ON a.nombre
         "JOIN departamento d ON d.codigo = 'LIM'",
         "WHERE NOT EXISTS (SELECT 1 FROM precio_referencia p WHERE p.fuente LIKE 'GMML:%');", '']
 
-sql += ['-- 3a. Temporada de Lima con calendario oficial (MIDAGRI y PRODUCE), Lima como mercado de consumo',
+sql += ['-- 3a. Temporada de Lima con calendario de cosecha y pesca',
         'INSERT INTO temporada (alimento_id, departamento_id, mes, nivel)',
         'SELECT a.id, d.id, m.mes,',
         "       CASE WHEN m.mes = ANY (x.alta) THEN 'ALTA' WHEN m.mes = ANY (x.media) THEN 'MEDIA' ELSE 'BAJA' END",
@@ -190,7 +189,7 @@ sql.append(',\n'.join(valores))
 sql += [') AS x (alimento, alta, media)', 'JOIN alimento a ON a.nombre = x.alimento',
         "JOIN departamento d ON d.codigo = 'LIM'", 'CROSS JOIN generate_series(1, 12) AS m (mes)',
         'ON CONFLICT (alimento_id, departamento_id, mes) DO NOTHING;', '',
-        '-- 3b. Temporada de Lima deducida de los precios del GMML (solo meses con datos; criterio en la cabecera)',
+        '-- 3b. Temporada de Lima deducida de los precios (solo meses con datos)',
         'INSERT INTO temporada (alimento_id, departamento_id, mes, nivel)',
         'SELECT a.id, d.id, x.mes, x.nivel', 'FROM (VALUES']
 valores = [f'  ({q(a)}, {m}, {q(n)})' for a in sorted(niveles) for m, n in niveles[a].items()]

@@ -25,12 +25,12 @@ describe('Paginas publicas', () => {
     await elemento(d, '[data-alimento="Mango"]');
   });
 
-  it('Lima en noviembre usa los precios del Gran Mercado Mayorista de Lima', async () => {
+  it('Lima en noviembre muestra precios mayoristas actualizados', async () => {
     await ir(d, '/');
     await seleccionar(d, '#sel-departamento', 'Lima');
     await seleccionar(d, '#sel-mes', 'Noviembre');
     await clic(d, '#btn-buscar');
-    await esperarTexto(d, '#actualizacion', 'Gran Mercado Mayorista de Lima');
+    await esperarTexto(d, '#actualizacion', 'Precios mayoristas de Lima actualizados');
     await elemento(d, '[data-alimento="Papa"]');
     await esperarTexto(d, '[data-alimento="Papa"]', 'desde');
     const tarjetas = await d.findElements(By.css('[data-alimento]'));
@@ -47,16 +47,8 @@ describe('Paginas publicas', () => {
     await esperarTexto(d, '#nombre-ficha', 'Mango');
     const meses = await (await elemento(d, '#calendario')).findElements(By.css('.mes'));
     assert.equal(meses.length, 12);
-    await esperarTexto(d, '#credito-imagen', 'Wikimedia Commons');
   });
 
-  it('la pagina Fuentes lista el comunicado ENFEN y el calendario de MIDAGRI', async () => {
-    await ir(d, '/fuentes');
-    await esperarTexto(d, 'main', 'ENFEN');
-    await esperarTexto(d, 'main', 'calendario de cosecha');
-    const filas = await d.findElements(By.css('tr.fuente'));
-    assert.ok(filas.length >= 10, `se esperaban al menos 10 fuentes y hay ${filas.length}`);
-  });
 
   it('muestra los impactos de El Nino por departamento', async () => {
     await ir(d, '/el-nino');

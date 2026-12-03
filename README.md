@@ -6,12 +6,12 @@ Aplicación web que indica qué alimentos están en temporada por departamento y
 
 | Exigencia de la entrega final | Dónde está |
 |---|---|
-| Aplicación integrada | Angular (`frontend/`) consumiendo la API Spring Boot: 9 pantallas, CRUD de alimentos y temporadas |
+| Aplicación integrada | Angular (`frontend/`) consumiendo la API Spring Boot: 8 pantallas, CRUD de alimentos y temporadas |
 | Documentación de la API | Swagger UI en `/swagger-ui.html` y OpenAPI 3 en `/v3/api-docs` (sección Documentación de la API) |
 | Pruebas de integración | 19 pruebas Selenium del frontend, colección de Postman de 38 peticiones y CI en cada cambio |
 | Seguridad básica | JWT con rol ADMIN, BCrypt, CORS por variable, secretos fuera del código y contenedor sin privilegios |
 | Despliegue | `Dockerfile` y `render.yaml` (Blueprint de Render); guía en [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md) |
-| Datos con fuentes confiables | MIDAGRI, PRODUCE, ENFEN e INEI; tabla `fuente_dato` y página Fuentes (sección Fuentes de los datos) |
+| Datos con fuentes confiables | MIDAGRI, PRODUCE, ENFEN e INEI; tabla `fuente_dato` (sección Fuentes de los datos) |
 | Limitaciones y ODS 9 | Secciones finales de este archivo |
 
 ## Prueba rápida
@@ -67,7 +67,7 @@ Con la API en marcha, abre `http://localhost:8080/swagger-ui.html` (en Render, `
 
 **Alcance.** Lima es el caso completo: 76 alimentos, precios del mercado mayorista hasta el 2 de diciembre de 2026 y temporada para todos los alimentos con datos. En provincias se muestra la temporada oficial disponible (14 departamentos) sin precios locales; la aplicación indica en cada consulta hasta qué fecha llegan los precios.
 
-La lista completa con enlaces está en `GET /api/v1/fuentes`, en la página **Fuentes** de la aplicación y en `src/main/resources/db/04_fuentes.sql`. Tomate, zanahoria, camote, yuca, plátano y bonito tienen precio, pero no calendario, porque no se encontró uno oficial publicado.
+La lista completa con enlaces está en `GET /api/v1/fuentes`, y en `src/main/resources/db/04_fuentes.sql`. Tomate, zanahoria, camote, yuca, plátano y bonito tienen precio, pero no calendario, porque no se encontró uno oficial publicado.
 
 **Actualizar una base que ya tenía los datos anteriores** (por ejemplo, tu Supabase): pega `docs/supabase/actualizar_datos_supabase.sql` completo en el SQL Editor, ejecútalo y reinicia la API para que vuelva a crear el usuario administrador. Si no lo ejecutas, la API agrega sola al arrancar lo que falte (tabla de fuentes y precios de Lima), pero conserva los datos antiguos.
 
@@ -221,7 +221,7 @@ Crear responde 201 con la cabecera `Location`, actualizar responde 200 y elimina
 
 | Prueba | Cómo se ejecuta | Qué cubre |
 |---|---|---|
-| Frontend con Selenium | `npm run test:e2e` en `frontend/` | Consulta y filtros, ficha con crédito de imagen, página Fuentes, simulador (validaciones y cálculo), ruta protegida, login fallido y correcto, CRUD de alimentos y temporadas con duplicados (409) |
+| Frontend con Selenium | `npm run test:e2e` en `frontend/` | Consulta y filtros, ficha, Lima con precios mayoristas, simulador (validaciones y cálculo), ruta protegida, login fallido y correcto, CRUD de alimentos y temporadas con duplicados (409) |
 | Colección de Postman | Postman, Run collection | 38 peticiones y 69 aserciones: consultas, login, CRUD con token, validaciones (400), sin token (401), no encontrado (404), duplicados (409), simulador y CORS |
 | Integración continua | Automática en cada cambio (pestaña Actions) | Compila, crea una base PostgreSQL limpia, carga los datos de prueba, comprueba que las entidades coinciden con las tablas, publica Swagger, compila Angular, corre las pruebas Selenium y la colección de Postman, construye y prueba la imagen Docker de Render, y verifica que con la base caída la API responde 503 |
 | Prueba unitaria | `./mvnw test` | Validaciones del simulador |
@@ -279,7 +279,7 @@ Pasos resumidos: en render.com, **New > Blueprint**, elige este repositorio y co
 | Plan gratuito de Render | La API se suspende tras 15 minutos sin uso; la primera consulta tarda cerca de un minuto | El frontend muestra un aviso y basta con reintentar |
 | Plan gratuito de Supabase | El proyecto se pausa tras una semana sin actividad | Flujo diario "Mantener Supabase activo" y respuesta 503 en lugar de caída |
 | Precios de mayo de 2026 y solo de Lima | No reflejan alzas recientes (INEI: zanahoria +65,56 % en noviembre de 2026) | Cada precio muestra su fecha y fuente; se actualizan desde el panel o con `POST /precios` |
-| Calendarios oficiales incompletos | Seis alimentos sin temporada; la temporada Media es un criterio del proyecto | Se documenta en la página Fuentes |
+| Calendarios oficiales incompletos | Seis alimentos sin temporada; la temporada Media es un criterio del proyecto | Se documenta en este README |
 | Simulador | Factores para niños y adultos mayores preliminares | Validar con un nutricionista y las Tablas Peruanas de Composición de Alimentos (INS) |
 | Imágenes externas | Dependen de Wikimedia Commons | Copia local en `frontend/public/img/alimentos/` y dibujo de reemplazo |
 | Un solo rol | Solo existe el administrador | Suficiente para el alcance académico |

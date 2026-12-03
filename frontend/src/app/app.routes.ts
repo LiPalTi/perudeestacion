@@ -8,7 +8,6 @@ export const routes: Routes = [
   { path: 'el-nino', title: 'Módulo El Niño', loadComponent: () => import('./pages/el-nino/el-nino').then((m) => m.ElNino) },
   { path: 'simulador', title: 'Simulador de ración', loadComponent: () => import('./pages/simulador/simulador').then((m) => m.Simulador) },
   { path: 'apoyo', title: 'Programas de apoyo', loadComponent: () => import('./pages/apoyo/apoyo').then((m) => m.Apoyo) },
-  { path: 'fuentes', title: 'Fuentes de los datos', loadComponent: () => import('./pages/fuentes/fuentes').then((m) => m.Fuentes) },
   { path: 'login', title: 'Ingresar', loadComponent: () => import('./pages/login/login').then((m) => m.Login) },
   {
     path: 'admin',

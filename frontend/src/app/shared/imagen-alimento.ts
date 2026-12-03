@@ -8,12 +8,6 @@ export function nombreArchivo(nombre: string): string {
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
-/** Si la imagen viene de Wikimedia Commons, devuelve la pagina del archivo (autor y licencia). */
-export function paginaCredito(url: string | null | undefined): string | null {
-  const m = url?.match(/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?#]+)/);
-  return m ? `https://commons.wikimedia.org/wiki/File:${m[1]}` : null;
-}
-
 /**
  * Imagen de un alimento. Prueba en este orden y usa la primera que exista:
  *  1. la URL guardada en el alimento (campo imagenUrl, editable desde el panel de administracion);

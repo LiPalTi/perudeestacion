@@ -177,17 +177,6 @@ export interface LoginResponse {
   expiraEnSegundos: number;
 }
 
-/** Fuente de los datos cargados (GET /fuentes). */
-export interface Fuente {
-  id: number;
-  tema: string;
-  institucion: string;
-  titulo: string;
-  url: string;
-  fecha: string | null;
-  uso: string;
-}
-
 /** Formato de error de la API (ProblemDetail, RFC 9457). */
 export interface Problema {
   title?: string;
