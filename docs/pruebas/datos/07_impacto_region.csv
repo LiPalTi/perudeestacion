@@ -1,4 +1,4 @@
 id,alerta_id,departamento,sector,nivel_riesgo,descripcion,departamento_id
-1,1,LAM,Agricultura,ALTO,Lluvias sobre lo normal y caudales altos previstos de noviembre 2026 a enero 2027; riesgo de perdida de cultivos y cortes de vias.,14
-2,1,PIU,Agricultura,ALTO,Lluvias sobre lo normal y caudales altos previstos de noviembre 2026 a enero 2027; riesgo de perdida de cultivos y cortes de vias.,20
-3,1,TUM,Agricultura,ALTO,Lluvias sobre lo normal y caudales altos previstos de noviembre 2026 a enero 2027; riesgo de perdida de cultivos y cortes de vias.,24
+1,1,LAM,Agua para riego,ALTO,"El embalse Tinajones no alcanzaria sus niveles normales de operacion; rios de la costa norte, como La Leche, con caudales superiores a lo normal.",14
+2,1,PIU,Rios y lluvias,ALTO,"Caudales muy superiores a lo normal en el rio Piura y lluvias sobre lo normal en la costa norte, mas intensas y frecuentes en el verano de 2027.",20
+3,1,TUM,Rios y lluvias,ALTO,"Caudales muy superiores a lo normal en el rio Tumbes y lluvias sobre lo normal en la costa norte, mas intensas y frecuentes en el verano de 2027.",24

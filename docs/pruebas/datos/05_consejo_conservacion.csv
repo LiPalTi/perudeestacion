@@ -4,3 +4,4 @@ id,alimento,metodo,descripcion,duracion_dias,alimento_id
 3,Tomate,Lugar fresco,"Conservar fuera de la refrigeradora hasta madurar, sin apilar.",7,5
 4,Papa amarilla,Lugar oscuro y ventilado,Evitar la luz para que no se ponga verde; no refrigerar.,30,8
 5,Bonito,Congelacion,"Limpiar, porcionar y congelar el mismo dia de la compra.",90,11
+6,Palta,Maduracion a temperatura ambiente,"Madurar fuera de la refrigeradora; una vez madura, refrigerar entera.",4,13
