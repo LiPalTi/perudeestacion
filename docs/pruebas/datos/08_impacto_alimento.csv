@@ -2,9 +2,11 @@ id,impacto_id,departamento,alimento,riesgo_alza,alimento_id
 1,1,LAM,Mango,MEDIO,1
 2,1,LAM,Limon,ALTO,2
 3,1,LAM,Uva,MEDIO,4
-4,2,PIU,Mango,MEDIO,1
-5,2,PIU,Limon,ALTO,2
-6,2,PIU,Uva,MEDIO,4
-7,3,TUM,Mango,MEDIO,1
-8,3,TUM,Limon,ALTO,2
-9,3,TUM,Uva,MEDIO,4
+4,2,LIM,Zanahoria,ALTO,7
+5,2,LIM,Bonito,MEDIO,11
+6,3,PIU,Mango,MEDIO,1
+7,3,PIU,Limon,ALTO,2
+8,3,PIU,Uva,MEDIO,4
+9,4,TUM,Mango,MEDIO,1
+10,4,TUM,Limon,ALTO,2
+11,4,TUM,Uva,MEDIO,4
