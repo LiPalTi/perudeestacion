@@ -63,8 +63,9 @@ h1, h2, h3, .marca { font-family: 'Bricolage Grotesque', Inter, sans-serif; font
   box-shadow: 0 1px 2px rgba(28, 43, 34, .08), 0 2px 8px rgba(28, 43, 34, .06); transition: transform .15s; }
 a.tarjeta:hover { transform: translateY(-2px); color: var(--pe-tinta); }
 .tarjeta-imagen { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #ece9df; }
-/* La imagen llena el cuadro sin importar su proporcion (fotos verticales u horizontales). */
-.img-alimento { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.img-alimento { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* En las tarjetas la imagen llena el cuadro sin importar su proporcion (fotos verticales u horizontales). */
+.tarjeta-imagen .img-alimento { position: absolute; inset: 0; }
 .marca-riesgo { position: absolute; z-index: 1; top: 8px; left: 8px; background: var(--pe-naranja); color: #fff;
   font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 6px; }
 
