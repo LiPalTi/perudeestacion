@@ -14,23 +14,6 @@ jobs:
           C=https://rpdiarios.emmsa.com.pe/controller/precios.php
           echo "== operaciones en precios.js"
           curl -sSL -A "$UA" https://rpdiarios.emmsa.com.pe/view/precios/precios.js | grep -nE "op=|data: \{|[a-z]+: [a-zA-Z.]+(,|$)|type:" | head -60
-          curl -sSL -A "$UA" "$C?op=listar_fechas" -o fechas.json
-          python3 - <<'PY'
-          import json
-          d=json.load(open('fechas.json'))
-          print('== fechas:', len(d), 'primera fila:', d[0], 'ultima fila:', d[-1])
-          print('campos:', list(d[0].keys()))
-          anios={}
-          for r in d: anios[str(r.get('anoenc'))]=anios.get(str(r.get('anoenc')),0)+1
-          print('fechas por anio:', anios)
-          PY
-          python3 - <<'PY'
-          import json,urllib.request,urllib.parse
-          d=json.load(open('fechas.json')); r=d[0]
-          q=urllib.parse.urlencode({'op':'listar_productos','anoenc':r['anoenc'],'mesenc':r['mesenc'],'numero':r['numero']})
-          req=urllib.request.Request('https://rpdiarios.emmsa.com.pe/controller/precios.php?'+q, headers={'User-Agent':'Mozilla/5.0'})
-          p=json.load(urllib.request.urlopen(req))
-          print('== productos de', r, ':', len(p), 'filas')
-          print('campos:', list(p[0].keys()) if p else None)
-          for x in p[:12]: print(x)
-          PY
+          curl -sSL -A "$UA" https://rpdiarios.emmsa.com.pe/view/precios/precios.js -o p.js
+          echo "== consultar_precios"; sed -n 820,915p p.js
+          echo "== render de la tabla"; grep -nE "\.(precio|prevar|var|min|max|prom|unidad|variedad|nomvar|precmin|precmax|precprom)[a-zA-Z]*" p.js | head -40
