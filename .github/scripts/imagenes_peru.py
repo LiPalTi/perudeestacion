@@ -32,7 +32,7 @@ PLATOS = re.compile(
     r'rellen|ceviche|cebiche|guiso|sopa|soup|aguadito|chicha|jugo|juice|pastel|cake|torta|salsa|hervid|majado|'
     r'cheesecake|suspiro|helado|ice cream|mermelada|jam\b|sauce|festival|concurso|\bcon\b|\bwith\b|flower|flor\b|'
     r'blossom|seedling|plant[ae]? |logo|bottle|botella|pisco|vino|wine|encurtid|pickled|dish|plato|recipe|receta', re.I)
-CANDIDATOS = 4
+CANDIDATOS = 8
 
 
 def pedir(params):
@@ -122,14 +122,19 @@ def main():
             continue
         slug, nombre, terminos = linea.split('|')
         terminos = [t.strip() for t in terminos.split(';')]
-        consultas = [f'intitle:"{t}" Peru' for t in terminos] + [f'intitle:"{t}"' for t in terminos]
-        candidatos, usada = [], ''
-        for consulta in consultas:
-            candidatos = buscar(consulta)
-            time.sleep(0.5)
-            if candidatos:
-                usada = consulta
-                break
+        candidatos, vistos, usada = [], set(), ''
+        for con_peru in (True, False):
+            for t in terminos:
+                if len(candidatos) >= CANDIDATOS:
+                    break
+                consulta = f'intitle:"{t}" Peru' if con_peru else f'intitle:"{t}"'
+                for c in buscar(consulta):
+                    if c['archivo'] not in vistos and len(candidatos) < CANDIDATOS:
+                        vistos.add(c['archivo'])
+                        c['peru'] = con_peru
+                        candidatos.append(c)
+                time.sleep(0.4)
+        usada = 'Peru' if candidatos and candidatos[0]['peru'] else 'sin Peru'
         eleccion = elegidas.get(slug, '1')
         if eleccion == 'mantener':
             elegido = None
@@ -138,9 +143,11 @@ def main():
         else:
             n = int(eleccion) - 1
             elegido = candidatos[n] if 0 <= n < len(candidatos) else None
+        if elegido:
+            usada = 'Peru' if elegido.get('peru', True) else 'sin Peru'
         imagenes = []
         for c in candidatos[:CANDIDATOS]:
-            imagenes.append(descargar(c['thumb']))
+            imagenes.append((descargar(c['thumb']), c['peru']))
             time.sleep(0.3)
         if elegido:
             im = descargar(elegido['thumb'])
@@ -154,8 +161,8 @@ def main():
             print(f'SIN   {slug:20} (se mantiene la imagen actual)')
         resumen.append((slug, elegido['archivo'] if elegido else '-', imagenes))
 
-    # Hojas de revision: 12 alimentos por hoja, 4 candidatos por fila.
-    lado, alto_fila = 170, 190
+    # Hojas de revision: 12 alimentos por hoja; P = foto encontrada con Peru en la busqueda.
+    lado, alto_fila = 130, 146
     for i in range(0, len(resumen), 12):
         bloque = resumen[i:i + 12]
         hoja = Image.new('RGB', (150 + CANDIDATOS * (lado + 8), alto_fila * len(bloque)), 'white')
@@ -163,12 +170,12 @@ def main():
         for j, (slug, archivo, imagenes) in enumerate(bloque):
             y = j * alto_fila
             d.text((6, y + 80), slug, fill='black', font=fuente)
-            for k, im in enumerate(imagenes):
+            for k, (im, peru) in enumerate(imagenes):
                 x = 150 + k * (lado + 8)
                 if im:
                     hoja.paste(cuadro(im, lado), (x, y + 4))
-                d.rectangle((x, y + 4, x + 22, y + 20), fill='black')
-                d.text((x + 6, y + 6), str(k + 1), fill='white', font=fuente)
+                d.rectangle((x, y + 4, x + 34, y + 20), fill='darkred' if peru else 'black')
+                d.text((x + 4, y + 6), f'{k + 1}{"P" if peru else ""}', fill='white', font=fuente)
         hoja.save(f'{REVISION}/hoja_{i // 12 + 1:02d}.jpg', quality=80)
 
     with open('docs/fuentes/imagenes_peru.tsv', 'w', encoding='utf-8') as f:
