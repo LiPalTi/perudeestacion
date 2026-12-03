@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/LiPalTi/perudeestacion/actions/workflows/ci.yml/badge.svg)](https://github.com/LiPalTi/perudeestacion/actions/workflows/ci.yml)
 
-Aplicación web que indica qué alimentos están en temporada por departamento y mes, con precios mayoristas de referencia, el módulo piloto El Niño (Tumbes, Piura y Lambayeque), un simulador de ración mínima y un directorio de programas de apoyo. Backend en Spring Boot con PostgreSQL (Supabase) y frontend en Angular, listos para desplegar en Render.
+Aplicación web que indica qué alimentos están en temporada por departamento y mes, con precios mayoristas de referencia, el módulo piloto El Niño (Tumbes, Piura, Lambayeque y Lima), un simulador de ración mínima y un directorio de programas de apoyo. Backend en Spring Boot con PostgreSQL (Supabase) y frontend en Angular, listos para desplegar en Render.
 
 | Exigencia de la entrega final | Dónde está |
 |---|---|

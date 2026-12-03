@@ -25,7 +25,7 @@ public class OpenApiConfig {
                         .title("Peru de Estacion API")
                         .version("1.0.0")
                         .description("Alimentos de temporada por departamento y mes, precios de referencia, modulo piloto "
-                                + "El Nino (Tumbes, Piura y Lambayeque), simulador de racion minima y programas de apoyo. "
+                                + "El Nino (Tumbes, Piura, Lambayeque y Lima), simulador de racion minima y programas de apoyo. "
                                 + "Las consultas GET son publicas; las escrituras requieren un token JWT de ADMIN.")
                         .contact(new Contact().name("Palma Tito Lizetty Rebeca").url("https://github.com/LiPalTi/perudeestacion"))
                         .license(new License().name("Uso academico - UPN")))

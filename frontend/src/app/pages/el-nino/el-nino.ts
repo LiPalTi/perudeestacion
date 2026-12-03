@@ -14,7 +14,7 @@ import { Nivel } from '../../shared/nivel';
 })
 export class ElNino implements OnInit {
   private readonly api = inject(ApiService);
-  protected readonly piloto = [{ codigo: 'TUM', nombre: 'Tumbes' }, { codigo: 'PIU', nombre: 'Piura' }, { codigo: 'LAM', nombre: 'Lambayeque' }];
+  protected readonly piloto = [{ codigo: 'TUM', nombre: 'Tumbes' }, { codigo: 'PIU', nombre: 'Piura' }, { codigo: 'LAM', nombre: 'Lambayeque' }, { codigo: 'LIM', nombre: 'Lima' }];
   protected readonly alerta = signal<Alerta | null>(null);
   protected readonly elegido = signal('PIU');
   protected readonly detalle = signal<DepartamentoDetalle | null>(null);

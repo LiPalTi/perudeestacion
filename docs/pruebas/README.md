@@ -31,8 +31,8 @@ La aplicación crea este usuario al arrancar con los valores `ADMIN_EMAIL` y `AD
 | 04_precio_referencia | 22 | Precios mayoristas por kg en Lima (MIDAGRI, mayo de 2026) |
 | 05_consejo_conservacion | 6 | Cómo conservar cada alimento |
 | 06_alerta_nino | 1 | Comunicado ENFEN 20-2026, vigente |
-| 07_impacto_region | 3 | Impactos en Tumbes, Piura y Lambayeque |
-| 08_impacto_alimento | 9 | Alimentos con riesgo de alza por región |
+| 07_impacto_region | 4 | Impactos en Tumbes, Piura, Lambayeque y Lima |
+| 08_impacto_alimento | 11 | Alimentos con riesgo de alza por región |
 | 09_programa_apoyo | 5 | Programas del Estado con enlace oficial |
 | 10_requisito | 10 | Requisitos de cada programa |
 | 11_centro_apoyo | 4 | Centros de atención por departamento |

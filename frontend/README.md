@@ -20,7 +20,7 @@ Abre `http://localhost:4200`. La dirección de la API está en `src/environments
 |---|---|---|
 | `/` | Temporada por departamento y mes, con filtro por categoría | `GET /departamentos`, `GET /temporadas` |
 | `/alimentos/:id` | Ficha del alimento: precio, calendario de 12 meses y conservación | `GET /alimentos/{id}`, `GET /alimentos/{id}/calendario` |
-| `/el-nino` | Alerta vigente e impactos en Tumbes, Piura y Lambayeque | `GET /alertas`, `GET /departamentos/{codigo}` |
+| `/el-nino` | Alerta vigente e impactos en Tumbes, Piura, Lambayeque y Lima | `GET /alertas`, `GET /departamentos/{codigo}` |
 | `/simulador` | Simulador de ración mínima con validaciones | `POST /simulaciones/racion` |
 | `/apoyo` | Programas del Estado y centros de atención | `GET /programas-apoyo`, `GET /centros-apoyo` |
 | `/login` | Ingreso del administrador | `POST /auth/login` (devuelve el JWT) |

@@ -298,23 +298,30 @@ JOIN alimento a ON a.nombre = x.alimento;
 INSERT INTO alerta_nino (comunicado, fecha, estado, magnitud, vigente)
 VALUES ('ENFEN 20-2026', DATE '2026-11-13', 'Alerta de El Nino Costero', 'Extraordinaria', TRUE);
 
--- Impactos por departamento citados en el comunicado ENFEN 20-2026.
+-- Impactos por departamento citados en el comunicado ENFEN 20-2026 (Lima: costa central y rios Chillon, Rimac y Lurin).
 INSERT INTO impacto_region (alerta_id, departamento_id, sector, nivel_riesgo, descripcion)
-SELECT al.id, d.id, x.sector, 'ALTO', x.descripcion
+SELECT al.id, d.id, x.sector, x.nivel, x.descripcion
 FROM alerta_nino al
 CROSS JOIN (VALUES
-        ('TUM','Rios y lluvias','Caudales muy superiores a lo normal en el rio Tumbes y lluvias sobre lo normal en la costa norte, mas intensas y frecuentes en el verano de 2027.'),
-        ('PIU','Rios y lluvias','Caudales muy superiores a lo normal en el rio Piura y lluvias sobre lo normal en la costa norte, mas intensas y frecuentes en el verano de 2027.'),
-        ('LAM','Agua para riego','El embalse Tinajones no alcanzaria sus niveles normales de operacion; rios de la costa norte, como La Leche, con caudales superiores a lo normal.')
-     ) AS x (dep, sector, descripcion)
+        ('TUM','ALTO','Rios y lluvias','Caudales muy superiores a lo normal en el rio Tumbes y lluvias sobre lo normal en la costa norte, mas intensas y frecuentes en el verano de 2027.'),
+        ('PIU','ALTO','Rios y lluvias','Caudales muy superiores a lo normal en el rio Piura y lluvias sobre lo normal en la costa norte, mas intensas y frecuentes en el verano de 2027.'),
+        ('LAM','ALTO','Agua para riego','El embalse Tinajones no alcanzaria sus niveles normales de operacion; rios de la costa norte, como La Leche, con caudales superiores a lo normal.'),
+        ('LIM','MEDIO','Lluvias, rios y calor','Lluvias sobre lo normal en la costa central y temperatura del aire muy superior a lo habitual; desde enero de 2027, caudales sobre lo normal en los rios Chillon, Rimac y Lurin.')
+     ) AS x (dep, nivel, sector, descripcion)
 JOIN departamento d ON d.codigo = x.dep
 WHERE al.vigente;
 
--- Riesgo de alza (criterio del proyecto): cultivos de la costa norte expuestos a lluvias y caudales altos.
+-- Riesgo de alza (criterio del proyecto):
+-- costa norte: cultivos expuestos a lluvias y caudales altos;
+-- Lima: alimentos con las mayores alzas de noviembre de 2026 segun el INEI (zanahoria +65,56 %, bonito +24,09 %).
 INSERT INTO impacto_alimento (impacto_id, alimento_id, riesgo_alza)
 SELECT i.id, a.id, x.riesgo
 FROM impacto_region i
-CROSS JOIN (VALUES ('Limon','ALTO'), ('Mango','MEDIO'), ('Uva','MEDIO')) AS x (alimento, riesgo)
+JOIN departamento d ON d.id = i.departamento_id
+JOIN (VALUES ('TUM','Limon','ALTO'), ('TUM','Mango','MEDIO'), ('TUM','Uva','MEDIO'),
+             ('PIU','Limon','ALTO'), ('PIU','Mango','MEDIO'), ('PIU','Uva','MEDIO'),
+             ('LAM','Limon','ALTO'), ('LAM','Mango','MEDIO'), ('LAM','Uva','MEDIO'),
+             ('LIM','Zanahoria','ALTO'), ('LIM','Bonito','MEDIO')) AS x (dep, alimento, riesgo) ON x.dep = d.codigo
 JOIN alimento a ON a.nombre = x.alimento;
 
 -- Programas de apoyo y requisitos (verificar en la URL oficial antes de cada entrega).
@@ -417,7 +424,7 @@ SELECT x.tema, x.institucion, x.titulo, x.url, x.fecha, x.uso
 FROM (VALUES
   ('El Nino', 'ENFEN (IMARPE, SENAMHI, DHN, IGP, ANA, INDECI)', 'Comunicado Oficial ENFEN N.o 20-2026',
    'https://enfen.imarpe.gob.pe/downloads/comunicados/', DATE '2026-11-13',
-   'Alerta de El Nino Costero de magnitud extraordinaria hasta febrero de 2027 e impactos en Tumbes, Piura y Lambayeque'),
+   'Alerta de El Nino Costero de magnitud extraordinaria hasta febrero de 2027 e impactos en Tumbes, Piura, Lambayeque y Lima'),
   ('Temporadas', 'MIDAGRI (diario oficial El Peruano)', 'Midagri presenta calendario de cosecha de 17 productos claves para la planificacion comercial',
    'https://elperuano.pe/noticia/285391-midagri-presenta-calendario-de-cosecha-de-17-productos-claves-para-la-planificacion-comercial', DATE '2025-12-22',
    'Meses de cosecha de mango, uva de mesa, limon, mandarina, palta, arandano y cebolla, y sus regiones'),

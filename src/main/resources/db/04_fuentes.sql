@@ -18,7 +18,7 @@ SELECT x.tema, x.institucion, x.titulo, x.url, x.fecha, x.uso
 FROM (VALUES
   ('El Nino', 'ENFEN (IMARPE, SENAMHI, DHN, IGP, ANA, INDECI)', 'Comunicado Oficial ENFEN N.o 20-2026',
    'https://enfen.imarpe.gob.pe/downloads/comunicados/', DATE '2026-11-13',
-   'Alerta de El Nino Costero de magnitud extraordinaria hasta febrero de 2027 e impactos en Tumbes, Piura y Lambayeque'),
+   'Alerta de El Nino Costero de magnitud extraordinaria hasta febrero de 2027 e impactos en Tumbes, Piura, Lambayeque y Lima'),
   ('Temporadas', 'MIDAGRI (diario oficial El Peruano)', 'Midagri presenta calendario de cosecha de 17 productos claves para la planificacion comercial',
    'https://elperuano.pe/noticia/285391-midagri-presenta-calendario-de-cosecha-de-17-productos-claves-para-la-planificacion-comercial', DATE '2025-12-22',
    'Meses de cosecha de mango, uva de mesa, limon, mandarina, palta, arandano y cebolla, y sus regiones'),
