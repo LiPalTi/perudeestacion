@@ -40,10 +40,16 @@ try {
   await elemento(d, '#resultado-simulacion');
   await foto('05_simulador', 1500);
 
-  await ingresar(d);
-  await ir(d, '/admin/alimentos');
-  await elemento(d, 'tr[data-nombre="Mango"]');
-  await foto('06_admin_alimentos', 1400);
+  if (!process.env.SIN_ADMIN) {
+    await ingresar(d);
+    await ir(d, '/admin/alimentos');
+    await elemento(d, 'tr[data-nombre="Mango"]');
+    await foto('06_admin_alimentos', 1400);
+  } else {
+    await ir(d, '/login');
+    await elemento(d, '#login-email');
+    await foto('06_login', 900);
+  }
 
   await d.get(`${API}/swagger-ui.html`);
   await pausa(3000);

@@ -1,0 +1,48 @@
+# Toma capturas de la aplicacion publicada en Render (evidencia del despliegue) y las guarda en
+# docs/evidencias/render/. Se ejecuta a mano: Actions > Evidencias Render > Run workflow.
+name: Evidencias Render
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    env:
+      BASE_URL: https://perudeestacion.onrender.com
+      API_BASE: https://perudeestacion-api.onrender.com
+      SIN_ADMIN: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Despertar la API (plan gratuito)
+        run: |
+          for i in $(seq 1 30); do curl -sf "$API_BASE/actuator/health" && break; sleep 5; done
+          echo
+          curl -sf "$API_BASE/api/v1/departamentos" | python3 -c "import json,sys; print(len(json.load(sys.stdin)), 'departamentos')"
+          curl -sf "$API_BASE/api/v1/temporadas?departamento=LIM&mes=12" | python3 -c "import json,sys; r=json.load(sys.stdin); print(len(r['resultados']), 'alimentos en Lima, precios al', r['preciosAl'])"
+          curl -sf -o /dev/null -w "Frontend HTTP %{http_code}\n" "$BASE_URL"
+
+      - name: Tomar capturas
+        working-directory: frontend
+        run: |
+          npm ci --no-audit --no-fund
+          node scripts/capturas.mjs ../docs/evidencias/render
+
+      - name: Subir las capturas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/evidencias/render
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Evidencias: capturas de la aplicacion publicada en Render"
+          git pull --rebase origin main
+          git push
