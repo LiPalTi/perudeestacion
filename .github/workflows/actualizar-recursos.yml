@@ -1,5 +1,5 @@
-# Descarga las imagenes de Wikimedia Commons al frontend y regenera los CSV de docs/pruebas/datos
-# a partir de los scripts db/01 a db/04. Se ejecuta a mano (Actions > Actualizar recursos > Run workflow)
+# Descarga las imagenes de Wikimedia Commons al frontend, regenera db/05_lima_gmml.sql con las imagenes
+# encontradas y los CSV de docs/pruebas/datos a partir de los scripts db/01 a db/05. Se ejecuta a mano (Actions > Actualizar recursos > Run workflow)
 # cada vez que cambian los datos o las imagenes, y sube los cambios al repositorio.
 name: Actualizar recursos
 
@@ -33,9 +33,16 @@ jobs:
       - name: Descargar imagenes de Wikimedia Commons
         run: .github/scripts/descargar_imagenes.sh
 
+      - name: Buscar imagenes de los alimentos nuevos en Wikipedia y Wikimedia Commons
+        run: |
+          pip install --quiet pillow
+          .github/scripts/buscar_imagenes_wikipedia.sh
+          python3 docs/fuentes/generar_sql_lima.py
+          bash docs/supabase/generar_script.sh
+
       - name: Cargar la base con los scripts del proyecto
         run: |
-          for f in 01_esquema 02_datos_iniciales 03_simulaciones_prueba 04_fuentes; do
+          for f in 01_esquema 02_datos_iniciales 03_simulaciones_prueba 04_fuentes 05_lima_gmml; do
             psql -v ON_ERROR_STOP=1 -q -f src/main/resources/db/$f.sql
           done
 
@@ -46,7 +53,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add frontend/public/img docs/pruebas/datos
+          git add frontend/public/img docs/pruebas/datos docs/fuentes src/main/resources/db/05_lima_gmml.sql docs/supabase
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -m "Recursos: imagenes de Wikimedia Commons y CSV de prueba regenerados"
           git push

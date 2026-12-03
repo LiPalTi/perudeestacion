@@ -25,6 +25,23 @@ describe('Paginas publicas', () => {
     await elemento(d, '[data-alimento="Mango"]');
   });
 
+  it('Lima en noviembre usa los precios del Gran Mercado Mayorista de Lima', async () => {
+    await ir(d, '/');
+    await seleccionar(d, '#sel-departamento', 'Lima');
+    await seleccionar(d, '#sel-mes', 'Noviembre');
+    await clic(d, '#btn-buscar');
+    await esperarTexto(d, '#actualizacion', 'Gran Mercado Mayorista de Lima');
+    await elemento(d, '[data-alimento="Papa"]');
+    await esperarTexto(d, '[data-alimento="Papa"]', 'desde');
+    const tarjetas = await d.findElements(By.css('[data-alimento]'));
+    assert.ok(tarjetas.length >= 30, `se esperaban al menos 30 alimentos en Lima y hay ${tarjetas.length}`);
+    // Volver a Piura para la siguiente prueba
+    await seleccionar(d, '#sel-departamento', 'Piura');
+    await clic(d, '#btn-buscar');
+    await esperarTexto(d, '#actualizacion', 'Lima');
+    await elemento(d, '[data-alimento="Mango"]');
+  });
+
   it('abre la ficha del alimento con su calendario de 12 meses', async () => {
     await clic(d, '[data-alimento="Mango"]');
     await esperarTexto(d, '#nombre-ficha', 'Mango');

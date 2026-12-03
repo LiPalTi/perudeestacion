@@ -106,6 +106,10 @@ export interface ConsultaTemporada {
   mes: number;
   alertaVigente: Alerta | null;
   resultados: ItemTemporada[];
+  /** Fecha del precio mas reciente del departamento (null si no tiene precios). */
+  preciosAl: string | null;
+  /** Fecha del precio mas reciente de Lima, mercado de referencia. */
+  preciosLimaAl: string | null;
 }
 
 export interface Temporada {

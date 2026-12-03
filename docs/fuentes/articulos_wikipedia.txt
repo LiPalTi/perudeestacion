@@ -1,0 +1,62 @@
+# alimento-slug | articulo de Wikipedia en ingles (se usa su imagen principal de Wikimedia Commons)
+acelga|Chard
+achiote|Bixa orellana
+aguaymanto|Physalis peruviana
+aji-escabeche|Capsicum baccatum
+aji-montana|Capsicum chinense
+ajo|Garlic
+albahaca|Basil
+alcachofa|Artichoke
+apio|Celery
+arveja-verde|Pea
+betarraga|Beetroot
+brocoli|Broccoli
+caigua|Cyclanthera pedata
+calabaza|Cucurbita ficifolia
+carambola|Carambola
+cebolla-blanca|Onion
+cebolla-china|Allium fistulosum
+champinones|Agaricus bisporus
+chirimoya|Cherimoya
+choclo|Choclo
+coco|Coconut
+cocona|Solanum sessiliflorum
+col|Cabbage
+coliflor|Cauliflower
+culantro|Coriander
+durazno|Peach
+espinaca|Spinach
+fresa|Strawberry
+granadilla|Passiflora ligularis
+haba-verde|Vicia faba
+hierba-buena|Spearmint
+hierba-luisa|Cymbopogon citratus
+kion|Ginger
+lechuga|Lettuce
+lima-dulce|Citrus limetta
+lucuma|Pouteria lucuma
+maiz-morado|Purple corn
+manzana|Apple
+manzanilla|Matricaria chamomilla
+maracuya|Passion fruit
+melon|Melon
+membrillo|Quince
+nabo|Turnip
+naranja|Orange (fruit)
+olluco|Ullucus
+pacchoy|Bok choy
+papa|Potato
+papaya|Papaya
+pepinillo|Cucumber
+pepino-dulce|Solanum muricatum
+pera|Pear
+pimiento-morron|Bell pepper
+pina|Pineapple
+poro|Leek
+rabanito|Radish
+rocoto|Capsicum pubescens
+sandia|Watermelon
+toronja|Grapefruit
+vainita|Green bean
+yacon|Yacón
+zapallo|Cucurbita maxima

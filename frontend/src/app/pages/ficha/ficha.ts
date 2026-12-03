@@ -31,7 +31,9 @@ export class Ficha {
   protected readonly tieneCalendario = computed(() => (this.calendario()?.meses ?? []).some((m) => !!m.nivel));
   protected readonly precio = computed(() => {
     const precios = this.ficha()?.preciosRecientes ?? [];
-    return precios.find((p) => p.departamento === this.seleccion.departamento()) ?? precios[0] ?? null;
+    // Precio del departamento elegido; si no tiene, el de Lima (mercado de referencia) o el mas reciente.
+    return precios.find((p) => p.departamento === this.seleccion.departamento())
+      ?? precios.find((p) => p.departamento === 'LIM') ?? precios[0] ?? null;
   });
   protected readonly nivelActual = computed(() =>
     this.calendario()?.meses.find((m) => m.mes === this.seleccion.mes())?.nivel ?? null);

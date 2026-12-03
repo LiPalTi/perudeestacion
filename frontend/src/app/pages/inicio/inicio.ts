@@ -1,4 +1,4 @@
-import { CurrencyPipe } from '@angular/common';
+import { CurrencyPipe, DatePipe } from '@angular/common';
 import { Component, OnInit, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
@@ -12,7 +12,7 @@ import { Nivel } from '../../shared/nivel';
 
 @Component({
   selector: 'app-inicio',
-  imports: [FormsModule, RouterLink, CurrencyPipe, ImagenAlimento, Nivel],
+  imports: [FormsModule, RouterLink, CurrencyPipe, DatePipe, ImagenAlimento, Nivel],
   templateUrl: './inicio.html',
 })
 export class Inicio implements OnInit {

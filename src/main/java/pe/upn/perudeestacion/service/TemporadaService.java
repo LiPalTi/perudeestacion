@@ -75,7 +75,8 @@ public class TemporadaService {
                             p == null ? null : p.getFecha());
                 })
                 .toList();
-        return new TemporadaConsultaResponse(DepartamentoResponse.from(d), mes, alerta, items);
+        return new TemporadaConsultaResponse(DepartamentoResponse.from(d), mes, alerta, items,
+                precioConsultaRepository.ultimaFecha(codigo), precioConsultaRepository.ultimaFecha("LIM"));
     }
 
     @Transactional(readOnly = true)

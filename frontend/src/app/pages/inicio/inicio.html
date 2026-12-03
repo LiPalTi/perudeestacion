@@ -34,6 +34,17 @@
     </div>
   }
 
+  @if (consulta(); as c) {
+    <p class="small texto-suave mb-2" id="actualizacion">
+      @if (c.preciosAl) {
+        Precios mayoristas del Gran Mercado Mayorista de Lima actualizados al {{ c.preciosAl | date: 'd MMM y' }} (precio desde, por kg).
+      } @else {
+        {{ c.departamento.nombre }}: temporada según MIDAGRI y PRODUCE; sin precios de mercado mayorista local.
+        @if (c.preciosLimaAl) { Los precios de referencia de Lima están actualizados al {{ c.preciosLimaAl | date: 'd MMM y' }}. }
+      }
+      <a routerLink="/fuentes">Fuentes</a>
+    </p>
+  }
   <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
     <h2 class="h3 mb-0" id="titulo-consulta">
       @if (consulta(); as c) { {{ c.departamento.nombre }} · {{ meses[c.mes - 1] }}
@@ -77,7 +88,7 @@
                 <span class="d-flex justify-content-between align-items-center gap-1">
                   <app-nivel [valor]="item.nivelTemporada" />
                   <small class="texto-suave">
-                    @if (item.precioRefKg !== null) { {{ item.precioRefKg | currency: 'PEN' : 'S/ ' }}/kg } @else { Sin precio }
+                    @if (item.precioRefKg !== null) { desde {{ item.precioRefKg | currency: 'PEN' : 'S/ ' }}/kg } @else { Sin precio local }
                   </small>
                 </span>
               </div>

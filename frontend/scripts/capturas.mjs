@@ -59,10 +59,13 @@ try {
   await d.manage().window().setRect({ width: 390, height: 844 });
   await ir(d, '/');
   await seleccionar(d, '#sel-departamento', 'Lima');
-  await seleccionar(d, '#sel-mes', 'Marzo');
+  await seleccionar(d, '#sel-mes', 'Noviembre');
   await clic(d, '#btn-buscar');
+  await pausa(2500);
+  await foto('09_movil_lima_noviembre', 1600, 390);
+  await d.manage().window().setRect({ width: 1280, height: 2600 });
   await pausa(1500);
-  await foto('09_movil_lima_marzo', 1600, 390);
+  await foto('10_lima_noviembre', 2600);
 } finally {
   await d.quit();
 }
