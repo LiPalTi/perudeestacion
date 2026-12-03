@@ -70,12 +70,17 @@ REGLAS = [
     ('CHIRIMOYA', None, 'Chirimoya', 'FRUTA'), ('CARAMBOLA', None, 'Carambola', 'FRUTA'),
     ('AGUAYMANTO', None, 'Aguaymanto', 'FRUTA'), ('COCONA', None, 'Cocona', 'FRUTA'), ('COCO', None, 'Coco', 'FRUTA'),
     ('LIMA', None, 'Lima dulce', 'FRUTA'), ('TORONJA', None, 'Toronja', 'FRUTA'), ('MEMBRILLO', None, 'Membrillo', 'FRUTA'),
-    ('ARANDANO', None, 'Arandano', 'FRUTA'), ('TUNA', None, 'Tuna', 'FRUTA'), ('GUANABANA', None, 'Guanabana', 'FRUTA'),
+    ('ARANDANO', None, 'Arandano', 'FRUTA'), ('MELOCOTON', None, 'Durazno', 'FRUTA'), ('KIWI', None, 'Kiwi', 'FRUTA'),
+    ('ACEITUNA', None, 'Aceituna', 'FRUTA'), ('ACHIOTE', None, 'Achiote', 'VERDURA'), ('ESPARRAGO', None, 'Esparrago', 'VERDURA'),
+    ('PEREJIL', None, 'Perejil', 'VERDURA'), ('HUACATAY', None, 'Huacatay', 'VERDURA'), ('OREGANO', None, 'Oregano', 'VERDURA'),
+    ('MENTA', None, 'Menta', 'VERDURA'), ('HINOJO', None, 'Hinojo', 'VERDURA'), ('ROMERO', None, 'Romero', 'VERDURA'),
+    ('AJI', 'PANCA', 'Aji panca', 'VERDURA'), ('AJI', 'AMARILLO', 'Aji amarillo seco', 'VERDURA'), ('TUNA', None, 'Tuna', 'FRUTA'), ('GUANABANA', None, 'Guanabana', 'FRUTA'),
 ]
 
 
 def normalizar(texto):
-    t = unicodedata.normalize('NFKD', texto or '').encode('ascii', 'ignore').decode()
+    # EMMSA a veces envia la Ñ como "?" (CHAMPI?ONES, PI?A).
+    t = unicodedata.normalize('NFKD', (texto or '').replace('?', 'N')).encode('ascii', 'ignore').decode()
     return ' '.join(t.upper().split())
 
 
@@ -84,7 +89,8 @@ def clasificar(producto, variedad):
     v = p + ' ' + normalizar(variedad)
     for palabra, en_variedad, alimento, categoria in REGLAS:
         # Coincide la palabra completa: "PAPA" no debe tomar "PAPAYA".
-        if (p == palabra or p.startswith(palabra + ' ')) and (en_variedad is None or en_variedad in v):
+        coincide = any(p == w or p.startswith(w + ' ') for w in (palabra, palabra + 'S', palabra + 'ES'))
+        if coincide and (en_variedad is None or en_variedad in v):
             return alimento, categoria
     return None
 

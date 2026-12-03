@@ -71,6 +71,8 @@ La lista completa con enlaces está en `GET /api/v1/fuentes`, y en `src/main/res
 
 **Actualizar una base que ya tenía los datos anteriores** (por ejemplo, tu Supabase): pega `docs/supabase/actualizar_datos_supabase.sql` completo en el SQL Editor, ejecútalo y reinicia la API para que vuelva a crear el usuario administrador. Si no lo ejecutas, la API agrega sola al arrancar lo que falte (tabla de fuentes y precios de Lima), pero conserva los datos antiguos.
 
+**Precios semanales de EMMSA (automático).** El flujo de GitHub Actions "Precios EMMSA semanal" (`.github/workflows/precios-emmsa.yml`) corre todos los viernes a las 09:23 de Lima. Consulta los precios diarios del Gran Mercado Mayorista de Lima publicados por EMMSA, los agrupa por alimento (la variedad queda en la columna `fuente`, por ejemplo `EMMSA: Ajo criollo o napuri`), los guarda en Supabase y recalcula la temporada de Lima. La web los muestra sin volver a desplegar. Requiere los secretos `DB_URL`, `DB_USER` y `DB_PASSWORD` en **Settings > Secrets and variables > Actions** (los mismos valores de Render). Para cargar el historial, ejecútalo a mano con **Run workflow** y la fecha `2026-01-01`; volver a ejecutarlo reemplaza las fechas, no las duplica.
+
 **Agregar precios nuevos del GMML.** Añade las filas a `docs/fuentes/gmml_precios_2026.csv`, ejecuta `python3 docs/fuentes/generar_sql_lima.py` y `bash docs/supabase/generar_script.sh`, y sube los cambios; también se puede registrar un precio suelto desde `POST /api/v1/precios`.
 
 ## Datos para pruebas
