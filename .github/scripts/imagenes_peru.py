@@ -28,6 +28,10 @@ EXCLUIR = re.compile(
     r'drawing|dibujo|illustrat|ilustraci|k[oö]hler|koehler|botanical|plate|l[aá]mina|painting|pintura|stamp|sello|'
     r'\bmap\b|mapa|logo|icon|herbari|specimen|esp[eé]cimen|clipart|cartoon|svg|diagram|poster|afiche|watercolou?r|acuarela',
     re.I)
+PLATOS = re.compile(
+    r'rellen|ceviche|cebiche|guiso|sopa|soup|aguadito|chicha|jugo|juice|pastel|cake|torta|salsa|hervid|majado|'
+    r'cheesecake|suspiro|helado|ice cream|mermelada|jam\b|sauce|festival|concurso|\bcon\b|\bwith\b|flower|flor\b|'
+    r'blossom|seedling|plant[ae]? |logo|bottle|botella|pisco|vino|wine|encurtid|pickled|dish|plato|recipe|receta', re.I)
 CANDIDATOS = 4
 
 
@@ -61,7 +65,7 @@ def buscar(consulta):
         w, h = info.get('width', 0), info.get('height', 0)
         if not info.get('thumburl') or w < 400 or h < 300 or not (0.5 <= w / max(h, 1) <= 2.2):
             continue
-        if EXCLUIR.search(texto):
+        if EXCLUIR.search(texto) or PLATOS.search(p['title']):
             continue
         salida.append({'archivo': p['title'].removeprefix('File:'), 'thumb': info['thumburl']})
     return salida
@@ -116,13 +120,15 @@ def main():
         linea = linea.strip()
         if not linea or linea.startswith('#'):
             continue
-        slug, nombre, consultas = linea.split('|')
+        slug, nombre, terminos = linea.split('|')
+        terminos = [t.strip() for t in terminos.split(';')]
+        consultas = [f'intitle:"{t}" Peru' for t in terminos] + [f'intitle:"{t}"' for t in terminos]
         candidatos, usada = [], ''
-        for consulta in consultas.split(';'):
-            candidatos = buscar(consulta.strip())
+        for consulta in consultas:
+            candidatos = buscar(consulta)
             time.sleep(0.5)
             if candidatos:
-                usada = consulta.strip()
+                usada = consulta
                 break
         eleccion = elegidas.get(slug, '1')
         if eleccion == 'mantener':
