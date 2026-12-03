@@ -1,0 +1,37 @@
+# Carga los precios mayoristas de Lima publicados por EMMSA en la base de Supabase y recalcula la
+# temporada de Lima. Corre solo todos los viernes; tambien se puede ejecutar a mano (Run workflow)
+# indicando una fecha de inicio para recargar el historial (por ejemplo 2026-01-01).
+# Requiere los secretos DB_URL, DB_USER y DB_PASSWORD (los mismos valores que en Render).
+name: Precios EMMSA semanal
+
+on:
+  schedule:
+    - cron: "23 14 * * 5"   # viernes 09:23 hora de Lima (14:23 UTC)
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Fecha de inicio AAAA-MM-DD (vacio = desde el ultimo precio cargado)"
+        required: false
+        default: ""
+
+jobs:
+  precios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "psycopg[binary]==3.2.10"
+      - name: Cargar precios y recalcular temporada
+        env:
+          DB_URL: ${{ secrets.DB_URL }}
+          DB_USER: ${{ secrets.DB_USER }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          DESDE: ${{ inputs.desde }}
+        run: |
+          if [ -z "$DB_URL" ] || [ -z "$DB_USER" ] || [ -z "$DB_PASSWORD" ]; then
+            echo "::error::Faltan los secretos DB_URL, DB_USER o DB_PASSWORD (Settings > Secrets and variables > Actions)"; exit 1
+          fi
+          if [ -n "$DESDE" ]; then python3 .github/scripts/precios_emmsa.py --desde "$DESDE"; else python3 .github/scripts/precios_emmsa.py; fi

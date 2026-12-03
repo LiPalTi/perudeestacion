@@ -160,6 +160,16 @@ jobs:
           done | tee imagenes.txt
           ! grep -v "^200 image/" imagenes.txt
 
+      - name: Carga semanal de precios EMMSA (2 fechas de prueba)
+        continue-on-error: true
+        env:
+          DB_URL: jdbc:postgresql://localhost:5432/postgres
+          DB_USER: postgres
+          DB_PASSWORD: postgres
+        run: |
+          pip install --quiet "psycopg[binary]==3.2.10"
+          python3 .github/scripts/precios_emmsa.py --ultimos 2
+
       - name: Script unico para Supabase (reinicia y carga todo; se valida con los mismos conteos)
         run: |
           bash docs/supabase/generar_script.sh

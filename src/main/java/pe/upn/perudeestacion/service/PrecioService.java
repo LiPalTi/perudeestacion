@@ -30,12 +30,12 @@ public class PrecioService {
     public List<PrecioResponse> listar(Long alimentoId, String departamento) {
         List<PrecioReferencia> lista;
         if (alimentoId != null && departamento != null && !departamento.isBlank()) {
-            lista = precioRepository.findByAlimentoIdAndDepartamentoCodigoIgnoreCaseOrderByFechaDesc(alimentoId,
+            lista = precioRepository.findTop500ByAlimentoIdAndDepartamentoCodigoIgnoreCaseOrderByFechaDesc(alimentoId,
                     departamento);
         } else if (alimentoId != null) {
             lista = precioRepository.findTop5ByAlimentoIdOrderByFechaDesc(alimentoId);
         } else {
-            lista = precioRepository.findAllByOrderByFechaDesc();
+            lista = precioRepository.findTop200ByOrderByFechaDesc();
         }
         return lista.stream().map(PrecioResponse::from).toList();
     }

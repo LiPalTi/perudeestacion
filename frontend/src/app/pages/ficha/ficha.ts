@@ -30,7 +30,8 @@ export class Ficha {
   /** Variedad del precio mostrado (por ejemplo "Papa Yungay"), si se registro. */
   protected readonly variedad = computed(() => {
     const f = this.precio()?.fuente ?? '';
-    return f.startsWith('GMML: ') ? f.slice(6).replace(' (fecha inferida)', '') : null;
+    const m = f.match(/^(GMML|EMMSA): (.*)$/);
+    return m ? m[2].replace(' (fecha inferida)', '') : null;
   });
   protected readonly tieneCalendario = computed(() => (this.calendario()?.meses ?? []).some((m) => !!m.nivel));
   protected readonly precio = computed(() => {
