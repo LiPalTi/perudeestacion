@@ -6,6 +6,7 @@ services:
     name: perudeestacion-api
     runtime: docker
     plan: free
+    region: virginia   # la mas cercana a Supabase Sao Paulo entre las regiones de Render
     dockerfilePath: ./Dockerfile
     healthCheckPath: /actuator/health
     autoDeploy: true

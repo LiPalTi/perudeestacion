@@ -67,8 +67,8 @@ export async function pulsar(d, el) {
 
 /** Busca un boton dentro de la fila de la tabla con ese nombre y lo pulsa. */
 export async function pulsarEnFila(d, nombre, cssBoton) {
-  const fila = await elemento(d, `tr[data-nombre="${nombre}"]`);
-  await pulsar(d, await fila.findElement(By.css(cssBoton)));
+  // Espera a que Angular dibuje el boton (por ejemplo "Confirmar" aparece tras pulsar "Eliminar").
+  await pulsar(d, await elemento(d, `tr[data-nombre="${nombre}"] ${cssBoton}`));
 }
 
 /** Elige en un <select> la opcion cuyo texto visible coincide. */

@@ -9,7 +9,7 @@ export function leerProblema(err: unknown): { mensaje: string; errores: Record<s
     return { mensaje: 'Ocurrió un error inesperado.', errores: {} };
   }
   if (err.status === 0) {
-    return { mensaje: 'No se puede conectar con la API. Verifica que el backend esté encendido.', errores: {} };
+    return { mensaje: 'No se puede conectar con la API. Verifica que el backend esté encendido; si está en Render puede tardar un minuto en despertar.', errores: {} };
   }
   const p = (err.error ?? {}) as Problema;
   const porDefecto: Record<number, string> = {

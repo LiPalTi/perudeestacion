@@ -1,24 +1,18 @@
-# Perú de Estación: API REST y frontend Angular (entrega T1)
+# Perú de Estación: aplicación web integrada (entrega final)
 
 [![CI](https://github.com/LiPalTi/perudeestacion/actions/workflows/ci.yml/badge.svg)](https://github.com/LiPalTi/perudeestacion/actions/workflows/ci.yml)
 
-API REST en Spring Boot con base de datos PostgreSQL en Supabase. Indica qué alimentos están en temporada por departamento y mes, e incluye el módulo piloto El Niño (Tumbes, Piura y Lambayeque), un simulador de ración mínima y un directorio de programas de apoyo.
+Aplicación web que indica qué alimentos están en temporada por departamento y mes, con precios mayoristas de referencia, el módulo piloto El Niño (Tumbes, Piura y Lambayeque), un simulador de ración mínima y un directorio de programas de apoyo. Backend en Spring Boot con PostgreSQL (Supabase) y frontend en Angular, listos para desplegar en Render.
 
-El repositorio tiene el backend (raíz) y el frontend Angular (carpeta [`frontend/`](frontend/README.md)). Para la evaluación T1 (integración frontend-backend) reúne:
-
-| Exigencia de T1 | Dónde está |
+| Exigencia de la entrega final | Dónde está |
 |---|---|
-| Angular consumiendo la API Spring Boot | Carpeta `frontend/`: 8 pantallas que usan la API (sección Frontend Angular) |
-| Flujo CRUD funcional | Panel de administración: alimentos y temporadas (crear, listar, editar, eliminar) |
-| Validaciones | Formularios Angular con las mismas reglas del backend y mensajes de error de la API por campo |
-| Autenticación y autorización | Login con JWT, interceptor que envía el token, rutas `/admin` protegidas y escrituras solo con rol ADMIN |
-| API REST | 40 operaciones bajo `/api/v1` (sección Endpoints) |
-| Endpoints protegidos | Login con JWT y escrituras solo con rol ADMIN (sección Autenticación) |
-| Manejo de errores | Formato único ProblemDetail con detalle por campo (sección Errores) |
-| Validación de formularios | Reglas del backend que el formulario Angular debe replicar (sección Validaciones) |
-| Pruebas de integración | Pruebas Selenium del frontend contra la API real, colección de Postman de 38 peticiones e integración continua en cada cambio |
-| Datos para pruebas | Carpeta `docs/pruebas` y carga automática en la base |
-| Documentación de consumo | Este archivo |
+| Aplicación integrada | Angular (`frontend/`) consumiendo la API Spring Boot: 9 pantallas, CRUD de alimentos y temporadas |
+| Documentación de la API | Swagger UI en `/swagger-ui.html` y OpenAPI 3 en `/v3/api-docs` (sección Documentación de la API) |
+| Pruebas de integración | 19 pruebas Selenium del frontend, colección de Postman de 38 peticiones y CI en cada cambio |
+| Seguridad básica | JWT con rol ADMIN, BCrypt, CORS por variable, secretos fuera del código y contenedor sin privilegios |
+| Despliegue | `Dockerfile` y `render.yaml` (Blueprint de Render); guía en [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md) |
+| Datos con fuentes confiables | MIDAGRI, PRODUCE, ENFEN e INEI; tabla `fuente_dato` y página Fuentes (sección Fuentes de los datos) |
+| Limitaciones y ODS 9 | Secciones finales de este archivo |
 
 ## Prueba rápida
 
@@ -52,6 +46,26 @@ Abre `http://localhost:4200` (necesitas Node.js 22 o superior). Para el panel de
 | Administración (`/admin`) | CRUD de alimentos y temporadas; solo con sesión iniciada |
 
 **Imágenes.** La forma más sencilla de poner o cambiar la imagen de un alimento es copiar el archivo en `frontend/public/img/alimentos/` con el nombre del alimento en minúsculas, sin tildes y con guiones (`mango.webp`, `cebolla-roja.jpg`). La otra es pegar un enlace en el campo "URL de imagen" del panel de administración. Hay un ejemplo incluido (`mango.webp`) y el detalle está en [`frontend/README.md`](frontend/README.md).
+
+## Documentación de la API
+
+Con la API en marcha, abre `http://localhost:8080/swagger-ui.html` (en Render, `https://perudeestacion-api.onrender.com/swagger-ui.html`). Swagger agrupa las operaciones por tema y permite probarlas desde el navegador. Para las operaciones de administración, ejecuta primero `POST /api/v1/auth/login`, copia el `token`, pulsa **Authorize** y pégalo. La especificación OpenAPI 3 en JSON está en `/v3/api-docs` y se puede importar en Postman.
+
+## Fuentes de los datos
+
+| Dato | Fuente | Cómo se usa |
+|---|---|---|
+| Temporadas de mango, uva, limón, mandarina, palta, arándano y cebolla | MIDAGRI, calendario de cosecha (El Peruano, diciembre de 2025) | Meses de cosecha = Alta; mes anterior y posterior = Media; resto = Baja |
+| Temporada de papa | El Peruano: campaña grande, siembra desde agosto y cosecha hasta junio | Marzo a junio = Alta en Puno, Huánuco, Cusco, Cajamarca, Huancavelica y Junín |
+| Temporada de perico | PRODUCE, RM 245-2014-PRODUCE: pesca del 1 de octubre al 30 de abril | Octubre a abril = Alta; mayo a setiembre = Baja (veda) |
+| Regiones productoras | MIDAGRI (Agraria.pe, Correo, El Peruano) | Solo se cargan los departamentos que la fuente nombra |
+| Precios por kg | MIDAGRI, mercados mayoristas de Lima (Agencia Andina, 13 y 25 de mayo de 2026) | Precio mayorista con su fecha; el de consumidor es mayor |
+| El Niño | Comunicado Oficial ENFEN N.° 20-2026 (13 de noviembre de 2026) | Alerta de El Niño Costero, magnitud extraordinaria hasta febrero de 2027 |
+| Imágenes | Wikimedia Commons (licencias libres) | Enlace al archivo, con autor y licencia, en cada ficha |
+
+La lista completa con enlaces está en `GET /api/v1/fuentes`, en la página **Fuentes** de la aplicación y en `src/main/resources/db/04_fuentes.sql`. Tomate, zanahoria, camote, yuca, plátano y bonito tienen precio, pero no calendario, porque no se encontró uno oficial publicado.
+
+**Actualizar una base que ya tenía los datos anteriores** (por ejemplo, tu Supabase): ejecuta `docs/pruebas/reiniciar_datos.sql` en el SQL Editor y reinicia la API; se cargarán los datos nuevos. Si solo falta la tabla de fuentes, la API la crea sola al arrancar.
 
 ## Datos para pruebas
 
@@ -191,6 +205,9 @@ Base: `http://localhost:8080/api/v1`.
 | POST | /simulaciones/racion | Público | Calcula la ración mínima y la guarda |
 | POST, PUT, DELETE | /alimentos, /temporadas, /precios, /alertas, /impactos, /programas-apoyo, /centros-apoyo (y /{id}) | ADMIN | CRUD |
 | GET, PUT | /parametros-simulador, /parametros-simulador/{clave} | ADMIN | Parámetros del simulador |
+| GET | /fuentes | Público | Fuentes de temporadas, precios, El Niño e imágenes |
+
+Fuera de `/api/v1`: `/swagger-ui.html` (documentación interactiva), `/v3/api-docs` (OpenAPI 3) y `/actuator/health` (estado para Render).
 
 Crear responde 201 con la cabecera `Location`, actualizar responde 200 y eliminar responde 204.
 
@@ -198,9 +215,9 @@ Crear responde 201 con la cabecera `Location`, actualizar responde 200 y elimina
 
 | Prueba | Cómo se ejecuta | Qué cubre |
 |---|---|---|
-| Frontend con Selenium | `npm run test:e2e` en `frontend/` | Consulta y filtros, ficha, simulador (validaciones y cálculo), ruta protegida, login fallido y correcto, CRUD de alimentos y temporadas con duplicados (409) |
+| Frontend con Selenium | `npm run test:e2e` en `frontend/` | Consulta y filtros, ficha con crédito de imagen, página Fuentes, simulador (validaciones y cálculo), ruta protegida, login fallido y correcto, CRUD de alimentos y temporadas con duplicados (409) |
 | Colección de Postman | Postman, Run collection | 38 peticiones y 69 aserciones: consultas, login, CRUD con token, validaciones (400), sin token (401), no encontrado (404), duplicados (409), simulador y CORS |
-| Integración continua | Automática en cada cambio (pestaña Actions) | Compila, crea una base PostgreSQL limpia, carga los datos de prueba, comprueba que las entidades coinciden con las tablas, compila Angular, corre las pruebas Selenium y la colección de Postman, y verifica que con la base caída la API responde 503 |
+| Integración continua | Automática en cada cambio (pestaña Actions) | Compila, crea una base PostgreSQL limpia, carga los datos de prueba, comprueba que las entidades coinciden con las tablas, publica Swagger, compila Angular, corre las pruebas Selenium y la colección de Postman, construye y prueba la imagen Docker de Render, y verifica que con la base caída la API responde 503 |
 | Prueba unitaria | `./mvnw test` | Validaciones del simulador |
 
 ## Si algo falla
@@ -213,7 +230,7 @@ La consola indica la causa probable de los errores de conexión. Los casos que p
 | La consola menciona el usuario o la contraseña | Revisa `DB_USER` (debe ser `postgres.<ref>`) y `DB_PASSWORD` en `.env` |
 | `Could not resolve placeholder 'DB_URL'` | El archivo `.env` debe estar junto al `pom.xml` |
 | El puerto 8080 está ocupado | Agrega `PORT=8081` al `.env` y cambia `baseUrl` en el entorno de Postman y `apiUrl` en `frontend/src/environments/environment.ts` |
-| El frontend muestra "No se puede conectar con la API" | La API no está corriendo o usa otro puerto; revisa la terminal del backend |
+| El frontend muestra "No se puede conectar con la API" | En local: la API no está corriendo o usa otro puerto. En Render: la API está despertando; espera un minuto y reintenta |
 
 ## Estructura del proyecto
 
@@ -236,6 +253,34 @@ perudeestacion/
   docs/gestion/    backlog y plan del proyecto
   .github/         integración continua y tarea para mantener Supabase activo
 ```
+
+## Despliegue en Render
+
+El repositorio incluye todo lo necesario para publicar la aplicación en el plan gratuito de Render:
+
+| Archivo | Qué hace |
+|---|---|
+| `Dockerfile` | Compila la API con Maven y la ejecuta con Java 21 y un usuario sin privilegios |
+| `render.yaml` | Blueprint: crea el servicio `perudeestacion-api` (Docker) y el sitio estático `perudeestacion` (Angular) |
+| `frontend/scripts/configurar-api.mjs` | Antes de compilar Angular escribe la dirección de la API a partir de `API_URL` |
+
+Pasos resumidos: en render.com, **New > Blueprint**, elige este repositorio y completa `DB_URL`, `DB_USER`, `DB_PASSWORD` y `ADMIN_PASSWORD` (las mismas del `.env`). Render genera `JWT_SECRET`. La guía completa, con la verificación y los problemas frecuentes, está en [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md). La integración continua construye la imagen Docker y la prueba contra una base real en cada cambio.
+
+## Limitaciones
+
+| Limitación | Efecto | Mitigación |
+|---|---|---|
+| Plan gratuito de Render | La API se suspende tras 15 minutos sin uso; la primera consulta tarda cerca de un minuto | El frontend muestra un aviso y basta con reintentar |
+| Plan gratuito de Supabase | El proyecto se pausa tras una semana sin actividad | Flujo diario "Mantener Supabase activo" y respuesta 503 en lugar de caída |
+| Precios de mayo de 2026 y solo de Lima | No reflejan alzas recientes (INEI: zanahoria +65,56 % en noviembre de 2026) | Cada precio muestra su fecha y fuente; se actualizan desde el panel o con `POST /precios` |
+| Calendarios oficiales incompletos | Seis alimentos sin temporada; la temporada Media es un criterio del proyecto | Se documenta en la página Fuentes |
+| Simulador | Factores para niños y adultos mayores preliminares | Validar con un nutricionista y las Tablas Peruanas de Composición de Alimentos (INS) |
+| Imágenes externas | Dependen de Wikimedia Commons | Copia local en `frontend/public/img/alimentos/` y dibujo de reemplazo |
+| Un solo rol | Solo existe el administrador | Suficiente para el alcance académico |
+
+## ODS 9: industria, innovación e infraestructura
+
+El proyecto aporta a la meta 9.c (aumentar el acceso a las tecnologías de la información y las comunicaciones) al reunir en una aplicación web gratuita información pública que hoy está dispersa en MIDAGRI, PRODUCE, ENFEN e INEI. También se relaciona con la meta 9.1 (infraestructura fiable y resiliente): la arquitectura orientada a servicios separa la API del frontend, documenta un contrato abierto (OpenAPI) que otras instituciones o aplicaciones pueden reutilizar, y se despliega en contenedores sobre servicios en la nube que se recuperan solos ante fallas. El módulo El Niño apoya además la preparación de los hogares de la costa norte ante emergencias, en línea con la resiliencia que promueve el ODS 9 junto con los ODS 2 (hambre cero) y 11 (ciudades resilientes).
 
 ## Plan gratuito de Supabase
 

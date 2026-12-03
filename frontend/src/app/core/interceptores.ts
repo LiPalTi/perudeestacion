@@ -30,7 +30,7 @@ export const erroresInterceptor: HttpInterceptorFn = (req, next) => {
           auth.logout();
           router.navigate(['/login'], { queryParams: { expirado: 1 } });
         } else if (err.status === 0) {
-          avisos.error('No se puede conectar con la API. Verifica que el backend esté encendido en el puerto 8080.');
+          avisos.error('No se puede conectar con la API. Si está en Render, puede tardar un minuto en despertar: vuelve a intentar.');
         } else if (err.status === 503) {
           avisos.error('La base de datos no responde en este momento. Intenta en unos minutos.');
         }

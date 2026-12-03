@@ -27,8 +27,8 @@ cebolla-roja|Red_onions.jpg
 zanahoria|Fresh_orange_carrots.jpg
 papa-amarilla|Papa_amarilla.jpg
 camote|Camote_tuber.jpg
-yuca|Yuca_(Manihot_esculenta).jpg
-bonito|Sarda_chiliensis.jpg
+yuca|Cassava_root_(4626690699).jpg
+bonito|Sarda_sarda_1.jpg
 perico|Dolphinfish_(Coryphaena_hippurus).jpg
 palta|Avocado_Hass_-_single_and_halved.jpg
 mandarina|Mandarin_Oranges_(Citrus_Reticulata).jpg
