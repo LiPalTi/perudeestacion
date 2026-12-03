@@ -1,0 +1,71 @@
+# Levanta la aplicacion completa (PostgreSQL, API y frontend) y guarda capturas de pantalla en
+# docs/evidencias/ para el informe. Se ejecuta a mano: Actions > Evidencias > Run workflow.
+name: Evidencias
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      DB_URL: jdbc:postgresql://localhost:5432/postgres
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      JWT_SECRET: clave-de-evidencias-con-mas-de-32-caracteres-x
+      ADMIN_EMAIL: admin@perudeestacion.pe
+      ADMIN_PASSWORD: ClaveDePrueba2026
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Levantar la API
+        run: |
+          ./mvnw -B -ntp -DskipTests package
+          java -jar target/perudeestacion-*.jar > api.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://localhost:8080/actuator/health > /dev/null && break; sleep 2; done
+
+      - name: Levantar el frontend
+        working-directory: frontend
+        env:
+          API_URL: http://localhost:8080/api/v1
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          npx --yes serve@14 -s dist/frontend/browser -l 4200 > ../web.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:4200 > /dev/null && break; sleep 1; done
+
+      - name: Tomar capturas
+        working-directory: frontend
+        run: node scripts/capturas.mjs ../docs/evidencias
+
+      - name: Subir las capturas
+        run: |
+          git checkout -- frontend/src/environments/environment.production.ts
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/evidencias
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Evidencias: capturas de la aplicacion en marcha"
+          git pull --rebase origin main
+          git push
