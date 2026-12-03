@@ -1,0 +1,31 @@
+# Diagnostico: descarga las paginas de precios para ver su estructura (se ejecuta a mano).
+name: Explorar paginas de precios
+
+on:
+  workflow_dispatch:
+
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: EMMSA - sistema de precios diarios
+        run: |
+          UA="Mozilla/5.0 (X11; Linux x86_64) PeruDeEstacion/1.0"
+          curl -sSL -A "$UA" -D cab.txt -o emmsa.html "https://rpdiarios.emmsa.com.pe/view/precios/precios.php" || true
+          echo "== cabeceras"; cat cab.txt
+          echo "== html ($(wc -c < emmsa.html) bytes)"; cat emmsa.html | head -c 20000
+          echo; echo "== scripts y formularios"
+          grep -oiE '(src|href|action|url)\s*[:=]\s*["'"'"'][^"'"'"']+' emmsa.html | sort -u | head -80
+      - name: Piura - Mi Mercado
+        run: |
+          UA="Mozilla/5.0 (X11; Linux x86_64) PeruDeEstacion/1.0"
+          curl -sSL -A "$UA" -D cab2.txt -o piura.html "https://mimercado.regionpiura.gob.pe/catalogo" || true
+          echo "== cabeceras"; cat cab2.txt
+          echo "== html ($(wc -c < piura.html) bytes)"; head -c 15000 piura.html
+          echo; echo "== scripts y enlaces"
+          grep -oiE '(src|href|action)\s*=\s*["'"'"'][^"'"'"']+' piura.html | sort -u | head -80
+          for js in $(grep -oiE 'src="[^"]+\.js[^"]*"' piura.html | cut -d'"' -f2 | head -5); do
+            case "$js" in http*) u="$js";; /*) u="https://mimercado.regionpiura.gob.pe$js";; *) u="https://mimercado.regionpiura.gob.pe/$js";; esac
+            echo "== endpoints en $u"
+            curl -sSL -A "$UA" "$u" | grep -oE '["'"'"'](https?:)?/[^"'"'"' ]*(api|precio|producto|catalogo)[^"'"'"' ]*' | sort -u | head -40
+          done
