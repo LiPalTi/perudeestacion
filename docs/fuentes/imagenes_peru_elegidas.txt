@@ -86,3 +86,6 @@ hinojo|1
 romero|1
 tuna|1
 guanabana|3
+ajo|6
+culantro|4
+poro|3

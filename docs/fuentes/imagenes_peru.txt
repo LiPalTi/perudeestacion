@@ -45,7 +45,7 @@ manzana|Manzana|manzanas;apples;Malus domestica
 manzanilla|Manzanilla|Matricaria chamomilla;chamomile
 maracuya|Maracuya|maracuyá;maracuya;passion fruit;Passiflora edulis
 melon|Melon|melones;melón;melons;Cucumis melo
-membrillo|Membrillo|membrillos;quinces;quince fruit;Cydonia oblonga fruit
+membrillo|Membrillo|quinces;quince fruit;Cydonia oblonga fruit;Cydonia oblonga
 nabo|Nabo|nabo;turnip;Brassica rapa
 naranja|Naranja|naranjas;oranges;Citrus sinensis
 olluco|Olluco|olluco;ollucos;Ullucus tuberosus
