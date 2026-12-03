@@ -8,24 +8,29 @@ jobs:
   explorar:
     runs-on: ubuntu-latest
     steps:
-      - name: EMMSA - sistema de precios diarios
+      - name: EMMSA - cuerpo de la pagina y precios.js
         run: |
           UA="Mozilla/5.0 (X11; Linux x86_64) PeruDeEstacion/1.0"
-          curl -sSL -A "$UA" -D cab.txt -o emmsa.html "https://rpdiarios.emmsa.com.pe/view/precios/precios.php" || true
-          echo "== cabeceras"; cat cab.txt
-          echo "== html ($(wc -c < emmsa.html) bytes)"; cat emmsa.html | head -c 20000
-          echo; echo "== scripts y formularios"
-          grep -oiE '(src|href|action|url)\s*[:=]\s*["'"'"'][^"'"'"']+' emmsa.html | sort -u | head -80
-      - name: Piura - Mi Mercado
+          B=https://rpdiarios.emmsa.com.pe/view/precios
+          curl -sSL -A "$UA" -o emmsa.html "$B/precios.php"
+          echo "== body"; sed -n '/<body/,$p' emmsa.html | grep -v '^\s*$' | head -250
+          echo "== precios.js"; curl -sSL -A "$UA" "$B/precios.js" | head -400
+      - name: Piura - con la cadena de certificados completa
+        if: always()
         run: |
           UA="Mozilla/5.0 (X11; Linux x86_64) PeruDeEstacion/1.0"
-          curl -sSL -A "$UA" -D cab2.txt -o piura.html "https://mimercado.regionpiura.gob.pe/catalogo" || true
-          echo "== cabeceras"; cat cab2.txt
-          echo "== html ($(wc -c < piura.html) bytes)"; head -c 15000 piura.html
-          echo; echo "== scripts y enlaces"
-          grep -oiE '(src|href|action)\s*=\s*["'"'"'][^"'"'"']+' piura.html | sort -u | head -80
-          for js in $(grep -oiE 'src="[^"]+\.js[^"]*"' piura.html | cut -d'"' -f2 | head -5); do
-            case "$js" in http*) u="$js";; /*) u="https://mimercado.regionpiura.gob.pe$js";; *) u="https://mimercado.regionpiura.gob.pe/$js";; esac
+          H=mimercado.regionpiura.gob.pe
+          echo | openssl s_client -connect $H:443 -servername $H 2>/dev/null | openssl x509 > hoja.pem
+          AIA=$(openssl x509 -in hoja.pem -noout -text | grep -oE 'CA Issuers - URI:[^ ]+' | sed 's/CA Issuers - URI://')
+          echo "Emisor intermedio: $AIA"
+          curl -sSL "$AIA" -o inter.der && (openssl x509 -inform der -in inter.der -out inter.pem 2>/dev/null || cp inter.der inter.pem)
+          cat /etc/ssl/certs/ca-certificates.crt inter.pem > bundle.pem
+          curl -sSL --cacert bundle.pem -A "$UA" -D cab.txt -o piura.html "https://$H/catalogo"
+          cat cab.txt; echo "== html ($(wc -c < piura.html) bytes)"
+          sed -n '/<body/,$p' piura.html | grep -v '^\s*$' | head -150
+          echo "== scripts"; grep -oiE 'src="[^"]+"' piura.html | sort -u
+          for js in $(grep -oiE 'src="[^"]+\.js[^"]*"' piura.html | cut -d'"' -f2 | head -6); do
+            case "$js" in http*) u="$js";; /*) u="https://$H$js";; *) u="https://$H/$js";; esac
             echo "== endpoints en $u"
-            curl -sSL -A "$UA" "$u" | grep -oE '["'"'"'](https?:)?/[^"'"'"' ]*(api|precio|producto|catalogo)[^"'"'"' ]*' | sort -u | head -40
+            curl -sSL --cacert bundle.pem -A "$UA" "$u" | grep -oE '["'"'"'`](https?:)?/[^"'"'"'` ]*(api|precio|producto|catalogo|mercado)[^"'"'"'` ]*' | sort -u | head -40
           done
