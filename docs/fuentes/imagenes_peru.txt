@@ -5,7 +5,7 @@ achiote|Achiote|achiote;Bixa orellana
 aguaymanto|Aguaymanto|aguaymanto;Physalis peruviana
 aji-escabeche|Aji escabeche|aji amarillo;ají amarillo;Capsicum baccatum
 aji-montana|Aji montana|charapita;Capsicum chinense
-ajo|Ajo|ajos;ajo;garlic
+ajo|Ajo|ajos;garlic bulbs;garlic heads;Allium sativum bulbs
 albahaca|Albahaca|albahaca;basil;Ocimum basilicum
 alcachofa|Alcachofa|alcachofa;artichoke;Cynara
 apio|Apio|apio;celery
@@ -25,7 +25,7 @@ coco|Coco|cocos nucifera;coconut
 cocona|Cocona|cocona;Solanum sessiliflorum
 col|Col|repollo;col;cabbage
 coliflor|Coliflor|coliflor;cauliflower
-culantro|Culantro|culantro;cilantro;Coriandrum sativum
+culantro|Culantro|cilantro;coriander leaves;Coriandrum sativum leaves
 durazno|Durazno|durazno;duraznos;peach;Prunus persica
 espinaca|Espinaca|espinaca;spinach
 fresa|Fresa|fresas;fresa;strawberries;strawberry
@@ -45,7 +45,7 @@ manzana|Manzana|manzanas;apples;Malus domestica
 manzanilla|Manzanilla|Matricaria chamomilla;chamomile
 maracuya|Maracuya|maracuyá;maracuya;passion fruit;Passiflora edulis
 melon|Melon|melones;melón;melons;Cucumis melo
-membrillo|Membrillo|membrillo;membrillos;quince;Cydonia oblonga
+membrillo|Membrillo|membrillos;quinces;quince fruit;Cydonia oblonga fruit
 nabo|Nabo|nabo;turnip;Brassica rapa
 naranja|Naranja|naranjas;oranges;Citrus sinensis
 olluco|Olluco|olluco;ollucos;Ullucus tuberosus
@@ -61,7 +61,7 @@ perico|Perico|perico;Coryphaena hippurus;dolphinfish;mahi
 pimiento-morron|Pimiento morron|pimiento;pimientos;bell pepper
 pina|Pina|piña;piñas;pineapple;Ananas comosus
 platano|Platano|plátanos;platano;bananas;bananos
-poro|Poro|poro;puerro;leek;leeks
+poro|Poro|puerros;leeks;Allium ampeloprasum
 rabanito|Rabanito|rabanito;rabanitos;rábano;radish
 rocoto|Rocoto|rocoto;rocotos;Capsicum pubescens
 sandia|Sandia|sandía;sandias;watermelon;Citrullus lanatus
