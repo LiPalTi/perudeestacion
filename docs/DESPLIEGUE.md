@@ -16,6 +16,10 @@ Todo se define en `render.yaml` (Blueprint), así que no hace falta configurar l
 2. Ten a mano los mismos valores del archivo `.env`: `DB_URL`, `DB_USER`, `DB_PASSWORD` y la contraseña de administrador que quieras usar.
 3. Crea una cuenta en [render.com](https://render.com) con **Sign in with GitHub** y autoriza el acceso al repositorio `perudeestacion`.
 
+## Datos de Supabase
+
+Antes del primer despliegue, actualiza los datos de tu proyecto de Supabase: en **SQL Editor > New query** pega todo el contenido de `docs/supabase/actualizar_datos_supabase.sql` y pulsa **Run** (tarda unos segundos). El script borra las tablas del proyecto y las vuelve a crear con las fuentes oficiales y los precios del Gran Mercado Mayorista de Lima. El usuario administrador lo crea la API al arrancar.
+
 ## Pasos
 
 | Paso | Dónde | Qué hacer |
@@ -46,9 +50,9 @@ Después pulsa **Manual Deploy > Deploy latest commit** en el sitio estático pa
 |---|---|---|
 | Estado de la API | `https://perudeestacion-api.onrender.com/actuator/health` | `{"status":"UP"}` |
 | Datos | `…/api/v1/departamentos` | 25 departamentos |
-| Fuentes | `…/api/v1/fuentes` | 12 fuentes |
+| Fuentes | `…/api/v1/fuentes` | 13 fuentes |
 | Documentación | `…/swagger-ui.html` | Swagger UI con las operaciones agrupadas |
-| Frontend | `https://perudeestacion.onrender.com` | Consulta de temporada con imágenes; Piura y noviembre muestran Mango, Uva y Perico |
+| Frontend | `https://perudeestacion.onrender.com` | Lima y noviembre muestran más de 30 alimentos con precio "desde" del GMML; Piura y noviembre muestran Mango, Uva y Perico |
 | Rutas de Angular | Recargar `https://perudeestacion.onrender.com/fuentes` | La página carga (regla de reescritura a `index.html`) |
 | Seguridad | Ingresar con `admin@perudeestacion.pe` y tu `ADMIN_PASSWORD` | Panel de administración |
 

@@ -59,13 +59,19 @@ Con la API en marcha, abre `http://localhost:8080/swagger-ui.html` (en Render, `
 | Temporada de papa | El Peruano: campaña grande, siembra desde agosto y cosecha hasta junio | Marzo a junio = Alta en Puno, Huánuco, Cusco, Cajamarca, Huancavelica y Junín |
 | Temporada de perico | PRODUCE, RM 245-2014-PRODUCE: pesca del 1 de octubre al 30 de abril | Octubre a abril = Alta; mayo a setiembre = Baja (veda) |
 | Regiones productoras | MIDAGRI (Agraria.pe, Correo, El Peruano) | Solo se cargan los departamentos que la fuente nombra |
-| Precios por kg | MIDAGRI, mercados mayoristas de Lima (Agencia Andina, 13 y 25 de mayo de 2026) | Precio mayorista con su fecha; el de consumidor es mayor |
+| Precios de Lima (jun-dic 2026) | Gran Mercado Mayorista de Lima (GMML, EMMSA), "Precios del día" en su cuenta oficial @gmmloficial: 715 precios de 110 productos del 30 de junio al 2 de diciembre de 2026 | Precio "desde" por kg con su fecha y variedad; transcripción en `docs/fuentes/gmml_precios_2026.csv` |
+| Precios de mayo de 2026 | MIDAGRI, mercados mayoristas de Lima (Agencia Andina, 13 y 25 de mayo de 2026) | Mismo mercado, meses anteriores |
+| Temporada de Lima | Calendario oficial (MIDAGRI, PRODUCE) para 9 alimentos; para los demás, deducida de los precios del GMML | Mediana del mes frente al promedio del periodo: 8 % o más barato = Alta; 8 % o más caro = Baja; resto = Media |
 | El Niño | Comunicado Oficial ENFEN N.° 20-2026 (13 de noviembre de 2026) | Alerta de El Niño Costero, magnitud extraordinaria hasta febrero de 2027 |
 | Imágenes | Wikimedia Commons (licencias libres) | Enlace al archivo, con autor y licencia, en cada ficha |
 
+**Alcance.** Lima es el caso completo: 76 alimentos, precios del mercado mayorista hasta el 2 de diciembre de 2026 y temporada para todos los alimentos con datos. En provincias se muestra la temporada oficial disponible (14 departamentos) sin precios locales; la aplicación indica en cada consulta hasta qué fecha llegan los precios.
+
 La lista completa con enlaces está en `GET /api/v1/fuentes`, en la página **Fuentes** de la aplicación y en `src/main/resources/db/04_fuentes.sql`. Tomate, zanahoria, camote, yuca, plátano y bonito tienen precio, pero no calendario, porque no se encontró uno oficial publicado.
 
-**Actualizar una base que ya tenía los datos anteriores** (por ejemplo, tu Supabase): ejecuta `docs/pruebas/reiniciar_datos.sql` en el SQL Editor y reinicia la API; se cargarán los datos nuevos. Si solo falta la tabla de fuentes, la API la crea sola al arrancar.
+**Actualizar una base que ya tenía los datos anteriores** (por ejemplo, tu Supabase): pega `docs/supabase/actualizar_datos_supabase.sql` completo en el SQL Editor, ejecútalo y reinicia la API para que vuelva a crear el usuario administrador. Si no lo ejecutas, la API agrega sola al arrancar lo que falte (tabla de fuentes y precios de Lima), pero conserva los datos antiguos.
+
+**Agregar precios nuevos del GMML.** Añade las filas a `docs/fuentes/gmml_precios_2026.csv`, ejecuta `python3 docs/fuentes/generar_sql_lima.py` y `bash docs/supabase/generar_script.sh`, y sube los cambios; también se puede registrar un precio suelto desde `POST /api/v1/precios`.
 
 ## Datos para pruebas
 
