@@ -1,0 +1,93 @@
+# slug | nombre en la base | busquedas en Wikimedia Commons separadas por ";" (se usa la primera que encuentre una foto)
+# Todas las busquedas incluyen Peru para obtener el producto como se vende en el pais.
+acelga|Acelga|acelga Peru;Beta vulgaris cicla Peru mercado
+achiote|Achiote|achiote Peru;Bixa orellana Peru
+aguaymanto|Aguaymanto|aguaymanto Peru;Physalis peruviana Peru fruto
+aji-escabeche|Aji escabeche|aji amarillo Peru;Capsicum baccatum Peru
+aji-montana|Aji montana|aji charapita Peru;Capsicum chinense Peru
+ajo|Ajo|ajo Peru mercado;garlic Peru market
+albahaca|Albahaca|albahaca Peru;basil Peru market
+alcachofa|Alcachofa|alcachofa Peru;artichoke Peru
+apio|Apio|apio Peru mercado;celery Peru market
+arveja-verde|Arveja verde|arveja verde Peru;peas Peru market
+betarraga|Betarraga|betarraga Peru;beetroot Peru market
+brocoli|Brocoli|brocoli Peru;broccoli Peru market
+caigua|Caigua|caigua Peru;Cyclanthera pedata Peru
+calabaza|Calabaza|calabaza Peru mercado;Cucurbita ficifolia Peru
+carambola|Carambola|carambola Peru;Averrhoa carambola Peru
+cebolla-blanca|Cebolla blanca|cebolla blanca Peru;white onion Peru market
+cebolla-china|Cebolla china|cebolla china Peru;Allium fistulosum Peru
+cebolla-roja|Cebolla roja|cebolla roja Peru;red onion Peru market
+champinones|Champinones|champinones Peru;mushrooms Peru market
+chirimoya|Chirimoya|chirimoya Peru;cherimoya Peru
+choclo|Choclo|choclo Peru;choclo Cusco
+coco|Coco|coco Peru;coconut Peru
+cocona|Cocona|cocona Peru;Solanum sessiliflorum Peru
+col|Col|repollo Peru mercado;cabbage Peru market
+coliflor|Coliflor|coliflor Peru;cauliflower Peru market
+culantro|Culantro|culantro Peru;cilantro Peru market
+durazno|Durazno|durazno Peru;peach Peru market
+espinaca|Espinaca|espinaca Peru;spinach Peru market
+fresa|Fresa|fresa Peru;strawberries Peru market
+granadilla|Granadilla|granadilla Peru;Passiflora ligularis Peru
+haba-verde|Haba verde|habas Peru;Vicia faba Peru
+hierba-buena|Hierba buena|hierba buena Peru;mint Peru market
+hierba-luisa|Hierba luisa|hierba luisa Peru;Cymbopogon citratus Peru
+kion|Kion|kion Peru;ginger Peru market
+lechuga|Lechuga|lechuga Peru;lettuce Peru market
+lima-dulce|Lima dulce|lima dulce Peru;Citrus limetta Peru
+limon|Limon|limon Peru mercado;limes Peru market
+lucuma|Lucuma|lucuma Peru;Pouteria lucuma
+maiz-morado|Maiz morado|maiz morado Peru;purple corn Peru
+mandarina|Mandarina|mandarina Peru;tangerines Peru market
+mango|Mango|mango Peru;mangoes Peru market
+manzana|Manzana|manzana Peru mercado;apples Peru market
+manzanilla|Manzanilla|manzanilla Peru;chamomile Peru
+maracuya|Maracuya|maracuya Peru;passion fruit Peru
+melon|Melon|melon Peru mercado;melon Peru market
+membrillo|Membrillo|membrillo Peru;quince Peru
+nabo|Nabo|nabo Peru;turnip Peru market
+naranja|Naranja|naranja Peru;oranges Peru market
+olluco|Olluco|olluco Peru;Ullucus tuberosus Peru
+pacchoy|Pacchoy|pak choi Peru;bok choy Peru
+palta|Palta|palta Peru;avocado Peru market
+papa|Papa|papas Peru mercado;potatoes Peru market
+papa-amarilla|Papa amarilla|papa amarilla Peru;papa amarilla
+papaya|Papaya|papaya Peru;papaya Peru market
+pepinillo|Pepinillo|pepinillo Peru;cucumber Peru market
+pepino-dulce|Pepino dulce|pepino dulce Peru;Solanum muricatum Peru
+pera|Pera|pera Peru mercado;pears Peru market
+perico|Perico|perico pescado Peru;Coryphaena hippurus Peru
+pimiento-morron|Pimiento morron|pimiento Peru mercado;bell pepper Peru market
+pina|Pina|pina Peru;pineapple Peru market
+platano|Platano|platano Peru;bananas Peru market
+poro|Poro|poro Peru mercado;leek Peru market
+rabanito|Rabanito|rabanito Peru;radish Peru market
+rocoto|Rocoto|rocoto Peru;Capsicum pubescens Peru
+sandia|Sandia|sandia Peru;watermelon Peru market
+tomate|Tomate|tomate Peru mercado;tomatoes Peru market
+toronja|Toronja|toronja Peru;grapefruit Peru
+uva|Uva|uva Peru;grapes Peru market
+vainita|Vainita|vainita Peru;green beans Peru market
+yacon|Yacon|yacon Peru;Smallanthus sonchifolius Peru
+yuca|Yuca|yuca Peru mercado;cassava Peru
+zanahoria|Zanahoria|zanahoria Peru;carrots Peru market
+zapallo|Zapallo|zapallo Peru;squash Peru market
+bonito|Bonito|bonito pescado Peru;Sarda chiliensis Peru
+camote|Camote|camote Peru;sweet potato Peru market
+arandano|Arandano|arandano Peru;blueberries Peru
+aji-panca|Aji panca|aji panca Peru;aji panca
+aji-amarillo-seco|Aji amarillo seco|aji amarillo seco Peru;aji mirasol Peru
+aji-limo|Aji limo|aji limo Peru;Capsicum chinense Peru mercado
+berenjena|Berenjena|berenjena Peru;eggplant Peru market
+oca|Oca|oca Peru tuberculo;Oxalis tuberosa Peru
+kiwi|Kiwi|kiwi Peru mercado;kiwi fruit Peru
+aceituna|Aceituna|aceitunas Peru;olives Peru Tacna
+perejil|Perejil|perejil Peru;parsley Peru market
+huacatay|Huacatay|huacatay Peru;Tagetes minuta Peru
+oregano|Oregano|oregano Peru;oregano Peru market
+menta|Menta|menta Peru;mint Peru
+hinojo|Hinojo|hinojo Peru;fennel Peru
+romero|Romero|romero Peru;rosemary Peru
+tuna|Tuna|tuna fruta Peru;Opuntia ficus-indica Peru fruto
+guanabana|Guanabana|guanabana Peru;soursop Peru
