@@ -6,8 +6,8 @@ Todo lo necesario para probar la API sin preparar nada a mano.
 
 | Qué | Dónde | Para qué |
 |---|---|---|
-| Scripts que cargan la base | `src/main/resources/db/01_esquema.sql`, `02_datos_iniciales.sql` y `03_simulaciones_prueba.sql` | La aplicación los ejecuta sola si la base está vacía; también se pueden correr en el SQL Editor de Supabase en ese orden |
-| Los mismos datos en CSV | `docs/pruebas/datos/` (13 archivos, uno por tabla) | Revisar los datos en Excel o en GitHub sin abrir la base |
+| Scripts que cargan la base | `src/main/resources/db/01_esquema.sql`, `02_datos_iniciales.sql`, `03_simulaciones_prueba.sql` y `04_fuentes.sql` | La aplicación los ejecuta sola si faltan; también se pueden correr en el SQL Editor de Supabase en ese orden |
+| Los mismos datos en CSV | `docs/pruebas/datos/` (14 archivos, uno por tabla; los regenera el flujo "Actualizar recursos") | Revisar los datos en Excel o en GitHub sin abrir la base |
 | Cuerpos JSON de ejemplo | `docs/pruebas/peticiones/` (13 archivos) | Copiar y pegar en Postman o en el frontend |
 | Colección de Postman | `docs/postman/PeruDeEstacion.postman_collection.json` | 38 peticiones con 69 aserciones |
 | Entorno de Postman | `docs/postman/PeruDeEstacion.postman_environment.json` | URL base y usuario de prueba |
@@ -26,18 +26,19 @@ La aplicación crea este usuario al arrancar con los valores `ADMIN_EMAIL` y `AD
 | Archivo CSV | Registros | Qué contiene |
 |---|---|---|
 | 01_departamento | 25 | Los 24 departamentos y el Callao con su región natural |
-| 02_alimento | 12 | Frutas, verduras, tubérculos y pescados |
-| 03_temporada | 360 | Nivel ALTA, MEDIA o BAJA por mes en Piura, Tumbes, Lambayeque y Lima |
-| 04_precio_referencia | 10 | Precios por kg en Piura y Lima |
-| 05_consejo_conservacion | 5 | Cómo conservar cada alimento |
-| 06_alerta_nino | 1 | Comunicado ENFEN 19-2026, vigente |
+| 02_alimento | 15 | Frutas, verduras, tubérculos y pescados, con imagen de Wikimedia Commons |
+| 03_temporada | 336 | Nivel ALTA, MEDIA o BAJA por mes en 14 departamentos, según MIDAGRI y PRODUCE |
+| 04_precio_referencia | 22 | Precios mayoristas por kg en Lima (MIDAGRI, mayo de 2026) |
+| 05_consejo_conservacion | 6 | Cómo conservar cada alimento |
+| 06_alerta_nino | 1 | Comunicado ENFEN 20-2026, vigente |
 | 07_impacto_region | 3 | Impactos en Tumbes, Piura y Lambayeque |
-| 08_impacto_alimento | 12 | Alimentos con riesgo de alza por región |
+| 08_impacto_alimento | 9 | Alimentos con riesgo de alza por región |
 | 09_programa_apoyo | 5 | Programas del Estado con enlace oficial |
 | 10_requisito | 10 | Requisitos de cada programa |
 | 11_centro_apoyo | 4 | Centros de atención por departamento |
 | 12_simulacion | 8 | Hogares simulados, calculados con la misma fórmula de la API |
 | 13_parametro_simulador | 18 | Valores de la fórmula del simulador |
+| 14_fuente_dato | 12 | Fuentes oficiales de cada dato, con enlace y fecha |
 
 Los `id` de los CSV y de los ejemplos JSON corresponden a una base cargada desde cero con estos scripts (por ejemplo, Piura es el 20 y Mango el 1). Si tu base se cargó de otra forma, consulta los `id` con `GET /departamentos` y `GET /alimentos`.
 
@@ -63,4 +64,4 @@ Los `id` de los CSV y de los ejemplos JSON corresponden a una base cargada desde
 
 ## Volver a los datos iniciales
 
-Para dejar la base de pruebas como al principio, ejecuta `docs/pruebas/reiniciar_datos.sql` en el SQL Editor de Supabase y reinicia la aplicación: volverá a crear las tablas y a cargar los datos. El script borra las 14 tablas del proyecto y nada más; úsalo solo en la base de pruebas.
+Para dejar la base de pruebas como al principio, ejecuta `docs/pruebas/reiniciar_datos.sql` en el SQL Editor de Supabase y reinicia la aplicación: volverá a crear las tablas y a cargar los datos. El script borra las 15 tablas del proyecto y nada más; úsalo solo en la base de pruebas.
