@@ -66,7 +66,6 @@ FROM (VALUES
   ('Vainita', 'https://commons.wikimedia.org/wiki/Special:FilePath/Green_beans_in_a_pile.JPG?width=500'),
   ('Yacon', 'https://commons.wikimedia.org/wiki/Special:FilePath/Yac%C3%B3n%2C_remedio_para_la_diabetes.jpg?width=500'),
   ('Zanahoria', 'https://commons.wikimedia.org/wiki/Special:FilePath/Exhibicion_en_piso_de_zanahorias.jpg?width=500'),
-  ('Zapallo', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_loche.jpg?width=500'),
   ('Bonito', 'https://commons.wikimedia.org/wiki/Special:FilePath/Bonito%2C_chauchilla_%28Sarda_chiliensis%29_en_el_DPA_Chimbote.jpg?width=500'),
   ('Arandano', 'https://commons.wikimedia.org/wiki/Special:FilePath/Producci%C3%B3n_de_ar%C3%A1ndanos_en_Tarija.jpg?width=500'),
   ('Aji panca', 'https://commons.wikimedia.org/wiki/Special:FilePath/Bolsa_de_aji_panca.jpg?width=500'),
@@ -84,7 +83,7 @@ FROM (VALUES
   ('Guanabana', 'https://commons.wikimedia.org/wiki/Special:FilePath/Annona_muricata_1_%281%29.jpg?width=500'),
   ('Zapallo macre', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_macre.jpg?width=500'),
   ('Zapallo loche', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_loche.jpg?width=500'),
-  ('Zapallo italiano', 'https://commons.wikimedia.org/wiki/Special:FilePath/2019-07-01_%28100%29_Hanging_leaves_of_Cucurbita_pepo_subsp._pepo_Zucchini_%28zucchini%29_at_Bichlh%C3%A4usl%2C_Tiefgrabenrotte%2C_Frankenfels%2C_Austria.jpg?width=500')
+  ('Zapallo italiano', 'https://commons.wikimedia.org/wiki/Special:FilePath/Cucurbita_pepo_%27Grey_Zucchini%27_%28top%29_and_%27Black_Zucchini%27_%28bottom%29.jpg?width=500')
 ) AS x (nombre, url)
 WHERE lower(translate(a.nombre, 'áéíóúñÁÉÍÓÚÑ', 'aeiounAEIOUN'))
     = lower(translate(x.nombre, 'áéíóúñÁÉÍÓÚÑ', 'aeiounAEIOUN'))
