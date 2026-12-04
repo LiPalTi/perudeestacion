@@ -120,7 +120,7 @@ def main():
     for f in os.listdir(REVISION):
         os.remove(os.path.join(REVISION, f))
 
-    filas, hojas, resumen = [], [], []
+    filas, hojas, resumen, lista_candidatos = [], [], [], []
     fuente = ImageFont.load_default()
     for linea in open('docs/fuentes/imagenes_peru.txt', encoding='utf-8'):
         linea = linea.strip()
@@ -168,6 +168,7 @@ def main():
         else:
             print(f'SIN   {slug:20} (se mantiene la imagen actual)')
         resumen.append((slug, elegido['archivo'] if elegido else '-', imagenes))
+        lista_candidatos += [f'{slug}|{k + 1}|File:{c["archivo"]}' for k, c in enumerate(candidatos)]
 
     # Hojas de revision: 12 alimentos por hoja; P = foto encontrada con Peru en la busqueda.
     lado, alto_fila = 130, 146
@@ -186,6 +187,8 @@ def main():
                 d.text((x + 4, y + 6), f'{k + 1}{"P" if peru else ""}', fill='white', font=fuente)
         hoja.save(f'{REVISION}/hoja_{i // 12 + 1:02d}.jpg', quality=80)
 
+    with open(f'{REVISION}/candidatos.txt', 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lista_candidatos) + '\n')
     if solo and os.path.exists('docs/fuentes/imagenes_peru.tsv'):
         nuevas = {f[0] for f in filas}
         previas = [tuple(l.rstrip('\n').split('\t')) for l in open('docs/fuentes/imagenes_peru.tsv', encoding='utf-8')][1:]

@@ -1,93 +1,93 @@
-# slug | numero de la foto candidata elegida (ver docs/fuentes/revision_imagenes) o "mantener" para dejar la actual
-acelga|7
-achiote|2
-aguaymanto|5
-aji-escabeche|8
-aji-montana|1
-albahaca|1
+# slug | foto elegida: "File:<archivo de Commons>" (fija), numero de candidato o "mantener"
 alcachofa|mantener
-apio|4
-arveja-verde|8
-betarraga|7
 brocoli|mantener
-caigua|7
-calabaza|5
-carambola|2
-cebolla-blanca|1
-cebolla-china|2
-cebolla-roja|1
-champinones|8
-chirimoya|5
-choclo|5
-coco|1
-cocona|2
 col|mantener
 coliflor|mantener
-durazno|1
-espinaca|2
-fresa|4
-granadilla|1
-haba-verde|3
-hierba-buena|2
-hierba-luisa|2
-kion|7
-lechuga|4
-lima-dulce|4
-limon|8
-lucuma|5
-maiz-morado|2
-mandarina|1
-mango|1
-manzana|4
-manzanilla|8
-maracuya|7
-melon|2
 nabo|mantener
 naranja|mantener
-olluco|4
-pacchoy|2
-palta|1
-papa|1
-papa-amarilla|1
-papaya|2
 pepinillo|mantener
-pepino-dulce|3
-pera|4
 perico|mantener
-pimiento-morron|1
-pina|7
-platano|1
-rabanito|4
-rocoto|6
-sandia|7
-tomate|7
-toronja|5
-uva|8
-vainita|3
-yacon|2
 yuca|mantener
-zanahoria|1
-zapallo-loche|File:Zapallo loche.jpg
-bonito|4
 camote|mantener
-arandano|4
-aji-panca|3
-aji-amarillo-seco|5
-aji-limo|7
-berenjena|1
-oca|1
-kiwi|1
-aceituna|2
-perejil|2
-huacatay|1
 oregano|mantener
 menta|mantener
-hinojo|1
-romero|1
-tuna|1
-guanabana|3
-ajo|6
-culantro|4
-poro|3
-zapallo-macre|1
-zapallo-italiano|4
+acelga|File:Swiss-chard---2024-04-23 05.jpg
+achiote|File:Frutos y hojas de Achiote (Bixa orellana) en Takiwasi, Tarapoto, Perú.jpg
+aguaymanto|File:Physalis peruviana Goldenberry, Peruvian groundcherry at Tadiandamol, Tadiyantamol during GRV2019 (6).jpg
+aji-escabeche|File:Aji Amarillo pepper.jpg
+aji-montana|File:Aji charapita 2 (Iquitos, Peru).jpg
+ajo|File:Ajos embolsados, Tarija.jpg
+albahaca|File:Arbusto de Albahaca (Ocimum basilicum) en Takiwasi, Tarapoto, Perú.jpg
+apio|File:Rama de apio españa.jpeg
+arveja-verde|File:Arvejas desvainadas para ají de fideo.jpg
+caigua|File:Cyclanthera pedata (caigua, stuffed cucumber), fruit (SaatPilot).jpg
+calabaza|File:Cucurbita argyrosperma "calabaza rayada o cordobesa" (Florensa) fruto F05 maduro abierto piel raspada igual que calabaza Lagenaria siceraria.jpg
+carambola|File:Fruto de Carambola (Averrhoa carambola).jpg
+cebolla-blanca|File:Sweet onions in a pile.jpg
+cebolla-china|File:Daepa (Allium fistulosum) 2.jpg
+cebolla-roja|File:Cebollas y tubérculos en el Mercado de abastos y productores "Amazonas" de Tocache, Perú (2025).jpg
+champinones|File:Champiñones (14123568193).jpg
+chirimoya|File:Chirimoya fruit.jpg
+choclo|File:Choclos peruanos 2018.jpg
+coco|File:Peru coconut.jpg
+cocona|File:Cocona y aji charapita.jpg
+culantro|File:RECALLED - Cilantro (9547776982).jpg
+durazno|File:Durazno 2310b.JPG
+espinaca|File:Sembrío de espinaca en la isla Amantaní, Puno.jpg
+fresa|File:Beleville Area Strawberries 1.jpg
+granadilla|File:Granadilla (Peruvian Passionfruit).jpg
+haba-verde|File:Habas peruanas peladas.jpg
+hierba-buena|File:Hierba buena.JPG
+hierba-luisa|File:Hojas de hierba luisa (Cymbopogon citratus).jpg
+kion|File:Raíz de jengibre lavado (Zingiber officinale).jpg
+lechuga|File:Plantones de lechuga - Lactuca sativa (9682527261).jpg
+lima-dulce|File:(Citrus limetta) Mosambi at a market in Seethammadhara.jpg
+limon|File:Limones 09092009.JPG
+lucuma|File:Lucuma 1.JPG
+maiz-morado|File:Peruvian Maiz Morado (Purple Corn).jpg
+mandarina|File:12 mandarinas.jpg
+mango|File:Mangos a una parada de fruita al Mercado Número 3 de Tarapoto.jpg
+manzana|File:Manzanas, agricultura frutícola.jpg
+manzanilla|File:Matricaria chamomilla stem (03).jpg
+maracuya|File:Maracuyá.jpg
+melon|File:Trujillo Peru- Solanum muricatum and melons for sale.jpg
+membrillo|File:Quinces in basket 2022 G1.jpg
+olluco|File:Ullucus tuberosus (South Peru).jpg
+pacchoy|File:Brassica rapa Pak Choi Weiß (white-stemmed pak choi), harvested heads (SaatPilot).jpg
+palta|File:Palta de Moquegua.jpg
+papa-amarilla|File:Papa amarilla.jpg
+papaya|File:Papaya - longitudinal section.jpg
+pepino-dulce|File:Solanum muricatum Lima Santa Isabel.jpg
+pera|File:Peras Blanquilla 2017 C1.jpg
+pimiento-morron|File:Pimiento Morrón Morrón, Aji morrón, pimiento, chile morrón, pimiento morrón o pimentón Capsicum annuum.JPG
+pina|File:Piña (Ananas comosus), Parque Nacional de Lokobe, Nosy Be, Madagascar, 2025-09-21, DD 39.jpg
+platano|File:8 plátanos.jpg
+poro|File:Caja de Puerros.JPG
+rabanito|File:Rabanitos y Perejiles.jpg
+rocoto|File:Capsicum pubescens (Rocoto).JPG
+sandia|File:Sandía.JPG
+tomate|File:Tomatoes texture clue169.jpg
+toronja|File:Citrus paradisi (Grapefruit, pink) white bg.jpg
+uva|File:12 uvas año nuevo.jpg
+vainita|File:Green beans in a pile.JPG
+yacon|File:Yacón, remedio para la diabetes.jpg
+zanahoria|File:Exhibicion en piso de zanahorias.jpg
+bonito|File:Bonito, chauchilla (Sarda chiliensis) en el DPA Chimbote.jpg
+arandano|File:Producción de arándanos en Tarija.jpg
+aji-panca|File:Bolsa de aji panca.jpg
+aji-amarillo-seco|File:Bolsa de aji mirasol.jpg
+aji-limo|File:Capsicum chinense 'Bhut Jolokia' from Nagaland JEG5199.JPG
+berenjena|File:La recova 008 Berenjena.jpg
+oca|File:Oxalis tuberosa diversity.jpg
+kiwi|File:Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg
+aceituna|File:Aceituna de botija.jpg
+perejil|File:Acelgas y perejil.jpg
+huacatay|File:Tagetes elliptica (Chincho).jpg
+hinojo|File:Hinojo en parcela del Biohuerto Ayllu 21.jpg
+romero|File:Maceta de romero (Salvia rosmarinus).jpg
+tuna|File:Tradicionales Tunas.jpg
+guanabana|File:Annona muricata 1 (1).jpg
+zapallo-macre|File:Zapallo macre.jpg
+zapallo-loche|File:Zapallo loche.jpg
+zapallo-italiano|File:Cucurbita pepo 'Grey Zucchini' (top) and 'Black Zucchini' (bottom).jpg
+papa-nativa|File:Peru - Cusco 107 - Peruvian papas (7360326900).jpg

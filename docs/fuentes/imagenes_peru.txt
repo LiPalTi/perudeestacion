@@ -6,11 +6,12 @@ aguaymanto|Aguaymanto|aguaymanto;Physalis peruviana
 aji-escabeche|Aji escabeche|aji amarillo;ají amarillo;Capsicum baccatum
 aji-montana|Aji montana|charapita;Capsicum chinense
 ajo|Ajo|ajos;garlic bulbs;garlic heads;Allium sativum bulbs
+ajo-pelado|Ajo pelado|ajos pelados;ajo pelado;peeled garlic;garlic cloves
 albahaca|Albahaca|albahaca;basil;Ocimum basilicum
 alcachofa|Alcachofa|alcachofa;artichoke;Cynara
 apio|Apio|apio;celery
 arveja-verde|Arveja verde|arvejas;arveja;peas;Pisum sativum
-betarraga|Betarraga|betarraga;beetroot;beets
+betarraga|Betarraga|beetroots;beetroot bunch;Beta vulgaris roots;betarragas
 brocoli|Brocoli|brócoli;brocoli;broccoli
 caigua|Caigua|caigua;Cyclanthera pedata
 calabaza|Calabaza|calabaza;Cucurbita ficifolia
@@ -51,7 +52,8 @@ naranja|Naranja|naranjas;oranges;Citrus sinensis
 olluco|Olluco|olluco;ollucos;Ullucus tuberosus
 pacchoy|Pacchoy|pak choi;bok choy;pak choy
 palta|Palta|palta;paltas;avocado;Persea americana
-papa|Papa|papas;potatoes;potato
+papa-blanca|Papa blanca|papa blanca;papas blancas;papa yungay;papa canchan;white potatoes
+papa-nativa|Papa nativa|papas nativas;papa nativa;native potatoes
 papa-amarilla|Papa amarilla|papa amarilla;papas amarillas;yellow potato
 papaya|Papaya|papaya;papayas;Carica papaya
 pepinillo|Pepinillo|pepino;pepinos;cucumber;Cucumis sativus
