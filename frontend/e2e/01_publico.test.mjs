@@ -31,8 +31,8 @@ describe('Paginas publicas', () => {
     await seleccionar(d, '#sel-mes', 'Noviembre');
     await clic(d, '#btn-buscar');
     await esperarTexto(d, '#actualizacion', 'Precios mayoristas de Lima actualizados');
-    await elemento(d, '[data-alimento="Papa"]');
-    await esperarTexto(d, '[data-alimento="Papa"]', 'desde');
+    await elemento(d, '[data-alimento="Papa blanca"]');
+    await esperarTexto(d, '[data-alimento="Papa blanca"]', 'desde');
     const tarjetas = await d.findElements(By.css('[data-alimento]'));
     assert.ok(tarjetas.length >= 30, `se esperaban al menos 30 alimentos en Lima y hay ${tarjetas.length}`);
     // Volver a Piura para la siguiente prueba

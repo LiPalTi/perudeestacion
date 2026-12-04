@@ -91,3 +91,6 @@ zapallo-macre|File:Zapallo macre.jpg
 zapallo-loche|File:Zapallo loche.jpg
 zapallo-italiano|File:Cucurbita pepo 'Grey Zucchini' (top) and 'Black Zucchini' (bottom).jpg
 papa-nativa|File:Peru - Cusco 107 - Peruvian papas (7360326900).jpg
+ajo-pelado|File:Peeled garlic.JPG
+betarraga|File:Beetroots in a basket.jpg
+papa-blanca|File:Hillview Farms white potatoes.jpg

@@ -9,7 +9,6 @@ on:
     paths:
       - docs/fuentes/imagenes_peru.txt
       - docs/fuentes/imagenes_peru_elegidas.txt
-      - docs/fuentes/imagenes_peru_solo.txt
       - .github/scripts/imagenes_peru.py
 
 permissions:

@@ -35,7 +35,7 @@ CON_CALENDARIO = {'Mango', 'Uva', 'Limon', 'Mandarina', 'Palta', 'Arandano', 'Ce
 REGLAS = [
     ('AJI', 'ESCABECHE', 'Aji escabeche', 'VERDURA'), ('AJI', 'ROCOTO', 'Rocoto', 'VERDURA'),
     ('AJI', 'MONTANA', 'Aji montana', 'VERDURA'), ('AJI', 'LIMO', 'Aji limo', 'VERDURA'),
-    ('AJO', None, 'Ajo', 'VERDURA'), ('ACELGA', None, 'Acelga', 'VERDURA'), ('ALBAHACA', None, 'Albahaca', 'VERDURA'),
+    ('AJO', 'PELADO', 'Ajo pelado', 'VERDURA'), ('AJO', None, 'Ajo', 'VERDURA'), ('ACELGA', None, 'Acelga', 'VERDURA'), ('ALBAHACA', None, 'Albahaca', 'VERDURA'),
     ('ALCACHOFA', None, 'Alcachofa', 'VERDURA'), ('APIO', None, 'Apio', 'VERDURA'),
     ('ARVEJA', 'VERDE', 'Arveja verde', 'VERDURA'), ('BERENJENA', None, 'Berenjena', 'VERDURA'),
     ('BETARRAGA', None, 'Betarraga', 'VERDURA'), ('BROCOLI', None, 'Brocoli', 'VERDURA'),
@@ -58,7 +58,10 @@ REGLAS = [
     ('TOMATE', None, 'Tomate', 'VERDURA'), ('VAINITA', None, 'Vainita', 'VERDURA'),
     ('ZANAHORIA', None, 'Zanahoria', 'VERDURA'), ('ZAPALLO', 'LOCHE', 'Zapallo loche', 'VERDURA'), ('ZAPALLO', 'ITALIANO', 'Zapallo italiano', 'VERDURA'),
     ('ZAPALLO', None, 'Zapallo macre', 'VERDURA'),
-    ('PAPA', 'AMARILLA', 'Papa amarilla', 'TUBERCULO'), ('PAPA', None, 'Papa', 'TUBERCULO'),
+    ('PAPA', 'AMARILLA', 'Papa amarilla', 'TUBERCULO'), ('PAPA', 'HUAYRO', 'Papa nativa', 'TUBERCULO'),
+    ('PAPA', 'PERUANITA', 'Papa nativa', 'TUBERCULO'), ('PAPA', 'HUAMANTANGA', 'Papa nativa', 'TUBERCULO'),
+    ('PAPA', 'NEGRA', 'Papa nativa', 'TUBERCULO'), ('PAPA', 'NATIVA', 'Papa nativa', 'TUBERCULO'),
+    ('PAPA', 'COLOR', 'Papa nativa', 'TUBERCULO'), ('PAPA', None, 'Papa blanca', 'TUBERCULO'),
     ('OLLUCO', None, 'Olluco', 'TUBERCULO'), ('YACON', None, 'Yacon', 'TUBERCULO'),
     ('YUCA', None, 'Yuca', 'TUBERCULO'), ('OCA', None, 'Oca', 'TUBERCULO'),
     ('LIMON', None, 'Limon', 'FRUTA'), ('MANGO', None, 'Mango', 'FRUTA'), ('UVA', None, 'Uva', 'FRUTA'),
@@ -216,6 +219,9 @@ def main():
             time.sleep(0.3)
 
         recalcular_temporada(cur, lima)
+        # Lista de variedades en la descripcion de cada alimento (mismo SQL que docs/supabase/descripciones_variedades.sql)
+        cur.execute(open(os.path.join(os.path.dirname(__file__), '..', '..', 'docs', 'supabase',
+                                      'descripciones_variedades.sql'), encoding='utf-8').read())
         cur.execute("""INSERT INTO fuente_dato (tema, institucion, titulo, url, fecha, uso)
                        SELECT 'Precios', 'EMMSA - Gran Mercado Mayorista de Lima', 'Precios diarios',
                               'https://www.emmsa.com.pe/index.php/precios-diarios/', CURRENT_DATE,
