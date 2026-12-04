@@ -9,9 +9,11 @@ FROM (VALUES
   ('Aji escabeche', 'https://commons.wikimedia.org/wiki/Special:FilePath/Aji_Amarillo_pepper.jpg?width=500'),
   ('Aji montana', 'https://commons.wikimedia.org/wiki/Special:FilePath/Aji_charapita_2_%28Iquitos%2C_Peru%29.jpg?width=500'),
   ('Ajo', 'https://commons.wikimedia.org/wiki/Special:FilePath/Ajos_embolsados%2C_Tarija.jpg?width=500'),
+  ('Ajo pelado', 'https://commons.wikimedia.org/wiki/Special:FilePath/Peeled_garlic.JPG?width=500'),
   ('Albahaca', 'https://commons.wikimedia.org/wiki/Special:FilePath/Arbusto_de_Albahaca_%28Ocimum_basilicum%29_en_Takiwasi%2C_Tarapoto%2C_Per%C3%BA.jpg?width=500'),
   ('Apio', 'https://commons.wikimedia.org/wiki/Special:FilePath/Rama_de_apio_espa%C3%B1a.jpeg?width=500'),
   ('Arveja verde', 'https://commons.wikimedia.org/wiki/Special:FilePath/Arvejas_desvainadas_para_aj%C3%AD_de_fideo.jpg?width=500'),
+  ('Betarraga', 'https://commons.wikimedia.org/wiki/Special:FilePath/Beetroots_in_a_basket.jpg?width=500'),
   ('Caigua', 'https://commons.wikimedia.org/wiki/Special:FilePath/Cyclanthera_pedata_%28caigua%2C_stuffed_cucumber%29%2C_fruit_%28SaatPilot%29.jpg?width=500'),
   ('Calabaza', 'https://commons.wikimedia.org/wiki/Special:FilePath/Cucurbita_argyrosperma_%22calabaza_rayada_o_cordobesa%22_%28Florensa%29_fruto_F05_maduro_abierto_piel_raspada_igual_que_calabaza_Lagenaria_siceraria.jpg?width=500'),
   ('Carambola', 'https://commons.wikimedia.org/wiki/Special:FilePath/Fruto_de_Carambola_%28Averrhoa_carambola%29.jpg?width=500'),
@@ -47,6 +49,8 @@ FROM (VALUES
   ('Olluco', 'https://commons.wikimedia.org/wiki/Special:FilePath/Ullucus_tuberosus_%28South_Peru%29.jpg?width=500'),
   ('Pacchoy', 'https://commons.wikimedia.org/wiki/Special:FilePath/Brassica_rapa_Pak_Choi_Wei%C3%9F_%28white-stemmed_pak_choi%29%2C_harvested_heads_%28SaatPilot%29.jpg?width=500'),
   ('Palta', 'https://commons.wikimedia.org/wiki/Special:FilePath/Palta_de_Moquegua.jpg?width=500'),
+  ('Papa blanca', 'https://commons.wikimedia.org/wiki/Special:FilePath/Hillview_Farms_white_potatoes.jpg?width=500'),
+  ('Papa nativa', 'https://commons.wikimedia.org/wiki/Special:FilePath/Peru_-_Cusco_107_-_Peruvian_papas_%287360326900%29.jpg?width=500'),
   ('Papa amarilla', 'https://commons.wikimedia.org/wiki/Special:FilePath/Papa_amarilla.jpg?width=500'),
   ('Papaya', 'https://commons.wikimedia.org/wiki/Special:FilePath/Papaya_-_longitudinal_section.jpg?width=500'),
   ('Pepino dulce', 'https://commons.wikimedia.org/wiki/Special:FilePath/Solanum_muricatum_Lima_Santa_Isabel.jpg?width=500'),
@@ -64,6 +68,9 @@ FROM (VALUES
   ('Vainita', 'https://commons.wikimedia.org/wiki/Special:FilePath/Green_beans_in_a_pile.JPG?width=500'),
   ('Yacon', 'https://commons.wikimedia.org/wiki/Special:FilePath/Yac%C3%B3n%2C_remedio_para_la_diabetes.jpg?width=500'),
   ('Zanahoria', 'https://commons.wikimedia.org/wiki/Special:FilePath/Exhibicion_en_piso_de_zanahorias.jpg?width=500'),
+  ('Zapallo macre', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_macre.jpg?width=500'),
+  ('Zapallo loche', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_loche.jpg?width=500'),
+  ('Zapallo italiano', 'https://commons.wikimedia.org/wiki/Special:FilePath/Cucurbita_pepo_%27Grey_Zucchini%27_%28top%29_and_%27Black_Zucchini%27_%28bottom%29.jpg?width=500'),
   ('Bonito', 'https://commons.wikimedia.org/wiki/Special:FilePath/Bonito%2C_chauchilla_%28Sarda_chiliensis%29_en_el_DPA_Chimbote.jpg?width=500'),
   ('Arandano', 'https://commons.wikimedia.org/wiki/Special:FilePath/Producci%C3%B3n_de_ar%C3%A1ndanos_en_Tarija.jpg?width=500'),
   ('Aji panca', 'https://commons.wikimedia.org/wiki/Special:FilePath/Bolsa_de_aji_panca.jpg?width=500'),
@@ -78,14 +85,7 @@ FROM (VALUES
   ('Hinojo', 'https://commons.wikimedia.org/wiki/Special:FilePath/Hinojo_en_parcela_del_Biohuerto_Ayllu_21.jpg?width=500'),
   ('Romero', 'https://commons.wikimedia.org/wiki/Special:FilePath/Maceta_de_romero_%28Salvia_rosmarinus%29.jpg?width=500'),
   ('Tuna', 'https://commons.wikimedia.org/wiki/Special:FilePath/Tradicionales_Tunas.jpg?width=500'),
-  ('Guanabana', 'https://commons.wikimedia.org/wiki/Special:FilePath/Annona_muricata_1_%281%29.jpg?width=500'),
-  ('Zapallo macre', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_macre.jpg?width=500'),
-  ('Zapallo loche', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_loche.jpg?width=500'),
-  ('Zapallo italiano', 'https://commons.wikimedia.org/wiki/Special:FilePath/Cucurbita_pepo_%27Grey_Zucchini%27_%28top%29_and_%27Black_Zucchini%27_%28bottom%29.jpg?width=500'),
-  ('Ajo pelado', 'https://commons.wikimedia.org/wiki/Special:FilePath/Peeled_garlic.JPG?width=500'),
-  ('Betarraga', 'https://commons.wikimedia.org/wiki/Special:FilePath/Beetroots_in_a_basket.jpg?width=500'),
-  ('Papa blanca', 'https://commons.wikimedia.org/wiki/Special:FilePath/Hillview_Farms_white_potatoes.jpg?width=500'),
-  ('Papa nativa', 'https://commons.wikimedia.org/wiki/Special:FilePath/Peru_-_Cusco_107_-_Peruvian_papas_%287360326900%29.jpg?width=500')
+  ('Guanabana', 'https://commons.wikimedia.org/wiki/Special:FilePath/Annona_muricata_1_%281%29.jpg?width=500')
 ) AS x (nombre, url)
 WHERE lower(translate(a.nombre, 'áéíóúñÁÉÍÓÚÑ', 'aeiounAEIOUN'))
     = lower(translate(x.nombre, 'áéíóúñÁÉÍÓÚÑ', 'aeiounAEIOUN'))

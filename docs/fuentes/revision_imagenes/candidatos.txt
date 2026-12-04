@@ -1,23 +1,728 @@
+acelga|1|File:Huerto de perejil, lechuga y acelga.jpg
+acelga|2|File:Acelga, espinaca, Centro de Educación Ambiental de El Retiro, Agricultura urbana, Madrid, 2015.jpg
+acelga|3|File:Acelga salada (Limonium vulgare).jpg
+acelga|4|File:Beta vulgaris var. cicla (Acelga).jpg
+acelga|5|File:Tortilla de Acelga.jpg
+acelga|6|File:Acelga (8778203212).jpg
+acelga|7|File:Swiss-chard---2024-04-23 04.jpg
+acelga|8|File:Swiss-chard---2024-04-23 05.jpg
+achiote|1|File:Hojas de Achiote (Bixa orellana) en Takiwasi, Tarapoto, Perú.jpg
+achiote|2|File:Frutos y hojas de Achiote (Bixa orellana) en Takiwasi, Tarapoto, Perú.jpg
+achiote|3|File:Frutos y hojas de achiote (Bixa orellana) en Takiwasi, Tarapoto, Perú.jpg
+achiote|4|File:Achiote (Bixa orellana), frutos y hojas en Takiwasi, Tarapoto, Perú, 2016.jpg
+achiote|5|File:Achiote (Bixa orellana), frutos y hojas.jpg
+achiote|6|File:Frutos secos abierto de achiote.jpg
+achiote|7|File:Fruto seco abierto de achiote.jpg
+achiote|8|File:Achiote (Bixa orellana), frutos.jpg
+aguaymanto|1|File:Aguaymanto sour Cusco 02012010.JPG
+aguaymanto|2|File:Aguaymanto, verde.jpg
+aguaymanto|3|File:Physalis peruviana Goldenberry, Peruvian groundcherry at Tadiandamol, Tadiyantamol during GRV2019 (4).jpg
+aguaymanto|4|File:Physalis peruviana Goldenberry, Peruvian groundcherry at Tadiandamol, Tadiyantamol during GRV2019 (2).jpg
+aguaymanto|5|File:Physalis peruviana Goldenberry, Peruvian groundcherry at Tadiandamol, Tadiyantamol during GRV2019 (5).jpg
+aguaymanto|6|File:Physalis peruviana Goldenberry, Peruvian groundcherry at Tadiandamol, Tadiyantamol during GRV2019 (6).jpg
+aguaymanto|7|File:Physalis peruviana Goldenberry, Peruvian groundcherry at Tadiandamol, Tadiyantamol during GRV2019 (1).jpg
+aguaymanto|8|File:Physalis peruviana Goldenberry, Peruvian groundcherry at Tadiandamol, Tadiyantamol during GRV2019 (3).jpg
+aji-escabeche|1|File:Tiradito al Ají amarillo @ Los Tesoros del Inca.jpg
+aji-escabeche|2|File:Pasta de aji amarillo.jpg
+aji-escabeche|3|File:Ají amarillo.jpg
+aji-escabeche|4|File:Frasco Aji Amarillo.jpg
+aji-escabeche|5|File:Capsicum baccatum Peru Yellow 2zz.jpg
+aji-escabeche|6|File:Capsicum baccatum Peru Yellow 1zz.jpg
+aji-escabeche|7|File:Aji Amarillo pepper.jpg
+aji-escabeche|8|File:Aji amarillo fruits 2.jpg
+aji-montana|1|File:Aji charapita 2 (Iquitos, Peru).jpg
+aji-montana|2|File:Aji charapita 1 (Iquitos, Peru).JPG
+aji-montana|3|File:Aji charapita 3 (Iquitos, Peru).JPG
+aji-montana|4|File:Capsicum chinense en PUCP.jpg
+aji-montana|5|File:Cocona y aji charapita.jpg
+aji-montana|6|File:Huertas de ají charapita en el Instituto de Educación Superior Pedagógico Público Bilingüe.jpg
+aji-montana|7|File:Dried Aji Charapita chili pepper.jpg
+aji-montana|8|File:Piment Bonda man jack Capsicum chinense.jpg
+ajo|1|File:Valverde de los Ajos, Soria, España, 2017-05-26, DD 48.jpg
+ajo|2|File:Railway Bridge Ajos Kemi 20150719 02.JPG
+ajo|3|File:IMO 9145138 AJOS G + IMO 9226188 PRUDENCE.JPG
+ajo|4|File:Ajos pilot station Kemi 20170803 02.jpg
+ajo|5|File:Revuelto de setas y ajos tiernos.jpg
+ajo|6|File:Ajos embolsados, Tarija.jpg
+ajo|7|File:Revuelto de huevos y ajos tiernos, gastronomía de España.jpg
+ajo|8|File:Railway to Ajos alongside regional road 920 Finland.jpg
 ajo-pelado|1|File:Peeled garlic.JPG
-ajo-pelado|2|File:Overripe peeled garlic cloves.JPG
-ajo-pelado|3|File:Peeled garlic cloves🧄.jpg
+ajo-pelado|2|File:Peeled garlic cloves🧄.jpg
+ajo-pelado|3|File:Overripe peeled garlic cloves.JPG
 ajo-pelado|4|File:Peeled garlic cloves.jpg
 ajo-pelado|5|File:Waitrose ready peeled garlic cloves in a plastic pot.jpg
-ajo-pelado|6|File:Garlic cloves 2.jpg
-ajo-pelado|7|File:Liat Portal for Foodie Disorder - Garlic Cloves.jpg
+ajo-pelado|6|File:Liat Portal for Foodie Disorder - Garlic Cloves.jpg
+ajo-pelado|7|File:Garlic cloves 2.jpg
 ajo-pelado|8|File:White garlic cloves.jpg
+albahaca|1|File:Arbusto de Albahaca (Ocimum basilicum) en Takiwasi, Tarapoto, Perú.jpg
+albahaca|2|File:Plantas de Albahaca (Ocimum basilicum) en Takiwasi, Tarapoto, Perú, 2021.jpg
+albahaca|3|File:Albahaca (Ocimum basilicum), en Tarapoto, Perú.jpg
+albahaca|4|File:Albahaca (Ocimum basilicum) en Takiwasi, Perú.jpg
+albahaca|5|File:Hojas de albahaca negra (Ocimum basilicum) en Ampik Sacha, San Martín, Perú.jpg
+albahaca|6|File:Arbusto de Albahaca (Ocimum basilicum) en Takiwasi, Tarapoto, Perú, 2021.jpg
+albahaca|7|File:Nativa de Ampik Sacha cultivando la Albahaca negra (Ocimum basilicum).jpg
+albahaca|8|File:Detalle de las hojas de Albahaca negra (Ocimum basilicum).jpg
+alcachofa|1|File:Parque del Buen Retiro - Fuente de la Alcachofa 001.jpg
+alcachofa|2|File:A la gente del campo (la alcachofa) - panoramio.jpg
+alcachofa|3|File:Alcachofa.jpg
+alcachofa|4|File:Fuente de la Alcachofa - Madrid 01.jpg
+alcachofa|5|File:Madrid - Parque del Buen Retiro, Fuente de la Alcachofa 1.jpg
+alcachofa|6|File:Buen Retiro Fuente de Alcachofa.jpg
+alcachofa|7|File:Tostada de paté de alcachofa y col lombarda (5602400407).jpg
+alcachofa|8|File:El canto de la Alcachofa.jpg
+apio|1|File:Arracacia elata, known as Apio del Pamamo (9476909072).jpg
+apio|2|File:Brotes de Apio.JPG
+apio|3|File:Rama de apio españa.jpeg
+apio|4|File:Escultura em homenagem a Ápio Assunção.jpg
+apio|5|File:Apio Quijano.jpg
+apio|6|File:Apio Hoja.jpg
+apio|7|File:Colénquima Apio 1.JPG
+apio|8|File:Tallos de apio.jpg
+arveja-verde|1|File:Caucau arvejas.jpg
+arveja-verde|2|File:Muestra de Arvejas Tostadas en la Max Paredes, La Paz - Bolivia.jpg
+arveja-verde|3|File:Arvejas para ají de fideo.jpg
+arveja-verde|4|File:Arvejas sin vaina para ají de fideo.jpg
+arveja-verde|5|File:Puesto de venta de Tostado de Arvejas en la Max Paredes, La Paz - Bolivia.jpg
+arveja-verde|6|File:Habas, arvejas, y cebolla verde cociendo.jpg
+arveja-verde|7|File:Arvejas Bucalemu (122384769).jpeg
+arveja-verde|8|File:Arvejas desvainadas para ají de fideo.jpg
 betarraga|1|File:Beetroots in a basket.jpg
 betarraga|2|File:Peppers, gherkins, beetroots and laurel, Istanbul Bazaar (456336940).jpg
 betarraga|3|File:Rock en Seine the bloody beetroots live 1.JPG
-betarraga|4|File:Mixed vegetables. Cucumbers, carrots, beetroots, garlic.jpg
-betarraga|5|File:Rock en Seine the bloody beetroots live 2.JPG
-betarraga|6|File:Pinkish urine beetroots 1.jpg
+betarraga|4|File:Rock en Seine the bloody beetroots live 2.JPG
+betarraga|5|File:Pinkish urine beetroots 1.jpg
+betarraga|6|File:Mixed vegetables. Cucumbers, carrots, beetroots, garlic.jpg
 betarraga|7|File:A Beetroots in Yuen Long.jpg
-betarraga|8|File:Rock en Seine the bloody beetroots live 4.JPG
-papa-blanca|1|File:Hillview Farms white potatoes.jpg
-papa-blanca|2|File:Harvested white potatoes.jpg
+betarraga|8|File:Pinkish urine beetroots 2.jpg
+brocoli|1|File:Ensalada de brócoli.jpg
+brocoli|2|File:Brócoli.jpg
+brocoli|3|File:Brócoli 19 dic.JPG
+brocoli|4|File:Ensalada de brócoli en un bol de vidrio.jpg
+brocoli|5|File:Efecto hidrofóbico Loto o "Lilith" en hoja de brócoli b&w.jpg
+brocoli|6|File:Lyon 6e - Rue Masséna - Restaurant Brocoli - Croquette de brocoli.jpg
+brocoli|7|File:Lyon 6e - Rue Masséna - Restaurant Brocoli - Foie gras vegan.jpeg
+brocoli|8|File:Lyon 6e - Rue Masséna - Restaurant Brocoli - Raviolis.jpg
+caigua|1|File:Niño jesus de caigua o Niño "Pascualito", Caigua, Barcelona, Anzoategui, Venezuela.jpg
+caigua|2|File:Santa Maria, Nuestra Señora de los Remedios de Musumucual, Caigua, Anzoategui, Venezuela.jpg
+caigua|3|File:El Sr. Gilberto Yaguaran,custodio del Niño Jesus de Caigua, presentando la venerada imagen para la adoracion a la familia visitada.jpg
+caigua|4|File:Santa Maria, Nuestra Señora del Carmen de Panamayal, Caigua, Anzoategui, Venezuela.jpg
+caigua|5|File:Aguinalderos de caigua 2014.jpg
+caigua|6|File:Naiximent de la fulla i caigua de la fulla de l´olivera.jpg
+caigua|7|File:Cyclanthera pedata (caigua, stuffed cucumber), fruit (SaatPilot).jpg
+caigua|8|File:Aguinalderos de Caigua 2013.jpg
+calabaza|1|File:Belen calabaza Peru lou.jpg
+calabaza|2|File:Mazamorra de Calabaza.jpg
+calabaza|3|File:Mazamorra de calabaza.JPG
+calabaza|4|File:Calabaza grabada, San Antonio de Ibarra, Ecuador, 2021-01-05, DD 104-143 FS.jpg
+calabaza|5|File:Cucurbita argyrosperma "calabaza rayada o cordobesa" (Florensa) fruto F05 maduro abierto piel raspada igual que calabaza Lagenaria siceraria.jpg
+calabaza|6|File:Valladolid - Almacenes Calabaza 3.jpg
+calabaza|7|File:Picadillo de Calabaza 07.jpg
+calabaza|8|File:Pastillo de calabaza de Barbastro.jpg
+carambola|1|File:EL PANAL DE ABEJAS Y EL ARBOL DE CARAMBOLA.jpg
+carambola|2|File:Fruto de Carambola (Averrhoa carambola).jpg
+carambola|3|File:Carambola (Averrhoa carambola) floreciendo.jpg
+carambola|4|File:Averrhoa carambola (Oxalidaceae) – Star fruit - Carambola (32440660702).jpg
+carambola|5|File:Star Fruit (Averrhoa carambola).jpg
+carambola|6|File:Golden carambola.jpg
+carambola|7|File:Starr 030523-0072 Averrhoa carambola.jpg
+carambola|8|File:Averrhoa carambola tree.jpg
+cebolla-blanca|1|File:Sweet onions in a pile.jpg
+cebolla-blanca|2|File:Onions in bag.jpg
+cebolla-blanca|3|File:La recova 014 Cebolla blanca.jpg
+cebolla-blanca|4|File:Cebolla blanca, típica de las huertas de Capicorb, en Alcalà de Xivert-Alcossebre.jpg
+cebolla-blanca|5|File:(White onion).JPG
+cebolla-blanca|6|File:Yoshinoya white onion Japanese pepper beef bowl.jpg
+cebolla-blanca|7|File:Yoshinoya white onion salty beef rib bowl.jpg
+cebolla-blanca|8|File:Sukiya White Onion Salty Lemon Beef Bowl.jpg
+cebolla-china|1|File:Starr 070906-8928 Allium fistulosum.jpg
+cebolla-china|2|File:Starr 080117-1587 Allium fistulosum.jpg
+cebolla-china|3|File:Daepa (Allium fistulosum) 2.jpg
+cebolla-china|4|File:Starr 070714-7583 Allium fistulosum.jpg
+cebolla-china|5|File:Allium fistulosum 2022-08-25 8938.jpg
+cebolla-china|6|File:Allium fistulosum 2022-08-25 8937.jpg
+cebolla-china|7|File:Allium fistulosum 2017-06-06 2875.jpg
+cebolla-china|8|File:Allium fistulosum 2021-05-30 6548.jpg
+cebolla-roja|1|File:Cebollas y tubérculos en el Mercado de abastos y productores "Amazonas" de Tocache, Perú (2025).jpg
+cebolla-roja|2|File:Aretxabaleta - Cebollas.jpg
+cebolla-roja|3|File:Ensaladas de Argentina (Cebollas).jpg
+cebolla-roja|4|File:Pickles de pepinos, ajíes y cebollas.jpg
+cebolla-roja|5|File:ALMUDENA PELA CEBOLLAS porque en esta cocina no hay latas y todo se cocina directamente.jpg
+cebolla-roja|6|File:Cebollas.JPG
+cebolla-roja|7|File:Plantación de cebollas - Boyacá - panoramio.jpg
+cebolla-roja|8|File:Cocción de acelga, cebollas y espinaca para tarta pascualina argentina.jpg
+champinones|1|File:Quesadilla de champiñones en un mercado de Puebla.jpg
+champinones|2|File:As Cy col de l'Oeillon 42- Zona de picnic y champiñones tallados en el cuello de Doizieux- MDAP.jpg
+champinones|3|File:Ración de tapa, revuelto de ajos tiernos y champiñones.jpg
+champinones|4|File:Almuerzo valenciano. Fritada de morcillas, champiñones y ajos tiernos.jpg
+champinones|5|File:Glorieta de los champiñones - I (29030266730).jpg
+champinones|6|File:Glorieta de los champiñones - III (29318117145).jpg
+champinones|7|File:Glorieta de los champiñones - II (29239386791).jpg
+champinones|8|File:Champiñones (14123568193).jpg
+chirimoya|1|File:Cherimoya = チェリモヤ.jpg
+chirimoya|2|File:Chirimoya alegre en Ankara.jpg
+chirimoya|3|File:Chirimoya-sekco.jpg
+chirimoya|4|File:Chirimoya - 1930.jpg
+chirimoya|5|File:Chirimoya fruit.jpg
+chirimoya|6|File:Chirimoya (Annona Cherimola Mill). Fruta.jpg
+chirimoya|7|File:Chirimoya oxidada.JPG
+chirimoya|8|File:Chirimoya.JPG
+choclo|1|File:Huancayo Peru- dried seed-choclo seller.jpg
+choclo|2|File:Cusco Peru- Mercado San Pedro- cooked Choclo ears for sale.jpg
+choclo|3|File:Choclo.jpg
+choclo|4|File:Choclo, pancas (cropped).jpg
+choclo|5|File:Choclos peruanos 2018.jpg
+choclo|6|File:Lawa de Choclo (Jak’a lawa).jpg
+choclo|7|File:El choclo.jpg
+choclo|8|File:Artesanía de Totora (Hojas de Choclo) 03.jpg
+coco|1|File:Peru coconut.jpg
+coco|2|File:Coconut joint.jpg
+coco|3|File:Coconut joint 2.jpg
+coco|4|File:Coconut joint 3.jpg
+coco|5|File:Cocos nucifera from Villupuram dt IMG 3891.JPG
+coco|6|File:Starr 070731-7959 Cocos nucifera.jpg
+coco|7|File:Starr 070731-7960 Cocos nucifera.jpg
+coco|8|File:Starr 020511-0034 Cocos nucifera.jpg
+cocona|1|File:Cocona Cecina Chorizo 05072009.JPG
+cocona|2|File:Cocona y aji charapita.jpg
+cocona|3|File:Teapa.Grutas de Coconá.jpg
+cocona|4|File:231013 Cocona(XG) Musicbank (cropped).jpg
+cocona|5|File:Cocona.JPG
+cocona|6|File:Grutas Del Coconá.jpg
+cocona|7|File:Cocona.jpg
+cocona|8|File:231013 Cocona(XG) Musicbank.jpg
+col|1|File:Lamaison-PE 1917-02-02-Col-PLamaison.jpg
+col|2|File:Lamaison-PE-brigadier 1919-06-Col-PLamaison.jpg
+col|3|File:Lamaison-PE-avec B 1916-09-2-Col-PLamaison.jpg
+col|4|File:Lamaison-PE-avec B 1916-09-1-Col-PLamaison - Copie.jpg
+col|5|File:Belarmino de Souza Rodrigues (negociante, prefeito, Timbaúba, PE). (Col. Francisco Rodrigues; FR-4645).jpg
+col|6|File:US Navy 100717-N-5319A-019 Col. Gary Johnsto and Peruvian Col. Gerardo Gervasi discuss details during a confirmation brief in the wardroom of USS New Orleans (LPD 18).jpg
+col|7|File:Antonio João de Amorim barão de Casa Forte, negociante no Recife, PE . (Col. Francisco Rodrigues; FR-567).jpg
+col|8|File:US Navy 100709-N-5319A-057 Peruvian Lt. Col. Renzo Corvetto looks at an emergency escape breathing device while touring a berthing space aboard aboard USS New Orleans (LPD 18).jpg
+culantro|1|File:Bunch of cilantro.jpg
+culantro|2|File:Cilantro black bean fajitas lunch (31138228297).jpg
+culantro|3|File:RECALLED - Cilantro (9547776982).jpg
+culantro|4|File:Cilantro (Alabama Extension).jpg
+culantro|5|File:5- Ensalada de romeritos, habas, tallo de cilantro capeado, aderezo de piel de pollo (11398292893).jpg
+culantro|6|File:Cilantro & Chive (29522204182).jpg
+culantro|7|File:Vegetarian Food at Maiz Canela y Cilantro 2.jpg
+culantro|8|File:Cilantro ohs03.JPG
+durazno|1|File:Durazno 2310b.JPG
+durazno|2|File:Prunus persica Durazno.JPG
+durazno|3|File:Monumento a Cristóbal Colón en plaza Independencia de la ciudad de Durazno 02.JPG
+durazno|4|File:Casa de la Cultura, Durazno, Uruguay.jpg
+durazno|5|File:EL DURAZNO 26 enero 2008 113.jpg
+durazno|6|File:Puerto Durazno 02.jpg
+durazno|7|File:Hotel Central - Durazno - interior.jpg
+durazno|8|File:Incendio en Iglesia San Pedro del Durazno.jpg
+espinaca|1|File:Azucar y Tuco Bell's y Espinaca La Florencia de Supermercados Peruanos S.A.jpg
+espinaca|2|File:Sembrío de espinaca en la isla Amantaní, Puno.jpg
+espinaca|3|File:Ensalada de espinaca.jpg
+espinaca|4|File:Cromatografía espinaca.jpg
+espinaca|5|File:Capellettis argentinos "Villa D'agri" de pollo y espinaca.jpg
+espinaca|6|File:Espinaca.jpg
+espinaca|7|File:Pizzería-Bacci-Espinaca-Calabresa-La-Plata.jpg
+espinaca|8|File:Capellettis argentinos "Villa D'agri" de pollo y espinaca (73395).jpg
+fresa|1|File:Fresas silvestres en la quebrada de Choco 01.jpg
+fresa|2|File:Fresas silvestres en la quebrada de Choco 02.jpg
+fresa|3|File:Belleville Area Strawberries 2.jpg
+fresa|4|File:Beleville Area Strawberries 1.jpg
+fresa|5|File:Rowe's Produce Farm - Strawberry Fields.jpg
+fresa|6|File:Strawberry Fields Dedication.JPG
+fresa|7|File:Fresas. Zumo de naranja (4643863889).jpg
+fresa|8|File:Fresas - Keith Williamson.jpg
+granadilla|1|File:Granadilla (Peruvian Passionfruit).jpg
+granadilla|2|File:Granadilla (Peruvian Passionfruit) Showing Seeds.jpg
+granadilla|3|File:Paisaje Lunar de Granadilla on Tenerife in 2014 (7).JPG
+granadilla|4|File:Castillo de Granadilla (13 de agosto de 2014, Granadilla) 03.jpg
+granadilla|5|File:Castillo de Granadilla (13 de agosto de 2014, Granadilla) 05.jpg
+granadilla|6|File:Castillo de Granadilla (2).jpg
+granadilla|7|File:Castillo de Granadilla (13 de agosto de 2014, Granadilla) 02.jpg
+granadilla|8|File:Granadilla (Passiflora ligularis) - Flickr - Alejandro Bayer (5).jpg
+haba-verde|1|File:Revuelto de habas.jpg
+haba-verde|2|File:Soltero de habas peru.jpg
+haba-verde|3|File:Habas peruanas peladas.jpg
+haba-verde|4|File:Crema de habas 20100526.JPG
+haba-verde|5|File:Habas creciendo en Copacabana, Bolivia.jpg
+haba-verde|6|File:Producción de haba.jpg
+haba-verde|7|File:Christophe HABAS, GM GODF 2.jpg
+haba-verde|8|File:P5250111 habas.jpg
+hierba-buena|1|File:Hojas de hierba buena (Yucatán).jpg
+hierba-buena|2|File:Hierba buena.JPG
+hierba-buena|3|File:Hierba buena en un invernadero citadino.jpg
+hierba-buena|4|File:Hierbabuena 0611 Revised.jpg
+hierba-buena|5|File:Cortando hierbabuena.jpg
+hierba-buena|6|File:Hierbabuena - panoramio.jpg
+hierba-buena|7|File:Hierbabuena diminuta.jpg
+hierba-buena|8|File:Plantas de Hierbabuena y menta.jpg
+hierba-luisa|1|File:Hierba Luisa (Cymbopogon citratus).jpg
+hierba-luisa|2|File:Hojas de hierba luisa (Cymbopogon citratus).jpg
+hierba-luisa|3|File:Plantas de yerba luisa (Cymbopogon citratus) en Takiwasi, Tarapoto, Perú.jpg
+hierba-luisa|4|File:Hojas de yerba luisa (Cymbopogon citratus) en Takiwasi, Tarapoto, Perú.jpg
+hierba-luisa|5|File:Plantas de la yerba luisa (Cymbopogon citratus) en Takiwasi, Tarapoto, Perú.jpg
+hierba-luisa|6|File:Plantas de yerba luisa (Cymbopogon citratus) en Takiwasi, Tarapoto, Perú, 2021.jpg
+hierba-luisa|7|File:Hojas de la yerba luisa (Cymbopogon citratus) en Takiwasi, Tarapoto, Perú.jpg
+hierba-luisa|8|File:Trabajadoras de laboratorio Takiwasi seleccionando hojas de yerba luisa (Cymbopogon citratus).jpg
+kion|1|File:Tallo del Jengibre (Zingiber officinale), Takiwasi, Perú.jpg
+kion|2|File:Cultivo de Jengibre (Zingiber officinale), Takiwasi, Perú.jpg
+kion|3|File:Extracción de tallo del Jengibre (Zingiber officinale), Takiwasi, Perú, 2021.jpg
+kion|4|File:Tallo del Jengibre (Zingiber officinale) extraído para preparación de purga en Takiwasi, Perú.jpg
+kion|5|File:Extracción de tallo del Jengibre (Zingiber officinale).jpg
+kion|6|File:Rayado de raíz de jengibre (Zingiber officinale).jpg
+kion|7|File:Raíz de jengibre lavado (Zingiber officinale).jpg
+kion|8|File:Hojas y tallo de Jengibre (Zingiber officinale) 01.jpg
+lechuga|1|File:Benjamin Lechuga @ Euroblast 2016 016.jpg
+lechuga|2|File:Benjamin Lechuga @ Euroblast 2016 018.jpg
+lechuga|3|File:Ensalada-mixta-lechuga-huevo-tomates-cebolla-maiz-remolacha-restaurante-chipiona.JPG
+lechuga|4|File:Plantones de lechuga - Lactuca sativa (9682527261).jpg
+lechuga|5|File:Benjamin Lechuga @ Euroblast 2016 015.jpg
+lechuga|6|File:Mural de Laura Lechuga en CEIP Ausiàs March, Carrer Pintor Valero, 7, 46120 Alboraia 03.jpg
+lechuga|7|File:Carlos lechuga.jpg
+lechuga|8|File:"La Lechuga" - 34390482373.jpg
+lima-dulce|1|File:Moushumi or mushumbi lebu (Citrus limetta, a sweet lemon).jpg
+lima-dulce|2|File:Citrus limetta At home garden.jpg
+lima-dulce|3|File:(Citrus limetta) Mosambi at a market in Yeleswaram.jpg
+lima-dulce|4|File:(Citrus limetta) Mosambi at a market in Seethammadhara.jpg
+limon|1|File:Pie de limón Perú.jpg
+limon|2|File:Procesamiento de limón eureka.jpg
+limon|3|File:Árbol de limón (Citrus limon).jpg
+limon|4|File:Presa El Limón.jpg
+limon|5|File:El Limón 202407251.jpg
+limon|6|File:El Limón 202407254.jpg
+limon|7|File:El Limón 202407252.jpg
+limon|8|File:Limones 09092009.JPG
+lucuma|1|File:Batido lúcuma.jpg
+lucuma|2|File:Lúcuma dessert.jpg
+lucuma|3|File:Lucuma y café (441911683).jpg
+lucuma|4|File:(Auch) Vase représentant des fruits du lucuma - Culture Mochica.jpg
+lucuma|5|File:Lucuma 1.JPG
+lucuma|6|File:Semilla de lúcuma germinando.jpg
+lucuma|7|File:Lúcuma (31709893595).jpg
+lucuma|8|File:Lúcuma (31594311631).jpg
+maiz-morado|1|File:Api de maíz morado.jpg
+maiz-morado|2|File:Peruvian Maiz Morado (Purple Corn).jpg
+maiz-morado|3|File:Mazamorra Morada (purple corn pudding) eaten in Cuzco, Peru, 2002.jpg
+maiz-morado|4|File:Esquites de maíz morado.jpg
+maiz-morado|5|File:Tamal de maíz morado.jpg
+maiz-morado|6|File:Maiz morado semillas bogota no monsanto crista castellanos.jpg
+maiz-morado|7|File:Frijol morado.jpg
+maiz-morado|8|File:Purple corn coffee Kape Mais.jpg
+mandarina|1|File:12 mandarinas.jpg
+mandarina|2|File:Mandarin Oriental London Prince of Wales Suite.jpg
+mandarina|3|File:Árbol de mandarinas en temporada de cosecha.jpg
+mandarina|4|File:Mandarinas corazón (24660243050).jpg
+mandarina|5|File:Mandarinas (gomos).jpg
+mandarina|6|File:Mandarinas - panoramio.jpg
+mandarina|7|File:Pequeñas Mandarinas.jpg
+mandarina|8|File:Mandarinas tianguis, México.jpg
+mango|1|File:Mangos a una parada de fruita al Mercado Número 3 de Tarapoto.jpg
+mango|2|File:Venedora de mangos i altres fruites al Mercado Número Tres de Tarapoto.jpg
+mango|3|File:Nivín. Nuevos plantones de mango para el huerto escolar.jpg
+mango|4|File:Kanchipuram mango 1996.jpg
+mango|5|File:Viejo mango patrimonial en Puerto Maldonado 04.jpg
+mango|6|File:Viejo mango patrimonial en Puerto Maldonado 01.jpg
+mango|7|File:Viejo mango patrimonial en Puerto Maldonado 03.jpg
+mango|8|File:Viejo mango patrimonial en Puerto Maldonado 05.jpg
+manzana|1|File:Escogiendo manzanas maduras.jpg
+manzana|2|File:Río Luna por Santa Eulalia de las Manzanas 01.jpg
+manzana|3|File:Mural en el panteón de Zacatlán de las Manzanas.jpg
+manzana|4|File:Manzanas acarameladas y decoradas.JPG
+manzana|5|File:Manzanas, agricultura frutícola.jpg
+manzana|6|File:Mural de Jesús y la Samaritana en Zacatlán de las Manzanas.jpg
+manzana|7|File:Valle del arroyo del Cabrón, afluente del río Manzanas.JPG
+manzana|8|File:San Juan de las Manzanas n1.jpg
+manzanilla|1|File:RO TL Macin Mountains Argynnis paphia on Matricaria chamomilla 02.jpg
+manzanilla|2|File:RO TL Macin Mountains Argynnis paphia on Matricaria chamomilla 01.jpg
+manzanilla|3|File:Camomille sauvage (Matricaria chamomilla) et coquelicots (Papaver rhoeas) au bord d'un champ d'orge (Hordeum vulgare).jpg
+manzanilla|4|File:Gol-e Babouneh (Matricaria chamomilla) - Location in Kolur, Javanrud County, Kermanshah Province in Iran.JPG
+manzanilla|5|File:Matricaria chamomilla kz13.jpg
+manzanilla|6|File:Kamille (Matricaria chamomilla) mit Blattlausbefall-2-Josef Schlaghecken.jpg
+manzanilla|7|File:Matricaria chamomilla stem (03).jpg
+manzanilla|8|File:Matricaria chamomilla 2 RF.jpg
+maracuya|1|File:Maracuyá (Passiflora edulis), hojas, en El Dorado, San Martín, Perú.jpg
+maracuya|2|File:Hojas de maracuyá (Passiflora edulis).jpg
+maracuya|3|File:Passion fruit in Peru.jpeg
+maracuya|4|File:Passion fruit supermarket package.jpeg
+maracuya|5|File:Tarta de maracuyá.jpg
+maracuya|6|File:Porción de tarta de maracuyá.jpg
+maracuya|7|File:Maracuyá.jpg
+maracuya|8|File:Frutas de maracuyá.jpg
+melon|1|File:Thais melones (Duclos, 1832) (4334061565).jpg
+melon|2|File:Trujillo Peru- Solanum muricatum and melons for sale.jpg
+melon|3|File:Water melons for sale.jpg
+melon|4|File:Vasula melones 01.jpg
+melon|5|File:Vendedor de melones, Qom, Irán, 2016-09-19, DD 18.jpg
+melon|6|File:Carrera de melones en Xalapa 2015 04.jpg
+melon|7|File:New Melones (38726586161).jpg
+melon|8|File:New Melones Lake Cleanup 2014-5 (15134791108).jpg
+membrillo|1|File:Quinces in basket 2022 G1.jpg
+membrillo|2|File:Quinces in basket 2023 G2.jpg
+membrillo|3|File:Quinces in basket 2023 G1.jpg
+membrillo|4|File:Quinces and pumpkins.jpg
+membrillo|5|File:Four quinces.jpeg
+membrillo|6|File:Quinces (22282176435).jpg
+membrillo|7|File:Quinces - Massachusetts.jpg
+membrillo|8|File:Quinces for sale.jpg
+nabo|1|File:Church, Kafr Nabo (كفر نابو), Syria - Apse looking east - PHBZ024 2016 8666 - Dumbarton Oaks.jpg
+nabo|2|File:Ciborium, Kafr Nabo (كفر نابو), Syria - Group of fragments - PHBZ024 2016 8656 - Dumbarton Oaks.jpg
+nabo|3|File:Church, Kafr Nabo (كفر نابو), Syria - Bema looking southwest (ionic capital in foreground) - PHBZ024 2016 8640 - Dumbarton Oaks.jpg
+nabo|4|File:Syrie du Nord, Jebel Sem'an, Kafr Nabo (MédiHAL 3260850).jpg
+nabo|5|File:Syrie du Nord, Jebel Sem'an, Kafr Nabo (MédiHAL 3260858).jpg
+nabo|6|File:Church, Kafr Nabo (كفر نابو), Syria - Apse looking east - PHBZ024 2016 8662 - Dumbarton Oaks.jpg
+nabo|7|File:Kafr Nabo (كفر نابو), Syria - General view of site - PHBZ024 2016 8694 - Dumbarton Oaks.jpg
+nabo|8|File:Church, Kafr Nabo (كفر نابو), Syria - Column fragments from nave arcade - PHBZ024 2016 8710 - Dumbarton Oaks.jpg
+naranja|1|File:Hongos naranjas creciendo en el bosque de quenuales de Aquilpo.jpg
+naranja|2|File:Pabellon Mudejar naranjas.JPG
+naranja|3|File:Flores moradas, naranjas y blancas y cactus grandes en el mercado de plantas.jpg
+naranja|4|File:Naranjas maduras en la calle.jpg
+naranja|5|File:Las naranjas.jpg
+naranja|6|File:Naranjas Picadas.jpg
+naranja|7|File:Naranjas y piña en el mercado de villa dolores.jpg
+naranja|8|File:Mezquita, Patio de las naranjas 05 (4427324520).jpg
+olluco|1|File:Ajiaco de olluco.jpg
+olluco|2|File:Banco de germoplasma en Granja Kayra, filmando las variedades de olluco.jpg
+olluco|3|File:Ollucos - Small Potatoes (100443931).jpg
+olluco|4|File:Ullucus tuberosus (South Peru).jpg
+olluco|5|File:Lingli, Ullucus tuberosus.jpg
+olluco|6|File:Ollucos peruanos 2018.jpg
+olluco|7|File:Kluse - Ullucus tuberosus 07 ies.jpg
+olluco|8|File:Kluse - Ullucus tuberosus 08 ies.jpg
+pacchoy|1|File:Brassica rapa Pak Choi Weiß (white-stemmed pak choi) (SaatPilot).jpg
+pacchoy|2|File:Brassica rapa Pak Choi Weiß (white-stemmed pak choi), harvested heads (SaatPilot).jpg
+pacchoy|3|File:Baby Pak Choi (02).JPG
+pacchoy|4|File:Baby Pak Choi (01).JPG
+pacchoy|5|File:Pak choi.jpg
+pacchoy|6|File:170 Brassica rapa subspecies chinensis Pak Choi.jpg
+pacchoy|7|File:Huhn und Pak choi 2.jpg
+pacchoy|8|File:Pak Choi (Brassica rapa ssp. chinensis) mit Pieris brassicae-2.jpg
+palta|1|File:Palta de Moquegua.jpg
+palta|2|File:Palta peruana.jpg
+palta|3|File:Palta tiquihina.jpg
+palta|4|File:Ensalada Palta.JPG
+palta|5|File:Cosecha de paltas.jpg
+palta|6|File:Persea americana 20zz.jpg
+palta|7|File:Persea americana 18zz.jpg
+palta|8|File:Persea americana 19zz.jpg
+papa-blanca|1|File:Harvested white potatoes.jpg
+papa-blanca|2|File:Hillview Farms white potatoes.jpg
 papa-nativa|1|File:Exposición de papas nativas peruanas en la UNMSM.jpg
-papa-nativa|2|File:Papas nativas y walusa en el mercado de Chasquipampa La Paz Bolivia.jpg
-papa-nativa|3|File:Papas Nativas.jpg
-papa-nativa|4|File:Papa nativa.jpg
-papa-nativa|5|File:Papa nativa en manos.jpg
+papa-nativa|2|File:Papas Nativas.jpg
+papa-nativa|3|File:Papas nativas y walusa en el mercado de Chasquipampa La Paz Bolivia.jpg
+papa-nativa|4|File:Papa nativa en manos.jpg
+papa-nativa|5|File:Papa nativa.jpg
+papa-amarilla|1|File:Papa amarilla.jpg
+papa-amarilla|2|File:Duck breast on roasted yellow potato - Massachusetts.jpg
+papaya|1|File:Papaya - longitudinal section close-up view.jpg
+papaya|2|File:Papaya - longitudinal section.jpg
+papaya|3|File:Montezuma oropendola (Psarocolius montezuma) on wild papaya Orange Walk.jpg
+papaya|4|File:Carica papaya leaf 14 07 2012.jpg
+papaya|5|File:Cape Verde Santiago Isle papaya landscape.jpg
+papaya|6|File:Carica papaya 22 08 2012.JPG
+papaya|7|File:Black-cheeked woodpecker (Melanerpes pucherani) male on wild papaya Orange Walk.jpg
+papaya|8|File:Carica papaya young leaf 23 08 2012.JPG
+pepinillo|1|File:Personaje denominado "Pepino" en el carnaval de Ácora.jpg
+pepinillo|2|File:Menores vestidos de pepinos de carnaval, Acora, Perú.jpg
+pepinillo|3|File:Venta de pepinos y remolacha.jpg
+pepinillo|4|File:Pepinos celebrando carnaval en Copacabana.jpg
+pepinillo|5|File:Periclimenes imperator (Emperor shrimp) on Bohadschia argus (Sea cucumber).jpg
+pepinillo|6|File:Pea Shoot, Cucumber & Grapefruit Salad (8760294887).jpg
+pepinillo|7|File:Pepino de mar (Holothuria fuscogilva), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 119.jpg
+pepinillo|8|File:Pepino de mar (Thelenota ananas), mar Rojo, Egipto, 2023-04-17, DD 61.jpg
+pepino-dulce|1|File:Trujillo Peru- Solanum muricatum and melons for sale.jpg
+pepino-dulce|2|File:Andahuaylas Peru- Solanum muricatum two varieties.jpg
+pepino-dulce|3|File:Solanum muricatum Lima Santa Isabel.jpg
+pepino-dulce|4|File:Dahlem Ethnologisches Museum Amerika Solanum muricatum.JPG
+pepino-dulce|5|File:Starr-190512-6484-Prunus persica var persica-fruit table featuring peaches bananas pumpkins jaboticaba pepino dulce citrus and papayas-Hawea Pl Olinda-Maui (48301350316).jpg
+pepino-dulce|6|File:Solanum muricatum 2012-08-07 16-07-45.JPG
+pepino-dulce|7|File:Solanum muricatum 2012-08-07 16-48-03.JPG
+pepino-dulce|8|File:Mercado Manizales Pepino de agua (Solanum muricatum).JPG
+pera|1|File:Cocido de collares de panes y peras en el Roscasiri 2024, Pomata.jpg
+pera|2|File:Santuário de São Bento das Pêras - Montezinhos - Portugal (34533824796).jpg
+pera|3|File:Peras Blanquilla 2017 C1.jpg
+pera|4|File:Pedagang Es Jeruk Peras Di Jl.Pemuda Kebumen Jateng Indonesia.jpg
+pera|5|File:Santuário de São Bento das Pêras - Montezinhos - Portugal (35262382961).jpg
+pera|6|File:Peras de Rincón de Soto.jpg
+pera|7|File:Hélène PERAS.jpg
+pera|8|File:Villanueva de las Peras vista.JPG
+perico|1|File:Brotogeris jugularis (Perico bronceado) - Flickr - Alejandro Bayer (3).jpg
+perico|2|File:Forpus conspicillatus (Perico de anteojos) (14045023523).jpg
+perico|3|File:Isla Perico, El Salvator, Sentinel-2.jpg
+perico|4|File:Perico Sánchez Suacha.jpg
+perico|5|File:Don Perico - June 2024 - Sarah Stierch 02.jpg
+perico|6|File:Brotogeris jugularis (Perico bronceado) - Flickr - Alejandro Bayer (10).jpg
+perico|7|File:Aratinga pertinax (Perico carisucio) (14635829821).jpg
+perico|8|File:Brotogeris jugularis (Perico broncíneo) (15276056700).jpg
+pimiento-morron|1|File:Pimiento Morrón Morrón, Aji morrón, pimiento, chile morrón, pimiento morrón o pimentón Capsicum annuum.JPG
+pimiento-morron|2|File:Crudo Pimiento.jpg
+pimiento-morron|3|File:Crudo Pimiento - Raúl Frutos.jpg
+pimiento-morron|4|File:Tapa tortilla- pimiento.JPG
+pimiento-morron|5|File:La recova 029 Pimiento verde.jpg
+pimiento-morron|6|File:Pimiento Argentino Grill, Kraków, Rynek Główny (50550787636).jpg
+pimiento-morron|7|File:Pequeño pimiento rojo maduro sostenido en la palma de una mano.jpg
+pimiento-morron|8|File:Berenjenas-Almagro (Pimiento).jpg
+pina|1|File:Fruto de piña creciendo en Cordillera Escalera.jpg
+pina|2|File:Venta de piña y plátanos en el Mercado N°1 de Tocache, Perú (2025).jpg
+pina|3|File:Mazamorray piña en vaso plástico en Copacabana, Bolivia.jpg
+pina|4|File:Iron sulfates on pine cone- Arroyo de La Peña del Hierro -Nerva-Huelva-Spain 01.jpg
+pina|5|File:Piña de mar (Phallusia mammillata), Parque natural de la Arrábida, Portugal, 2020-07-31, DD 72.jpg
+pina|6|File:Piña-IslaGorritiPtadelEste.jpg
+pina|7|File:Piña (Ananas comosus), Parque Nacional de Lokobe, Nosy Be, Madagascar, 2025-09-21, DD 39.jpg
+pina|8|File:Piña, Belov, Gonzáles.jpg
+platano|1|File:8 plátanos.jpg
+platano|2|File:5 plátanos.jpg
+platano|3|File:Venta de piña y plátanos en el Mercado N°1 de Tocache, Perú (2025).jpg
+platano|4|File:Plátanos en el Mercado de abastos y productores "Amazonas" de Tocache, Perú (2025) 01.jpg
+platano|5|File:Árbol de Plátano en el Jardín Botánico de Lima.jpg
+platano|6|File:Plátano peruano.jpg
+platano|7|File:Platano en parrilla 05072009.JPG
+platano|8|File:Platano frito.JPG
+poro|1|File:Puente de Los Puerros.jpg
+poro|2|File:Puerros a la venta.jpg
+poro|3|File:Caja de Puerros.JPG
+poro|4|File:Vegan leek au gratin - Puerros gratinados veganos (5960472609).jpg
+poro|5|File:6367Fried rice Philippines Leeks KIntsyay Repolyo 27.jpg
+poro|6|File:6367Fried rice Philippines Leeks KIntsyay Repolyo 38.jpg
+poro|7|File:6367Fried rice Philippines Leeks KIntsyay Repolyo 32.jpg
+poro|8|File:6367Fried rice Philippines Leeks KIntsyay Repolyo 30.jpg
+rabanito|1|File:Nivín. Cosechando los rabanitos en el huerto escolar.jpg
+rabanito|2|File:Nivín. La cosecha de los rabanitos nos da alegría.jpg
+rabanito|3|File:Isabel Rábano- aug 2024.jpg
+rabanito|4|File:Rabanitos y Perejiles.jpg
+rabanito|5|File:Cosecha de rabanitos.jpg
+rabanito|6|File:Ensaladas de Argentina (Rabanitos).jpg
+rabanito|7|File:Tomate, lechuga, tagete, rabanitos, Centro de Educación Ambiental de El Retiro, Agricultura urbana, Madrid, 2015.jpg
+rabanito|8|File:Huerto HVLH. Lechugas, rabanitos y menta.jpg
+rocoto|1|File:Chayote,ají y rocoto, todo de Peru - panoramio.jpg
+rocoto|2|File:Peru - Cusco 098 - Peruvian rocoto peppers (7360325120).jpg
+rocoto|3|File:Crema de rocoto.JPG
+rocoto|4|File:Crema de rocoto (Ingenio, Junin).JPG
+rocoto|5|File:Capsicum pubescens 460788251.jpg
+rocoto|6|File:Capsicum pubescens (Rocoto).JPG
+rocoto|7|File:Rocoto.jpg
+rocoto|8|File:Bag of frozen rocoto.jpg
+sandia|1|File:Striolated-Puffbird o buco estriolado (Nystalus) en ladera montañosa de Bahuaja-Sonene, Sandía, Puno, Perú.jpg
+sandia|2|File:Figura de una sandía.jpg
+sandia|3|File:Productos de la Fiesta Provincial de la Sandía (14° edición) 3.jpg
+sandia|4|File:Expositores de la Fiesta Provincial de la Sandía en 2024 9.jpg
+sandia|5|File:Expositores de la Fiesta Provincial de la Sandía en 2024 5.jpg
+sandia|6|File:Expositores de la Fiesta Provincial de la Sandía en 2024 6.jpg
+sandia|7|File:Agua fresca de sandía (14355283017).jpg
+sandia|8|File:Productos de la Fiesta Provincial de la Sandía (14° edición) 10.jpg
+tomate|1|File:Tomates verdes no pé - REFON.jpg
+tomate|2|File:Nivín. El estudiante y su entorno rural, recolectando tomates.jpg
+tomate|3|File:Tomates en canasta.jpg
+tomate|4|File:2014-11-01 - Pé de Tomate.JPG
+tomate|5|File:2014-11-01 - Pé de Tomate (2).JPG
+tomate|6|File:Mercado Modelo de Chupaca Peru- woman buying tomatoes.jpg
+tomate|7|File:Tomatoes texture clue169.jpg
+tomate|8|File:Tomates cerises FR 2012.jpg
+toronja|1|File:Pea Shoot, Cucumber & Grapefruit Salad (8760294887).jpg
+toronja|2|File:Naranja y toronja.jpg
+toronja|3|File:U wich Toronja.jpg
+toronja|4|File:Che'il Toronja.jpg
+toronja|5|File:Citrus paradisi (Grapefruit, pink) white bg.jpg
+toronja|6|File:Citrus paradisi (Grapefruit, pink).jpg
+toronja|7|File:Grapefruit-Whole-&-Split.jpg
+toronja|8|File:Etos Basil & Grapefruit shower peeling, Oude Pekela (2020) 04.jpg
+uva|1|File:12 uvas en cada copa.jpg
+uva|2|File:Vale do São Franciscou-Petrolina-PE-UVAS.jpg
+uva|3|File:Grapes in champagne flutes.jpg
+uva|4|File:Comer 12 uvas.jpg
+uva|5|File:Flores amarillas y uvas.jpg
+uva|6|File:Cena de año nuevo y uvas.jpg
+uva|7|File:12 UVAS, LENTEJA Y ARROZ.jpg
+uva|8|File:12 uvas año nuevo.jpg
+vainita|1|File:Pés de Feijão Vermelho - Phaseolus Vulgaris - Sítio Caramonã.jpg
+vainita|2|File:Popping beans (Phaseolus vulgaris).jpg
+vainita|3|File:Frozen Green Beans vs. Canned Green Beans (5621725441).jpg
+vainita|4|File:Green beans in a pile.JPG
+vainita|5|File:Canned green beans cooling on rack.jpg
+vainita|6|File:Green beans farm.jpg
+vainita|7|File:Four Different Varieties of Green Beans (Phaseolus vulgaris).jpg
+vainita|8|File:2183Sautéed Green Beans Tofu Cellophane Noodles Tutong na Kanin 13.jpg
+yacon|1|File:Caminante sacando fotos en los campos de Yacón.jpg
+yacon|2|File:Yacón, remedio para la diabetes.jpg
+yacon|3|File:Yacón-2.jpg
+yacon|4|File:Yacón.jpg
+yacon|5|File:Cosechando Yacón.jpg
+yacon|6|File:Hola de Yacón.jpg
+yacon|7|File:Racimo de Yacón.jpg
+yacon|8|File:Mostrando la cosecha de Yacón.jpg
+yuca|1|File:Tierra apto para la siembra de palo de yuca.jpg
+yuca|2|File:Siembra de palo de yuca.jpg
+yuca|3|File:Yuca frita.jpg
+yuca|4|File:Puya weberbaueri - Jhon A. Yuca-Palomino - 520280063.jpeg
+yuca|5|File:Symplocos baehnii - Jhon A. Yuca-Palomino - 538314754.jpeg
+yuca|6|File:Guzmania besseae - Jhon A. Yuca-Palomino - 538257960.jpeg
+yuca|7|File:Schinus pearcei - Jhon A. Yuca-Palomino - 527372099.jpeg
+yuca|8|File:Oreopanax stenophyllus - Jhon A. Yuca-Palomino - 564632083.jpeg
+zanahoria|1|File:Exhibicion en piso de zanahorias.jpg
+zanahoria|2|File:Gimmie Carrots (6834644904).jpg
+zanahoria|3|File:Have a Carrot (6828646756).jpg
+zanahoria|4|File:Merci pour le carrot (6974765913).jpg
+zanahoria|5|File:Cultivo de zanahorias.jpg
+zanahoria|6|File:Zanahorias ohs01.JPG
+zanahoria|7|File:Zanahorias aliñás.JPG
+zanahoria|8|File:Ensalada de repollo y zanahorias.jpg
+zapallo-macre|1|File:Zapallo macre.jpg
+zapallo-macre|2|File:Andahuaylas Peru- Cucurbita maxima Zapollo-Macre seller.jpg
+zapallo-macre|3|File:Cucurbita maxima 2014 G1.jpg
+zapallo-macre|4|File:Cucurbita maxima 2012 G1.jpg
+zapallo-macre|5|File:Cucurbita maxima 2016 G1.jpg
+zapallo-macre|6|File:Cucurbita maxima 2016 G3.jpg
+zapallo-macre|7|File:Cucurbita maxima 2009 G1.jpg
+zapallo-macre|8|File:Cucurbita maxima 2019 G1.jpg
+zapallo-loche|1|File:Zapallo loche.jpg
+zapallo-loche|2|File:Cucurbita moschata Butternut 2012 G2.jpg
+zapallo-loche|3|File:Cucurbita moschata Butternut 2012 G1.jpg
+zapallo-loche|4|File:Cucurbita moschata (zapallo espontáneo) fruto F05 dia37 rajado pedúnculo.jpg
+zapallo-loche|5|File:Cucurbita moschata - shoot growing appressed against the ground (not decumbent).jpg
+zapallo-loche|6|File:Cucurbita moschata (zapallo espontáneo) yema floral femenina F01 yema apical y axilar hoja joven tricomas zarcillos.JPG
+zapallo-loche|7|File:Cucurbita moschata (zapallo espontáneo) fruto F04 dia41.jpg
+zapallo-loche|8|File:Cucurbita moschata (zapallo espontáneo) fruto F05 dia47 rajado.jpg
+zapallo-italiano|1|File:Zucchini in basket 2021 G1.jpg
+zapallo-italiano|2|File:2019-07-01 (100) Hanging leaves of Cucurbita pepo subsp. pepo Zucchini (zucchini) at Bichlhäusl, Tiefgrabenrotte, Frankenfels, Austria.jpg
+zapallo-italiano|3|File:Female human being holding a homegrown zucchini in Quesnel, British Columbia (DSCF5368).jpg
+zapallo-italiano|4|File:Cucurbita pepo 'Grey Zucchini' (top) and 'Black Zucchini' (bottom).jpg
+zapallo-italiano|5|File:Zucchini slice (cropped).jpg
+zapallo-italiano|6|File:Costata Romanesco zucchini and zucchini bread.jpg
+zapallo-italiano|7|File:Operation Teapot - Zucchini 001.jpg
+zapallo-italiano|8|File:Zucchini Schneckenbefall-Josef Schlaghecken.jpg
+bonito|1|File:Proceso de salado a pez bonito (Sarda Chiliensis).jpg
+bonito|2|File:Proceso de salado en bonito (Sarda Chiliensis).jpg
+bonito|3|File:Bonito (Sarda Chiliensis) salado para ser enviado fuera de Chimbote.jpg
+bonito|4|File:Bonito, chauchilla (Sarda chiliensis) en el DPA Chimbote.jpg
+bonito|5|File:El amor es demasiado bonito para ser juzgado.jpg
+bonito|6|File:Bonito - PE (16325595749).jpg
+bonito|7|File:BONITO PE 085 - panoramio.jpg
+bonito|8|File:Cachoeira em Bonito - PE Brasil.jpg
+camote|1|File:Camote.jpg
+camote|2|File:Land Races Of Sweet Potato = サツマイモの在来品種 - 36586247241.jpg
+camote|3|File:Land Races Of Sweet Potato = サツマイモの在来品種.jpg
+camote|4|File:Wild Spiecies Of Sweet Potato = サツマイモの野生種.jpg
+camote|5|File:Land Races Of Sweet Potato = サツマイモの在来品種 - 36678667566.jpg
+camote|6|File:Greenhouses And A Farm Of Land Races Of Sweet Potato = サツマイモの在来品種圃場と温室（CIP）.jpg
+camote|7|File:Picarones & Chancaca (Sweet Potato Doughnuts and Syrup) ($8).jpg
+camote|8|File:Starr-130914-1553-Agrius cingulata-Camp-Laysan (25131883391).jpg
+arandano|1|File:Ripening blueberries.jpg
+arandano|2|File:Arándanos Chillán - Chile.jpg
+arandano|3|File:Bandeja-Arándanos-Fresas.JPG
+arandano|4|File:Producción de arándanos en Tarija.jpg
+arandano|5|File:Oranges and dried red berries - Naranjas y arándanos desecados (6809401182).jpg
+arandano|6|File:Cesta de arándanos.jpg
+arandano|7|File:Arándanos, Tarija.jpg
+arandano|8|File:Arándanos en Angol, Chile.JPG
+aji-panca|1|File:Ají panca.jpg
+aji-panca|2|File:Pasta de aji panca.jpg
+aji-panca|3|File:Bolsa de aji panca.jpg
+aji-amarillo-seco|1|File:Tiradito al Ají amarillo @ Los Tesoros del Inca.jpg
+aji-amarillo-seco|2|File:Ají amarillo.jpg
+aji-amarillo-seco|3|File:Pasta de aji amarillo.jpg
+aji-amarillo-seco|4|File:Frasco Aji Amarillo.jpg
+aji-amarillo-seco|5|File:Bolsa de aji mirasol.jpg
+aji-amarillo-seco|6|File:Aji Amarillo pepper.jpg
+aji-amarillo-seco|7|File:Aji amarillo fruits 2.jpg
+aji-amarillo-seco|8|File:Aji amarillo expo.jpg
+aji-limo|1|File:Capsicum chinense en PUCP.jpg
+aji-limo|2|File:Atún Picante (Nikkei)-Spicy tuna 'uramaki', cucumber, avocado, cilantro, ají limo, puffed quinoa.jpg
+aji-limo|3|File:Piment Bonda man jack Capsicum chinense.jpg
+aji-limo|4|File:Solanaceae Capsicum chinense 2.jpg
+aji-limo|5|File:Capsicum chinense, Texture.jpg
+aji-limo|6|File:Capsicum chinense Fatalii.jpg
+aji-limo|7|File:Capsicum chinense 'Bhut Jolokia' from Nagaland JEG5199.JPG
+aji-limo|8|File:Solanales - Capsicum chinense - 3.jpg
+berenjena|1|File:La recova 008 Berenjena.jpg
+berenjena|2|File:La recova 009 Berenjena.jpg
+berenjena|3|File:Cultivo-berenjena-delistra-S0506-01 (1).jpg
+berenjena|4|File:Berenjena Soraya (Solanum melongena 'Soraya').jpg
+berenjena|5|File:Berenjena Solanum melongena.JPG
+berenjena|6|File:Berenjena-sandoval-de-la-reina-sept-2021-a.jpg
+berenjena|7|File:Berenjena pasada por harina y frita (España).jpg
+berenjena|8|File:Esquina de La Berenjena, Mérida, Yucatán (01).JPG
+oca|1|File:Oxalis tuberosa diversity.jpg
+oca|2|File:Oxalis tuberosa-43316.jpg
+oca|3|File:Peru Oca y mashua.jpg
+oca|4|File:Oca on sale at Feria Dominicial in Juliaca, Puno, Perú.jpg
+oca|5|File:El Parlamentario Carlos Bruce Montes de Oca.jpg
+oca|6|File:Venta de Oca.jpg
+oca|7|File:Kluse - Oxalis tuberosa 16 ies.jpg
+oca|8|File:Kluse - Oxalis tuberosa 05 ies.jpg
+kiwi|1|File:Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg
+kiwi|2|File:Kiwi aka.jpg
+kiwi|3|File:Aeonium percarneum 'kiwi' in Chincheta, Telde ravine.jpg
+kiwi|4|File:Pinku Kiwi lors de la Japan Addict Z de Strasbourg en 2024 - 4.jpg
+kiwi|5|File:Kiwi zone board in Okarito.jpg
+kiwi|6|File:Tug Smit Kiwi R01.jpg
+kiwi|7|File:Kiwi (3 dioptries, stacking).jpg
+kiwi|8|File:Kiwi (2 dioptries, stacking).jpg
+aceituna|1|File:Aceitunas Arequipa.jpg
+aceituna|2|File:Aceituna de botija.jpg
+aceituna|3|File:Koroneiki-Olives-Sitia.jpg
+aceituna|4|File:Koroneiki-Olives-Sitia-Lasithi-Crete-Greece.jpg
+aceituna|5|File:Koroneiki-Olives-Sitia-Crete-Greece.jpg
+aceituna|6|File:Koroneiki-Olives-Sitia-Crete-1.jpg
+aceituna|7|File:Aceitunas Herreruela.jpg
+aceituna|8|File:Aceitunas cornezuelo 24J 01.jpg
+perejil|1|File:Vista de Villalba de Perejil, Zaragoza, España, 2015-09-16, JD 01.JPG
+perejil|2|File:Vista del islote de Perejil desde la costa africana.jpg
+perejil|3|File:Acelgas y perejil.jpg
+perejil|4|File:Panceta Asada- Perejil y ajo.JPG
+perejil|5|File:Vista de Villalba de Perejil, Zaragoza, España, 2015-09-16, JD 03.JPG
+perejil|6|File:Calles de Villalba del Perejil, Zaragoza, España, 2015-09-16, JD 02.JPG
+perejil|7|File:Hinojo marino, o perejil marino (Crithmum maritimum).jpg
+perejil|8|File:Perejil en un huerto.jpg
+huacatay|1|File:Tagetes elliptica (Chincho).jpg
+huacatay|2|File:Huacatay.jpg
+huacatay|3|File:Tagetes minuta at Entebbe.jpg
+huacatay|4|File:Tagetes minuta (Huacatay).jpg
+huacatay|5|File:Huacatay 1.jpg
+huacatay|6|File:Tagetes minuta (Compositae) (6932210363).jpg
+huacatay|7|File:Tagetes minuta kz05.jpg
+huacatay|8|File:Tagetes minuta head3 (16189162300).jpg
+oregano|1|File:Pampa orégano (Lippia alba) en Takiwasi, Tarapoto, Perú, 2021.jpg
+oregano|2|File:Hojas de Pampa orégano (Lippia alba).jpg
+oregano|3|File:Pampa orégano (Lippia alba).jpg
+oregano|4|File:Orégano de Tacna DO.jpg
+oregano|5|File:Arbusto de Pampa orégano (Lippia alba) en Takiwasi, Tarapoto, Perú.jpg
+oregano|6|File:Especie de Orégano Negro del Centro Poblado de Shansha.jpg
+oregano|7|File:Hojas de Pampa Orégano (Lippia alba).jpg
+oregano|8|File:Hoja de Pampa Orégano (Lippia alba).jpg
+menta|1|File:Especie de Menta del Centro Poblado de Shansha.jpg
+menta|2|File:SPANISH AMERICA, PERU MINT, FERDINAND VII 1819 -2 REALES a - Flickr - woody1778a.jpg
+menta|3|File:SPANISH AMERICA, PERU MINT, FERDINAND VII 1819 -2 REALES b - Flickr - woody1778a.jpg
+menta|4|File:Kremnica mint- J.P. II.jpg
+menta|5|File:Mint - Flickr - pellaea.jpg
+menta|6|File:Refuge de Presset-Lac de Presset-Pierra Menta-2.JPG
+menta|7|File:Fabio Menta.jpg
+menta|8|File:Pierra Menta 4.jpg
+hinojo|1|File:Hinojo en parcela del Biohuerto Ayllu 21.jpg
+hinojo|2|File:Paseo hinojo.JPG
+hinojo|3|File:Àlex Hinojo Kippelboy.jpg
+hinojo|4|File:Àlex Hinojo i sra Miserachs (4).JPG
+hinojo|5|File:Entrada Colonia Hinojo.jpg
+hinojo|6|File:Catosfera 2019 jornada dissabte tarda - Àlex Hinojo 2.jpg
+hinojo|7|File:Tablero gigante pintado, plaza Hinojo, Olavarria Argentina.jpg
+hinojo|8|File:Àlex Hinojo i sra Miserachs (2).JPG
+romero|1|File:Maceta de romero (Salvia rosmarinus).jpg
+romero|2|File:Rosemary Rozmaryn lekarski Salvia rosmarinus Rosmarinus officinalis Franciscan Garden Panewniki.jpg
+romero|3|File:Flores violetas de romero (Salvia rosmarinus) en primer plano.jpg
+romero|4|File:Salvia rosmarinus 5Dsr 0084.jpg
+romero|5|File:Salvia rosmarinus kz12.jpg
+romero|6|File:Salvia rosmarinus 168046536.jpg
+romero|7|File:Salvia rosmarinus kz04.jpg
+romero|8|File:Salvia rosmarinus kz13.jpg
+tuna|1|File:Tradicionales Tunas.jpg
+tuna|2|File:Opuntia ficus-indica en PUCP.jpg
+tuna|3|File:Opuntia ficus-indica (3280417537).jpg
+tuna|4|File:Cochineal insects on prickly pear - Flickr - pellaea (1).jpg
+tuna|5|File:Cochineal insects on prickly pear - Flickr - pellaea.jpg
+tuna|6|File:Bandera de los Leñadores de Las Tunas.jpg
+tuna|7|File:Las Tunas CF9A0961.jpg
+tuna|8|File:Las Tunas hdsr S5is Cuba2 904.jpg
+guanabana|1|File:Owoce Guanabana.jpg
+guanabana|2|File:Soursop.jpg
+guanabana|3|File:Annona muricata 1 (1).jpg
+guanabana|4|File:Guanábana on sale 03.jpg
+guanabana|5|File:Annona muricata (guanábana) - DSC09277.jpg
+guanabana|6|File:Annona muricata (Annonaceae) – Guanábana (32440664192).jpg
+guanabana|7|File:Guanábana en Bogotá.JPG
+guanabana|8|File:Guanábana-2.jpg
