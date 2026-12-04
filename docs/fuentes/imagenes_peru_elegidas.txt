@@ -89,3 +89,5 @@ guanabana|3
 ajo|6
 culantro|4
 poro|3
+zapallo-macre|1
+zapallo-italiano|4
