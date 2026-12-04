@@ -64,8 +64,8 @@ jobs:
             SELECT 'simulacion', count(*) FROM simulacion UNION ALL
             SELECT 'usuario_admin', count(*) FROM usuario_admin" | tee conteos.txt
           grep -qx "departamento 25" conteos.txt
-          grep -qx "temporada 625" conteos.txt
-          grep -qx "alimento 76" conteos.txt
+          grep -qx "temporada 630" conteos.txt
+          grep -qx "alimento 78" conteos.txt
           grep -qx "precio_referencia 737" conteos.txt
           grep -qx "fuente_dato 13" conteos.txt
           grep -qx "simulacion 8" conteos.txt
@@ -178,7 +178,7 @@ jobs:
           PGPASSWORD=postgres psql -h localhost -U postgres -d postgres -At -F' ' -c "
             SELECT 'alimento', count(*) FROM alimento UNION ALL SELECT 'temporada', count(*) FROM temporada UNION ALL
             SELECT 'precio_referencia', count(*) FROM precio_referencia UNION ALL SELECT 'fuente_dato', count(*) FROM fuente_dato" | tee conteos2.txt
-          grep -qx "alimento 76" conteos2.txt && grep -qx "temporada 625" conteos2.txt && grep -qx "precio_referencia 737" conteos2.txt && grep -qx "fuente_dato 13" conteos2.txt
+          grep -qx "alimento 78" conteos2.txt && grep -qx "temporada 630" conteos2.txt && grep -qx "precio_referencia 737" conteos2.txt && grep -qx "fuente_dato 13" conteos2.txt
 
       - name: Resumen de los arranques
         if: always()
