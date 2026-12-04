@@ -81,7 +81,10 @@ FROM (VALUES
   ('Hinojo', 'https://commons.wikimedia.org/wiki/Special:FilePath/Hinojo_en_parcela_del_Biohuerto_Ayllu_21.jpg?width=500'),
   ('Romero', 'https://commons.wikimedia.org/wiki/Special:FilePath/Maceta_de_romero_%28Salvia_rosmarinus%29.jpg?width=500'),
   ('Tuna', 'https://commons.wikimedia.org/wiki/Special:FilePath/Tradicionales_Tunas.jpg?width=500'),
-  ('Guanabana', 'https://commons.wikimedia.org/wiki/Special:FilePath/Annona_muricata_1_%281%29.jpg?width=500')
+  ('Guanabana', 'https://commons.wikimedia.org/wiki/Special:FilePath/Annona_muricata_1_%281%29.jpg?width=500'),
+  ('Zapallo macre', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_macre.jpg?width=500'),
+  ('Zapallo loche', 'https://commons.wikimedia.org/wiki/Special:FilePath/Zapallo_loche.jpg?width=500'),
+  ('Zapallo italiano', 'https://commons.wikimedia.org/wiki/Special:FilePath/2019-07-01_%28100%29_Hanging_leaves_of_Cucurbita_pepo_subsp._pepo_Zucchini_%28zucchini%29_at_Bichlh%C3%A4usl%2C_Tiefgrabenrotte%2C_Frankenfels%2C_Austria.jpg?width=500')
 ) AS x (nombre, url)
 WHERE lower(translate(a.nombre, 'áéíóúñÁÉÍÓÚÑ', 'aeiounAEIOUN'))
     = lower(translate(x.nombre, 'áéíóúñÁÉÍÓÚÑ', 'aeiounAEIOUN'))
