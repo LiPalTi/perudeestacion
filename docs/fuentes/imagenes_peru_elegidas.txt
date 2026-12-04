@@ -67,7 +67,7 @@ vainita|3
 yacon|2
 yuca|mantener
 zanahoria|1
-zapallo|4
+zapallo-loche|File:Zapallo loche.jpg
 bonito|4
 camote|mantener
 arandano|4

@@ -72,7 +72,9 @@ vainita|Vainita|vainitas;vainita;green beans;Phaseolus vulgaris
 yacon|Yacon|yacón;yacon;Smallanthus sonchifolius
 yuca|Yuca|yuca;cassava;Manihot esculenta
 zanahoria|Zanahoria|zanahorias;zanahoria;carrots;carrot
-zapallo|Zapallo|zapallo;zapallos;squash;Cucurbita maxima
+zapallo-macre|Zapallo macre|zapallo macre;zapallos macre;Cucurbita maxima
+zapallo-loche|Zapallo loche|zapallo loche;Cucurbita moschata
+zapallo-italiano|Zapallo italiano|zapallo italiano;zucchini;courgette;Cucurbita pepo
 bonito|Bonito|Sarda chiliensis;bonito
 camote|Camote|camote;camotes;sweet potato;Ipomoea batatas
 arandano|Arandano|arándanos;arandanos;blueberries;Vaccinium corymbosum

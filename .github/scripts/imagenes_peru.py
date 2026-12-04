@@ -110,6 +110,12 @@ def main():
                 slug, valor = [x.strip() for x in linea.split('|', 1)]
                 elegidas[slug] = valor
 
+    # Si docs/fuentes/imagenes_peru_solo.txt lista slugs, solo se procesan esos y se conservan los demas.
+    solo = set()
+    if os.path.exists('docs/fuentes/imagenes_peru_solo.txt'):
+        solo = {l.strip() for l in open('docs/fuentes/imagenes_peru_solo.txt', encoding='utf-8')
+                if l.strip() and not l.startswith('#')}
+
     os.makedirs(REVISION, exist_ok=True)
     for f in os.listdir(REVISION):
         os.remove(os.path.join(REVISION, f))
@@ -121,6 +127,8 @@ def main():
         if not linea or linea.startswith('#'):
             continue
         slug, nombre, terminos = linea.split('|')
+        if solo and slug not in solo:
+            continue
         terminos = [t.strip() for t in terminos.split(';')]
         candidatos, vistos, usada = [], set(), ''
         for con_peru in (True, False):
@@ -178,6 +186,10 @@ def main():
                 d.text((x + 4, y + 6), f'{k + 1}{"P" if peru else ""}', fill='white', font=fuente)
         hoja.save(f'{REVISION}/hoja_{i // 12 + 1:02d}.jpg', quality=80)
 
+    if solo and os.path.exists('docs/fuentes/imagenes_peru.tsv'):
+        nuevas = {f[0] for f in filas}
+        previas = [tuple(l.rstrip('\n').split('\t')) for l in open('docs/fuentes/imagenes_peru.tsv', encoding='utf-8')][1:]
+        filas = [f for f in previas if f[0] not in nuevas and f[0] not in solo] + filas
     with open('docs/fuentes/imagenes_peru.tsv', 'w', encoding='utf-8') as f:
         f.write('slug\tnombre\tarchivo_commons\tbusqueda\n')
         for fila in filas:
