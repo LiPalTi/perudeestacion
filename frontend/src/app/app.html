@@ -8,6 +8,7 @@
       <a routerLink="/el-nino" routerLinkActive="activo" (click)="menuAbierto.set(false)">El Niño</a>
       <a routerLink="/simulador" routerLinkActive="activo" (click)="menuAbierto.set(false)">Simulador</a>
       <a routerLink="/apoyo" routerLinkActive="activo" (click)="menuAbierto.set(false)">Apoyo</a>
+      <a routerLink="/fuentes" routerLinkActive="activo" (click)="menuAbierto.set(false)">Fuentes</a>
       @if (auth.autenticado()) {
         <a routerLink="/admin" routerLinkActive="activo" id="nav-admin" (click)="menuAbierto.set(false)">Administración</a>
         <button type="button" class="btn btn-pe-outline btn-sm" id="btn-salir" (click)="salir()">Salir</button>

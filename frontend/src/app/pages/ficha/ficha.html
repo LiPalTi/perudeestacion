@@ -44,6 +44,7 @@
               <p class="small texto-suave" id="sin-calendario">No hay calendario de este alimento para el departamento elegido. Prueba con otro departamento.</p>
             }
             <app-grafico-precios [precios]="historial()" [niveles]="cal.meses" [mesActual]="seleccion.mes()" />
+            <p class="small mb-0 mt-2"><a routerLink="/fuentes" fragment="precios">¿De dónde salen estos precios?</a></p>
           </section>
         }
 

@@ -121,3 +121,7 @@ a.tarjeta:hover { transform: translateY(-2px); color: var(--pe-tinta); }
 .gp-clave { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
 .gp-contenedor { overflow-x: auto; }
 @media (max-width: 575.98px) { .gp-contenedor .grafico-precios { min-width: 600px; } }
+
+/* Preguntas frecuentes */
+.accordion-button:not(.collapsed) { background: var(--pe-verde-suave); color: var(--pe-verde-oscuro); }
+.accordion-button:focus { box-shadow: 0 0 0 .2rem rgba(30, 107, 67, .25); }

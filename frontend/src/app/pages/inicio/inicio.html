@@ -38,6 +38,7 @@
     <p class="small texto-suave mb-2" id="actualizacion">
       @if (c.preciosAl) {
         Precios mayoristas de Lima actualizados al {{ c.preciosAl | date: 'd MMM y' }} (precio desde, por kg).
+        <a routerLink="/fuentes" fragment="precios">¿Cómo se obtienen?</a>
       } @else {
         {{ c.departamento.nombre }}: sin precios de mercado mayorista local.
         @if (c.preciosLimaAl) { Los precios de referencia de Lima están actualizados al {{ c.preciosLimaAl | date: 'd MMM y' }}. }

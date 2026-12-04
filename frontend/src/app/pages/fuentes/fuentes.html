@@ -1,0 +1,55 @@
+<section class="portada py-4">
+  <div class="container-xl">
+    <h1 class="mb-1">Fuentes y preguntas frecuentes</h1>
+    <p class="mb-0">Cómo se obtienen los precios y las temporadas, y de qué instituciones provienen los datos.</p>
+  </div>
+</section>
+
+<div class="container-xl py-4">
+  <section class="mb-4" id="precios">
+    <h2 class="h5">Preguntas frecuentes</h2>
+    <div class="accordion" id="preguntas">
+      @for (p of preguntas; track p.id) {
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" [class.collapsed]="abierta() !== p.id"
+                    [attr.aria-expanded]="abierta() === p.id" [attr.aria-controls]="'respuesta-' + p.id"
+                    (click)="abierta.set(abierta() === p.id ? null : p.id)">{{ p.pregunta }}</button>
+          </h3>
+          @if (abierta() === p.id) {
+            <div class="accordion-body small" [id]="'respuesta-' + p.id">{{ p.respuesta }}</div>
+          }
+        </div>
+      }
+    </div>
+  </section>
+
+  <h2 class="h5">Fuentes de los datos</h2>
+  @if (error()) {
+    <div class="alert alert-danger" role="alert">{{ error() }}</div>
+  }
+  @if (cargando()) {
+    <div class="text-center py-5"><div class="spinner-border text-success" role="status"><span class="visually-hidden">Cargando</span></div></div>
+  }
+
+  @for (g of grupos(); track g.tema) {
+    <section class="mb-4">
+      <h3 class="h6 texto-suave">{{ g.tema }}</h3>
+      <div class="table-responsive panel p-0">
+        <table class="table mb-0 align-middle" [attr.id]="'fuentes-' + $index">
+          <thead><tr><th>Institución</th><th>Documento</th><th>Fecha</th><th>Se usa para</th></tr></thead>
+          <tbody>
+            @for (f of g.lista; track f.id) {
+              <tr class="fuente">
+                <td class="small">{{ f.institucion }}</td>
+                <td><a [href]="f.url" target="_blank" rel="noopener">{{ f.titulo }}</a></td>
+                <td class="small text-nowrap">{{ f.fecha ? (f.fecha | date: 'd MMM y') : '—' }}</td>
+                <td class="small texto-suave">{{ f.uso }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  }
+</div>
