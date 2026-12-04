@@ -14,7 +14,7 @@ public interface PrecioReferenciaRepository extends JpaRepository<PrecioReferenc
     List<PrecioReferencia> findTop5ByAlimentoIdOrderByFechaDesc(Long alimentoId);
 
     @EntityGraph(attributePaths = {"alimento", "departamento"})
-    List<PrecioReferencia> findTop500ByAlimentoIdAndDepartamentoCodigoIgnoreCaseOrderByFechaDesc(Long alimentoId,
+    List<PrecioReferencia> findTop2000ByAlimentoIdAndDepartamentoCodigoIgnoreCaseOrderByFechaDesc(Long alimentoId,
             String codigo);
 
     @EntityGraph(attributePaths = {"alimento", "departamento"})

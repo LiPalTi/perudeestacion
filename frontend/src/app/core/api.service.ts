@@ -5,7 +5,7 @@ import { Observable } from 'rxjs';
 import { environment } from '../../environments/environment';
 import {
   Alerta, Alimento, AlimentoRequest, Calendario, Categoria, Centro, ConsultaTemporada, Departamento,
-  DepartamentoDetalle, FichaAlimento, Programa, RacionRequest, RacionResponse, Temporada, TemporadaRequest } from './models';
+  DepartamentoDetalle, FichaAlimento, Precio, Programa, RacionRequest, RacionResponse, Temporada, TemporadaRequest } from './models';
 
 /** Unico punto de acceso a la API REST de Spring Boot. */
 @Injectable({ providedIn: 'root' })
@@ -41,6 +41,11 @@ export class ApiService {
 
   calendario(id: number, departamento: string): Observable<Calendario> {
     return this.http.get<Calendario>(`${this.url}/alimentos/${id}/calendario`, { params: { departamento } });
+  }
+
+  /** Historial de precios de un alimento en un departamento (mas recientes primero). */
+  precios(alimento: number, departamento: string): Observable<Precio[]> {
+    return this.http.get<Precio[]>(`${this.url}/precios`, { params: { alimento, departamento } });
   }
 
   alertasVigentes(): Observable<Alerta[]> {

@@ -30,19 +30,20 @@
         </div>
 
         @if (calendario(); as cal) {
-          <section>
-            <h2 class="h5">Calendario en {{ cal.departamento }}</h2>
+          <section class="panel">
+            <h2 class="h5 mb-1">Precios y temporada en el año</h2>
+            <p class="small texto-suave mb-2" id="nota-grafico">
+              @if (historial().length) {
+                Precio promedio por kg de cada mes en el mercado mayorista de {{ departamentoPrecios() === 'LIM' ? 'Lima' : departamentoPrecios() }} en {{ anioPrecios() }}
+                (variedad más barata de cada día). El color de la barra es la temporada en {{ cal.departamento }}.
+              } @else {
+                Aún no hay precios mayoristas de este alimento; las barras vacías muestran solo la temporada en {{ cal.departamento }}.
+              }
+            </p>
             @if (!tieneCalendario()) {
               <p class="small texto-suave" id="sin-calendario">No hay calendario de este alimento para el departamento elegido. Prueba con otro departamento.</p>
             }
-            <div class="calendario" id="calendario">
-              @for (m of cal.meses; track m.mes) {
-                <div class="mes" [class.mes-alta]="m.nivel === 'ALTA'" [class.mes-media]="m.nivel === 'MEDIA'"
-                     [class.mes-baja]="m.nivel === 'BAJA'" [class.mes-sin]="!m.nivel" [class.mes-actual]="m.mes === seleccion.mes()">
-                  {{ meses[m.mes - 1].substring(0, 3) }}<small>{{ m.nivel ? m.nivel.charAt(0) + m.nivel.slice(1).toLowerCase() : '—' }}</small>
-                </div>
-              }
-            </div>
+            <app-grafico-precios [precios]="historial()" [niveles]="cal.meses" [mesActual]="seleccion.mes()" />
           </section>
         }
 

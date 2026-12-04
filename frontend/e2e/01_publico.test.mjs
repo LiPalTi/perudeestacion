@@ -42,7 +42,7 @@ describe('Paginas publicas', () => {
     await elemento(d, '[data-alimento="Mango"]');
   });
 
-  it('abre la ficha del alimento con su calendario de 12 meses', async () => {
+  it('abre la ficha del alimento con su grafica de 12 meses', async () => {
     await clic(d, '[data-alimento="Mango"]');
     await esperarTexto(d, '#nombre-ficha', 'Mango');
     const meses = await (await elemento(d, '#calendario')).findElements(By.css('.mes'));

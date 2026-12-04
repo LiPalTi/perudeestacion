@@ -105,3 +105,19 @@ a.tarjeta:hover { transform: translateY(-2px); color: var(--pe-tinta); }
 .aviso-error { background: #9a2a0a; }
 
 .pie { background: #fff; border-top: 1px solid var(--pe-borde); color: var(--pe-gris); font-size: .85rem; padding: 1rem 0; margin-top: 2rem; }
+
+/* Grafica de precios y temporada de la ficha */
+.grafico-precios { width: 100%; height: auto; display: block; }
+.gp-guia { stroke: var(--pe-borde); stroke-width: 1; }
+.gp-eje { fill: var(--pe-gris); font-size: 12px; }
+.gp-mes { fill: var(--pe-tinta); font-size: 13px; font-weight: 600; }
+.gp-valor { fill: var(--pe-tinta); font-size: 12px; font-weight: 600; }
+.gp-barra.gp-alta, .gp-clave.gp-alta { fill: var(--pe-verde); background: var(--pe-verde); }
+.gp-barra.gp-media, .gp-clave.gp-media { fill: #e0a43a; background: #e0a43a; }
+.gp-barra.gp-baja, .gp-clave.gp-baja { fill: #a9aea9; background: #a9aea9; }
+.gp-barra.gp-sin, .gp-clave.gp-sin { fill: #dcdcd5; background: #dcdcd5; }
+.gp-vacia { opacity: .7; }
+.gp-marco { fill: none; stroke: var(--pe-tinta); stroke-width: 2; }
+.gp-clave { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.gp-contenedor { overflow-x: auto; }
+@media (max-width: 575.98px) { .gp-contenedor .grafico-precios { min-width: 600px; } }

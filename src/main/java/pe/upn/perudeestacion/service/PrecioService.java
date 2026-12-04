@@ -30,7 +30,7 @@ public class PrecioService {
     public List<PrecioResponse> listar(Long alimentoId, String departamento) {
         List<PrecioReferencia> lista;
         if (alimentoId != null && departamento != null && !departamento.isBlank()) {
-            lista = precioRepository.findTop500ByAlimentoIdAndDepartamentoCodigoIgnoreCaseOrderByFechaDesc(alimentoId,
+            lista = precioRepository.findTop2000ByAlimentoIdAndDepartamentoCodigoIgnoreCaseOrderByFechaDesc(alimentoId,
                     departamento);
         } else if (alimentoId != null) {
             lista = precioRepository.findTop5ByAlimentoIdOrderByFechaDesc(alimentoId);
